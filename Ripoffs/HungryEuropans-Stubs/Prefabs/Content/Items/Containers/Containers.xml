@@ -3,6 +3,7 @@
   <Item name="Cooler Crate" identifier="he-coolercrate" category="Equipment" subcategory="Container" description="Used to prevent meat from spoiling. Needs a battery." tags="crate,kitchen,cooler,refrigeratedcontainer" scale="0.5" linkable="true" pickdistance="150" showcontentsintooltip="true" canflipx="false" impactsoundtag="impact_metal_heavy" invulnerabletodamage="false" fireproof="false" noninteractable="true" canbepicked="false">
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.54" sourcerect="878,381,145,83" origin="0.5,0.5" />
     <Body width="145" height="76" density="25" />
+    <Holdable canbepicked="true" slots="RightHand,LeftHand" holdpos="0,-80" handle1="0,0" handle2="0,0" aimable="false" msg="ItemMsgPickUpSelect" />
     <ItemContainer capacity="0" canbeselected="false" selectkey="Use" hideitems="true" containedstateindicatorstyle="battery" containedstateindicatorslot="0" keepopenwhenequipped="false" movableframe="true" msg="itemmsgopenuse" autofill="false">
       <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="2,184,120,32" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" spawnwithid="batterycell">
@@ -36,6 +37,9 @@
       </SubContainer>
     </ItemContainer>
     <Body width="507" height="300" density="30" />
+    <Holdable canbepicked="false" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="30,30" handle1="-20,-140" handle2="10,-120" holdangle="0" msg="ItemMsgDetachWrench" PickingTime="15.0" aimpos="30,30" attachable="true" aimable="false" AttachesToFloor="true" DisallowAttachingOverTags="kitchensink,kitchencounter" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -62,6 +66,9 @@
       </SubContainer>
     </ItemContainer>
     <Body width="405" height="204" density="30" />
+    <Holdable canbepicked="false" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="50,10" handle1="-20,-95" handle2="10,-70" holdangle="0" msg="ItemMsgDetachWrench" PickingTime="15.0" aimpos="30,10" attachable="true" aimable="false" AttachesToFloor="true" DisallowAttachingOverTags="kitchensink,kitchencounter" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -72,6 +79,9 @@
   <Item name="Liquor Crate Shelf" category="Misc" subcategory="Container" description="A shelf to store up to 4 of your liquor and jar crates." identifier="he-liquorcrateshelf" tags="container,liquorcrateshelf" linkable="true" allowedlinks="kitchen,kitchenfabricator" canflipx="false" pickdistance="150" scale="0.5" isshootable="true" noninteractable="true" canbepicked="false">
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="621,1,128,364" origin="0.5,0.47" />
     <Body width="128" height="364" density="18" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="80,-30" handle1="0,0" handle2="10,-20" holdangle="-20" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ItemContainer ItemsUseInventoryPlacement="true" capacity="4" maxstacksize="1" slotsperrow="1" canbeselected="false" hideitems="false" itempos="64,-62" iteminterval="0,-92" msg="ItemMsgInteractSelect" autofill="false">
       <GuiFrame relativesize="0.15,0.6" anchor="Center" style="ItemUI" />
     </ItemContainer>
@@ -79,6 +89,9 @@
   <Item name="Liquor Crate Shelf (Small)" category="Misc" subcategory="Container" description="A small shelf to store up to 2 of your liquor and jar crates." identifier="he-liquorcrateshelfsmall" tags="container,liquorcrateshelf" linkable="true" allowedlinks="kitchen,kitchenfabricator" canflipx="false" pickdistance="150" scale="0.5" isshootable="true" noninteractable="true" canbepicked="false">
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="621,1,128,181" origin="0.5,0.465" />
     <Body width="128" height="181" density="14" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="70,-40" handle1="0,0" handle2="10,-20" holdangle="0" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ItemContainer ItemsUseInventoryPlacement="true" capacity="2" maxstacksize="1" slotsperrow="1" canbeselected="false" hideitems="false" itempos="64,-57" iteminterval="0,-92" msg="ItemMsgInteractSelect" autofill="false">
       <GuiFrame relativesize="0.15,0.3" anchor="Center" style="ItemUI" />
     </ItemContainer>
@@ -88,6 +101,9 @@
     <DecorativeSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="226,506,225,180" canflipx="false" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" sourcerect="0,687,389,180" depth="0.797" origin="0.5,0.5" maxcondition="99" fadein="false" />
     <Body width="225" height="180" density="18" />
+    <Holdable canbepicked="true" slots="RightHand+LeftHand" selectkey="Select" pickkey="Action" msg="ItemMsgDetachWrench" holdpos="0,-50" handle1="0,14" handle2="-1,3" holdangle="45" aimpos="65,-10" attachable="true" attachedbydefault="true" aimable="false" AttachesToFloor="false" DisallowAttachingOverTags="liquordisplay">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ItemContainer ItemsUseInventoryPlacement="true" capacity="12" maxstacksize="1" canbeselected="false" hideitems="false" itempos="36,-52" iteminterval="30,-80" itemrotation="0" itemsperrow="6" slotsperrow="6" containedspritedepths="0.798,0.798,0.798,0.798,0.798,0.798,0.799,0.799,0.799,0.799,0.799,0.799" msg="ItemMsgInteractSelect" canflipx="false" autofill="false">
       <GuiFrame relativesize="0.3,0.2" anchor="BottomCenter" pivot="BottomCenter" relativeoffset="0,0.4" style="ItemUI" />
     </ItemContainer>
@@ -100,6 +116,9 @@
       <GuiFrame relativesize="0.35,0.45" anchor="Center" style="ItemUI" />
     </ItemContainer>
     <Body width="273" height="380" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="85,-35" handle1="-100,30" handle2="10,-20" holdangle="0" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="85,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="refrigerator" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />

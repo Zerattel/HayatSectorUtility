@@ -46,6 +46,9 @@
         
       </ItemContainer>
     <Body width="212" height="330" density="20" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="bottleprinter" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -55,6 +58,9 @@
   </Item>
   <Item name="Brewing Kettle" identifier="he-brewkettle" tags="brewkettle,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to brew kegs of almost any kind of beverage. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
     <Body width="370" height="355" density="20" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="brewkettle" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <Upgrade gameversion="0.10.4.0">
       <Repairable Msg="ItemMsgRepairWrench" />
     </Upgrade>
@@ -79,7 +85,10 @@
   </Item>
   <Item name="Cutting Board" identifier="he-cuttingboard" tags="cuttingboard,cuttingboard_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="" isshootable="true" scale="0.5" damagedbyexplosions="false" GrabWhenSelected="false" canflipx="true" canflipy="false" noninteractable="true" canbepicked="false">
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
-    <Body width="123" height="66" density="30" bodytype="static" />
+    <Body width="123" height="66" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" msg="ItemMsgDetachWrench" PickingTime="5" attachable="true" attachedbydefault="true" aimable="false">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1924,0,124,66" depth="0.784" origin="0.45,0.44" />
     <ItemContainer selectkey="Select" capacity="6" canbeselected="false" hideitems="true" slotsperrow="6" uilabel="" allowuioverlap="true" autofill="false" />
     <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="false" slotsperrow="2" uilabel="" allowuioverlap="true" itempos="62,-55" containedspritedepth="0.785" autofill="false" />
@@ -115,6 +124,9 @@
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.776" sourcerect="1608,225,107,203" origin="0.5,0.5" maxcondition="80" fadein="true" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.776" sourcerect="1500,225,107,203" origin="0.5,0.5" maxcondition="0" />
     <Body width="101" height="197" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-40,35" handle2="50,35" holdangle="45" aimangle="20" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="kitchencounter,refillstation" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -130,6 +142,9 @@
   </Item>
   <Item name="Distiller" identifier="he-distiller" tags="distiller,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to distill ethanol from sugar and sea yeast shrooms. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
     <Body width="322" height="410" density="20" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="500,-50" handle1="-10,-20" handle2="10,-20" holdangle="320" aimangle="0" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="distiller" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <Upgrade gameversion="0.10.4.0">
       <Repairable Msg="ItemMsgRepairWrench" />
     </Upgrade>
@@ -181,7 +196,10 @@
     <InventoryIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1975,228,72,66" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.795" sourcerect="1975,295,72,66" origin="0.5,0.20" maxcondition="80" fadein="true" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.794" sourcerect="1975,362,72,66" origin="0.5,0.20" maxcondition="0" />
-    <Body width="72" height="66" density="30" bodytype="static" />
+    <Body width="72" height="66" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" msg="ItemMsgDetachWrench" PickingTime="5" attachable="true" attachedbydefault="true" aimable="false">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -203,7 +221,10 @@
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.799" sourcerect="1882,429,165,188" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1882,618,165,188" origin="0.5,0.5" maxcondition="80" fadein="true" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1882,807,165,188" origin="0.5,0.5" maxcondition="0" />
-    <Body width="165" height="188" density="30" bodytype="static" />
+    <Body width="165" height="188" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" msg="ItemMsgDetachWrench" PickingTime="20" attachable="true" attachedbydefault="true" aimable="false">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -215,6 +236,9 @@
   </Item>
   <Item name="Refill Station" identifier="he-refillstation" tags="refillstation,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to refill empty bottles from a keg. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
     <Body width="167" height="236" density="20" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" attachable="true" aimable="true" AttachesToFloor="true" DisallowAttachingOverTags="refillstation" attachedbydefault="true">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,1,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,240,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.6" maxcondition="80" fadein="true" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,479,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.6" maxcondition="0" fadein="false" />
@@ -243,7 +267,10 @@
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,84,162,35" depth="0.796" origin="0.47,0.86" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,137,162,35" depth="0.795" origin="0.47,0.86" maxcondition="80" fadein="true" />
     <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,190,162,35" depth="0.794" origin="0.47,0.86" maxcondition="0" fadein="false" />
-    <Body width="162" height="15" density="30" bodytype="static" />
+    <Body width="162" height="15" density="30" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" msg="ItemMsgDetachWrench" PickingTime="5" attachable="true" attachedbydefault="true" aimable="false">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
       <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
       <RequiredItem items="screwdriver" type="Equipped" />
@@ -256,7 +283,10 @@
   <Item name="Sink" identifier="sink" tags="kitchen,sink,sink_installed" category="Machines" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="" scale="0.45" isshootable="true" impactsoundtag="impact_metal_heavy" noninteractable="true" canbepicked="false">
     <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.786" sourcerect="612,366,135,95" origin="0.5,0.5" />
     <DecorativeSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" sourcerect="612,456,135,94" depth="0.801" origin="0.5,-0.45" />
-    <Body width="80" height="164" density="15" bodytype="static" />
+    <Body width="80" height="164" density="15" />
+    <Holdable canbepicked="true" selectkey="Select" pickkey="Action" slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" msg="ItemMsgDetachWrench" PickingTime="5" attachable="true" attachedbydefault="true" aimable="false">
+      <RequiredItem items="wrench" type="Equipped" />
+    </Holdable>
     <ItemContainer canbeselected="false" selectkey="Select" capacity="5" maxstacksize="8" hideitems="true" allowuioverlap="true" autofill="false">
         </ItemContainer>
     <ItemContainer selectkey="Select" capacity="1" canbeselected="false" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false">

@@ -26,6 +26,7 @@ Ripoffs — слой совместимости для Fading Light. Его за
 
 ## Заготовки Hungry Europans (не работают)
 Сохранены идентификаторы, основная графика, геометрия и пассивные контейнеры. У 16 станков доступны панели проводки, из них 15 имеют power_in. Все 5 сохранённых проводных подключений Ворожеи совпадают с клеммами новых префабов. Убраны фабрикация/рецепты/автозаполнение/питание/эффекты еды и автоматизация. Сурви может заменить их по тем же ID.
+Mounting compatibility: retained vanilla Holdable/attachable components (attachedbydefault=true) for mountable equipment; restored the historical Holdable layout for saved sink, cutting board, stove, oven and fryer. Fixed static equipment remains static. The cooler crate remains portable. No food/production effects or power consumption are restored.
 - coffeemachine
 - he-blender
 - he-bottleprinter
