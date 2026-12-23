@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Afflictions>
+<Affliction name="Глубокая гибернация" identifier="hybernation" type="resistance" description="Эта платформа находится в крайне тяжёлом состоянии и не способна функционировать в полной мере. Вся оставшаяся электроника погружена в режим глубокой гибернации. Несмотря на тяжёлое состояние, её всё-ещё можно восстановить." isbuff="true" limbspecific="false" minstrength="0" maxstrength="1">
+  <Effect minstrength="0" maxstrength="1" resistancefor="damage,bleeding,burn,poison,oxygenlow,bloodloss" tag="hybernated" minresistance="1" maxresistance="1" />    
+  <icon texture="%ModDir%/Assets/UI/MainIconsAtlas.png" sourcerect="886,383,128,128" color="193,10,114,255" origin="0,0" />
+</Affliction>
+  <Affliction
+	name="Живой металл"
+	description="Мой соратник, неподалеку, начал играть металл-музыку на своей гитаре. Первые аккорды были мощными и энергичными, и звуки металла плавно затекали в мои уши. Это было как магия - музыка проникала сквозь стены и наполняла душу. Сначала я почувствовал, как напряжение и страх, начали медленно расслабляться. Звуки гитары словно вырывали меня из мрачной реальности нашего путешествия в этом подводном гробу и переносят в мир музыки. Мои мысли начали стихать, и я забыл о боли и о том, что наша жизнь висит на волоске."
+    identifier="zenmusic"
+    type="talentbuff"
+    isbuff="true"
+    limbspecific="false"
+    hideiconafterdelay="true"
+	hide="true"
+    maxstrength="10"
+    showbarinhealthmenu="false"
+    treatmentthreshold="1000"
+    iconcolors="227,247,249">
+    <Effect minstrength="0" maxstrength="10" strengthchange="-0.6">
+      <ReduceAffliction type="damage" amount="0.05" />
+      <ReduceAffliction type="burn" amount="0.05" />
+      <ReduceAffliction identifier="psychosis" amount="6" />
+      <ReduceAffliction identifier="hallucinating" amount="10" />
+      <ReduceAffliction identifier="reaperstax" amount="1" />
+      <ReduceAffliction identifier="watchersgaze" amount="5" />
+    </Effect>
+    <Icon texture="Content/UI/TalentsIcons4.png" sheetindex="4,1" sheetelementsize="128,128" color="10,193,114,255" origin="0,0"/>
+  </Affliction>
+   <AfflictionSP
+    name="Стоп_патруль"
+    identifier="stoppatrol"
+    description="Остановись уже наконец, а то метишься со стороны в сторону как ёбнутая."
+    limbspecific="false"
+    indicatorlimb="Torso"
+    activationthreshold="0"
+    maxstrength="100"
+    transferbuffs="true"
+    activethreshold="75"
+    transformthresholdondeath="75"
+    transitionthreshold="100"
+    basehealcost="200"
+    iconcolors="60,0,195,255">
+    <Effect minstrength="20" maxstrength="100"
+      maxvitalitydecrease="0"
+      minspeedmultiplier="0.0"
+      maxspeedmultiplier="0.0"
+	  strengthchange="-10.0"	  />
+    <icon texture="%ModDir%/Assets/Images/SAI.png" sourcerect="0,640,128,128" color="60,107,195,255" origin="0,0"/>
+  </AfflictionSP>
+  <AfflictionCP
+    name="Ускоренная_выработка_водорода"
+    identifier="startpatrol"
+    description="В связи с нуждой куда-то двигаться электролизер повысил выработку водорода."
+    limbspecific="false"
+    indicatorlimb="Torso"
+    activationthreshold="0"
+    maxstrength="100"
+    transferbuffs="true"
+    activethreshold="75"
+    transformthresholdondeath="75"
+    transitionthreshold="100"
+    basehealcost="200"
+    iconcolors="60,0,195,255">
+	<Effect minstrength="0" maxstrength="100" strengthchange="-70.0" >
+      <StatusEffect target="Character" setvalue="true">
+        <Affliction identifier="stoppatrol" amount="0" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="%ModDir%/Assets/Images/SAI.png" sourcerect="0,640,128,128" color="60,107,195,255" origin="0,0"/>
+  </AfflictionCP>
+
+  <Affliction identifier="zhfu_precog_control" limbspecific="false" indicatorlimb="Head" maxstrength="100"
+            name="Прекогнитивный контроль" description="..." >
+  <icon texture="%ModDir%/Assets/Images/SAI.png" sourcerect="0,640,128,128" color="60,107,195,255" origin="0,0"/>
+  <Effect minstrength="0" maxstrength="100" strengthchange="-20.0">
+    <LuaHook function="ZhfuOnPrecog" />
+  </Effect>
+</Affliction>
+
+
+</Afflictions>

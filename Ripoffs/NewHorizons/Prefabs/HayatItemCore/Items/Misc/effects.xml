@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="effect_flashlightdirectionalmode" Category="Hidden" Tags="effect,directional" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" spritecolor="255,255,255,0" noninteractable="true" hideinmenus="true">
+    <Sprite texture="Content/Items/Tools/tools.png" depth="0.55" sourcerect="0,0,1,1" />
+    <Body radius="1" density="10" />
+    <Holdable handle1="0,0" slots="Any" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnNotContained" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" interval="0.2" comparison="Or">
+        <Conditional timeframe="eq 0" targetcontainer="true" />
+        <Conditional timeframe="eq 2" targetcontainer="true" />
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  <Item name="" identifier="effect_flashlightradialmode" Category="Hidden" Tags="effect,radial" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" spritecolor="255,255,255,0" noninteractable="true" hideinmenus="true">
+    <Sprite texture="Content/Items/Tools/tools.png" depth="0.55" sourcerect="0,0,1,1" />
+    <Body radius="1" density="10" />
+    <Holdable handle1="0,0" slots="Any" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnNotContained" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" interval="0.2" comparison="Or">
+        <Conditional timeframe="lt 2" targetcontainer="true" />
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+</Items>

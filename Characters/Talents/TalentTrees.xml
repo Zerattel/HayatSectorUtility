@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TalentTrees>
+  <Override>
+    <TalentTree jobidentifier="medicaldoctor">
+      <SubTree identifier="medical_primary" nameidentifier="talenttree.primary" type="primary">
+        <TalentOptions requiredtalents="2" maxchosentalents="6">
+          <TalentOption identifier="healthinsurance" />
+          <TalentOption identifier="nobodyimportantdies" />
+          <TalentOption identifier="exampleofhealth" />
+          <TalentOption identifier="laresistance" />
+          <TalentOption identifier="selfcare" />
+          <TalentOption identifier="stayinalive" />
+        </TalentOptions>
+        <TalentOptions requiredtalents="2" maxchosentalents="5">
+          <TalentOption identifier="firemanscarry" />
+          <TalentOption identifier="medicalcompanion" />
+          <TalentOption identifier="dontdieonme" />
+          <TalentOption identifier="nopressure" />
+          <TalentOption identifier="blooddonor" />
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="xenologist" type="specialization" requires="medical_primary" blocks="medic,scientist">
+        <TalentOptions>
+          <TalentOption identifier="geneharvester" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="bloodybusiness" />
+          <TalentOption identifier="genesplicer" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="blackmarketgenes" />
+          <TalentOption identifier="genetampering" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="geneticgenious" />
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="medic" type="specialization" requires="medical_primary" blocks="xenologist,scientist">
+        <TalentOptions>
+          <TalentOption identifier="medicalexpertise" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="medicalassistance" />
+          <TalentOption identifier="emergencyresponse" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="drsubmarine" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="zhsu-steel-doctor" />
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="scientist" type="specialization" requires="medical_primary" blocks="xenologist,medic">
+        <TalentOptions>
+          <TalentOption identifier="plaguedoctor" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="deliverysystem" />
+          <TalentOption identifier="labcontacts" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="supersoldiers" />
+          <TalentOption identifier="whatastench" />
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="macrodosing" />
+        </TalentOptions>
+      </SubTree>
+    </TalentTree>
+  </Override>
+  <TalentTree jobidentifier="HFAdmiral">
+    <SubTree identifier="captain_primary" nameidentifier="talenttree.primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="bountyhunter" />
+        <TalentOption identifier="logisticsexpert" />
+        <TalentOption identifier="prodigy" />
+        <TalentOption identifier="inspirationalleader" />
+        <TalentOption identifier="veteran" />
+        <TalentOption identifier="travelingtradesman" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="emergencymaneuvers" />
+        <TalentOption identifier="sailorwithnoname" />
+        <TalentOption identifier="camaraderie" />
+        <TalentOption identifier="downwiththeship" />
+        <TalentOption identifier="gunsmith" />
+        <TalentOption identifier="steadytune" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="gunslinger" type="specialization" requires="captain_primary">
+      <TalentOptions>
+        <TalentOption identifier="quickdraw" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="lonewolf" />
+        <TalentOption identifier="deputy" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="drunkensailor" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="bigguns" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="skipper" type="specialization" requires="captain_primary">
+      <TalentOptions>
+        <TalentOption identifier="leadingbyexample" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="helmsman" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="inspiringpresence" />
+        <TalentOption identifier="trickledown" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="family" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+  <TalentTree jobidentifier="HFEngineer">
+    <SubTree identifier="engineer_primary" nameidentifier="talenttree.primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="stationengineer" />
+        <TalentOption identifier="junctionjunkie" />
+        <TalentOption identifier="egghead" />
+        <TalentOption identifier="grounded" />
+        <TalentOption identifier="remotemonitor" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="funwithfission" />
+        <TalentOption identifier="melodicrespite" />
+        <TalentOption identifier="submarineofthings" />
+        <TalentOption identifier="aggressiveengineering" />
+        <TalentOption identifier="samplecollection" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="weaponsengineer" type="specialization" requires="engineer_primary">
+      <TalentOptions>
+        <TalentOption identifier="militaryapplications" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="heavyhitter" />
+        <TalentOption identifier="armsrace" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="weaponartisan" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="nuclearoption" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="electrician" type="specialization" requires="engineer_primary">
+      <TalentOptions>
+        <TalentOption identifier="gridmaintainer" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="pyromaniac" />
+        <TalentOption identifier="unlimitedpower" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="betterthannew" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="lightningwizard" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="physicist" type="specialization" requires="engineer_primary">
+      <TalentOptions>
+        <TalentOption identifier="unstoppablecuriosity" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="cruising" />
+        <TalentOption identifier="buzzing" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="dangerzone" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="phdinnuclearphysics" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+  <TalentTree jobidentifier="drone">
+    <SubTree identifier="security_primary" nameidentifier="talenttree.primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="protectandserve" />
+        <TalentOption identifier="warstories" />
+        <TalentOption identifier="firstaidtraining" />
+        <TalentOption identifier="firemanscarry" />
+        <TalentOption identifier="swole" />
+        <TalentOption identifier="buff" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="weaponsmith" />
+        <TalentOption identifier="bythebook" />
+        <TalentOption identifier="dontpushit" />
+        <TalentOption identifier="bootcamp" />
+        <TalentOption identifier="munitionsexpertise" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="frogman" type="specialization" requires="security_primary">
+      <TalentOptions>
+        <TalentOption identifier="boardingparty" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="scavenger" />
+        <TalentOption identifier="slayer" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="easyturtle" />
+        <TalentOption identifier="daringdolphin" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="specops" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="enforcer" type="specialization" requires="security_primary">
+      <TalentOptions>
+        <TalentOption identifier="pacificationkit" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="beatcop" />
+        <TalentOption identifier="stonewall" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="crustyseaman" />
+        <TalentOption identifier="inordinateexsanguination" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="implacable" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="gunner" type="specialization" requires="security_primary">
+      <TalentOptions>
+        <TalentOption identifier="rifleman" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="tandemfire" />
+        <TalentOption identifier="commando" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="gunrunner" />
+        <TalentOption identifier="extrapowder" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="warlord" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+  <TalentTree jobidentifier="xenogenetic">
+    <SubTree identifier="medical_primary" nameidentifier="talenttree.primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="geneticgenious" />
+        <TalentOption identifier="healthinsurance" />
+        <TalentOption identifier="nobodyimportantdies" />
+        <TalentOption identifier="exampleofhealth" />
+        <TalentOption identifier="laresistance" />
+        <TalentOption identifier="selfcare" />
+        <TalentOption identifier="stayinalive" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="firemanscarry" />
+        <TalentOption identifier="medicalcompanion" />
+        <TalentOption identifier="dontdieonme" />
+        <TalentOption identifier="nopressure" />
+        <TalentOption identifier="blooddonor" />
+      </TalentOptions>
+    </SubTree>G
+	 <SubTree identifier="xenologist" type="specialization">
+      <TalentOptions>
+        <TalentOption identifier="geneharvester" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="bloodybusiness" />
+        <TalentOption identifier="genesplicer" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="blackmarketgenes" />
+        <TalentOption identifier="genetampering" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="scrapper" type="specialization">
+      <TalentOptions>
+        <TalentOption identifier="miner" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="residualwaste" />
+        <TalentOption identifier="massproduction" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="scrapsavant" />
+        <TalentOption identifier="toolmaintenance" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+</TalentTrees>

@@ -1,0 +1,13 @@
+# Transient files
+*.tmp
+*.hsu-tmp
+*.rip-tmp
+*.wiring-tmp
+*.log
+.env
+.env.*
+.vs/
+.idea/
+__pycache__/
+.DS_Store
+Thumbs.db

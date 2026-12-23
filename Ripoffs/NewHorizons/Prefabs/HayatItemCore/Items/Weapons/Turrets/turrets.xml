@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Улучшенный перископ" description="" identifier="advancedperiscope" tags="periscope" category="Weapon" subcategory="HSNH - Механизмы туррелей" type="Controller" disableitemusagewhenselected="true" scale="0.5" isshootable="true" requireaimtouse="false" requireaimtosecondaryuse="false">
+    <SwappableItem canbebought="false" origin="67,0" />
+    <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" depth="0.1" sourcerect="2,210,134,203" origin="0.5,0.5" />
+    <Controller allowingameediting="false" UserPos="-35.0, -50.0" direction="Right" canbeselected="true" AllowSelectingWhenSelectedByBot="true" AllowSelectingWhenSelectedByOther="false" msg="ItemMsgInteractSelect">
+      <limbposition limb="Head" position="-10,-135" />
+      <limbposition limb="Torso" position="-10,-200" />
+      <limbposition limb="LeftHand" position="67,-170" />
+      <limbposition limb="RightHand" position="67,-170" />
+    </Controller>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.8" minsize="400,350" maxsize="480,800" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <output name="position_out" displayname="connection.turretaimingout" fallbackdisplayname="inputtype.aim" />
+      <output name="trigger_out" displayname="connection.turrettriggerout" fallbackdisplayname="inputtype.shoot" />
+      <output name="distance_out" displayname="distance_out" />
+      <output name="cursor_x" displayname="cursor_x" />
+      <output name="cursor_y" displayname="cursor_y" />
+      <output name="world_cursor_x" displayname="world_cursor_x" />
+      <output name="world_cursor_y" displayname="world_cursor_y" />
+      <output name="action_W" displayname="action_W" />
+      <output name="action_A" displayname="action_A" />
+      <output name="action_S" displayname="action_S" />
+      <output name="action_D" displayname="action_D" />
+      <output name="action_1" displayname="action_1" />
+      <output name="action_2" displayname="action_2" />
+      <output name="action_3" displayname="action_3" />
+      <output name="action_4" displayname="action_4" />
+    </ConnectionPanel>
+    <Upgrade gameversion="1.1.4.0" allowingameediting="false" />
+  </Item>
+</Items>

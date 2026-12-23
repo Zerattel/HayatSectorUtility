@@ -1,0 +1,51 @@
+<Charactervariant inherit="Mudraptor" speciesname="Astolf" speciestranslationoverride="Astolf" texture="%ModDir%/Characters/Astolf/Astolf.png" eatingspeed="5" group="human">
+  <health vitality="300" usehealthwindow="False"/>
+  <ragdoll scalemultiplier="1.0"/>
+  <attack damagemultiplier="0.7" rangemultiplier="0.7" impactmultiplier="0.7" />
+  
+  <animations folder="%ModDir%/Characters/Astolf/Animations"/>
+  <Inventory slots="Any, Any, Any, Any" accessiblewhenalive="True" >
+    <Item identifier="smallmudraptoregg" />
+	<Item identifier="sonarbeacon" />
+  </Inventory>
+  <ai combatstrength="105" sight="2" hearing="2" fleehealththreshold="0" aggressiveboarding="True" aggressiongreed="20" aggressionhurt="300" attackwhenprovoked="True" avoidgunfire="False" enforceaggressivebehaviorformissions="False" targetouterwalls="True" randomattack="True">
+    <target tag="owner" state="Protect" threshold="3" priority="100" reactdistance="200" />
+	<target tag="zenitharsmell" state="Protect" threshold="3" priority="100" reactdistance="200" />
+    <!--Override inherited targets-->
+    <target tag="stronger" state="Aggressive" priority="60" reactdistance="0" attackdistance="0" />
+    <target tag="weaker" state="Aggressive" priority="60" reactdistance="0" attackdistance="0" />
+    <target tag="equal" state="Aggressive" priority="60" reactdistance="0" attackdistance="0" />
+    
+	<target tag="zenitharsmell" state="Follow" priority="10" reactdistance="200" />
+    <target tag="dead" state="Idle" priority="2" />
+    <target tag="monsterfood" state="Idle" priority="2" />
+    <target tag="watcher" state="Idle" priority="2" />
+    <target tag="mudraptor_veteran" state="Idle" priority="2" />
+    <target tag="door" state="Idle" priority="2" />
+    <target tag="wall" state="Idle" priority="2" />
+    <target tag="room" state="Idle" priority="2" />
+    <target tag="sonar" state="Idle" priority="2" />
+    <target tag="turret" state="Idle" priority="2" />
+    <target tag="decoy" state="Idle" priority="2" />
+    <target tag="weapon" state="Idle" priority="2" />
+    <target tag="nasonov" state="Idle" priority="2" />
+    <target tag="provocative" state="Idle" priority="2" />
+    <target tag="tool" state="Idle" priority="2" />
+    <petbehavior maxhappiness="100" happinessdecreaserate="0.016" hungerincreaserate="0.03" playforce="6.0">
+      <eat tag="monsterfood" ignorecontained="true" requiredhunger="10-100" hunger="-50" happiness="5" priority="80" />
+      <eat tag="dead" requiredhunger="10-100" hunger="-100" happiness="10" priority="80" />
+      <itemproduction rate="0.0015" requiredhappiness="80-100" requiredhunger="0-30">
+        <item identifier="smallmudraptoregg" commonness="30" />
+        <item identifier="" commonness="70" />
+      </itemproduction>
+    </petbehavior>
+  </ai>
+  <sound file="%ModDir%/Characters/Astolf/AstolfHappy1.ogg" state="Happy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHappy2.ogg" state="Happy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHappy3.ogg" state="Happy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHappy4.ogg" state="Happy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHappy5.ogg" state="Happy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHungry1.ogg" state="Unhappy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHungry2.ogg" state="Unhappy" range="2000" volume="1" />
+  <sound file="%ModDir%/Characters/Astolf/AstolfHungry3.ogg" state="Unhappy" range="2000" volume="1" />
+</Charactervariant>

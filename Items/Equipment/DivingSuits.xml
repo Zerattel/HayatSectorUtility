@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="УЗС Эгида Noble Fleet" identifier="barodrama_eelsuit" category="Diving" subcategory="ZHFU Модные скафандры гигачадов" tags="diving,deepdiving,divingsuit,light" scale="0.5" fireproof="true" description="Лёгкий Универсальный Защитный Скафандр. С того момента, как Дэвид сильно сдружился с Зенитаром Робертом они стали дарить друг другу разные свои разработки. И вдруг в тот день когда коалиция остановила очередную поставку направляющуюся к верфям Subsurface Electronics Роберт вручил Маккриденсу этот скафандр. На плече Эгиды был символ святого флота, и это был грубый намёк. Момент был похож на вручение обручального кольца, а зная юмор этих двоих... В общем Маккриденс принял скафандр и оставил его к лучшим временам." allowdroppingonswap="true" impactsoundtag="impact_metal_heavy">
+    <!-- "Smells like cheese." -->
+    <InventoryIcon name="Diving Suit Item" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_divinglockersprites.png" sourcerect="0,0,64,64" />
+    <Sprite name="Diving Suit Item" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_divinglockersprites.png" sourcerect="130,0,124,128" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Diving Suit Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_inlocker.png" sourcerect="12,30,77,209" depth="0.55" origin="-0.12,-0.13" />
+    <ContainedSprite name="Diving Suit In Horizontal Locker" allowedcontainertags="divingsuitcontainerhorizontal" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_divinglockersprites.png" sourcerect="134,134,248,59" depth="0.55" origin="0.58,0.5" />
+    <Body radius="45" width="34" density="15" />
+    <!-- I'm just gonna leave this line here because its not like its breaking anything by itself, it just doesn't work yet -->
+    <Holdable slots="RightHand+LeftHand" msg="ItemMsgPickUpUse" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" canbeselected="false" canbepicked="true" pickkey="Use" allowswappingwhenpicked="false" />
+    <Wearable slots="OuterClothes" msg="ItemMsgEquipSelect">
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_divinglockersprites.png" limb="Head" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" sourcerect="252,0,98,101" origin="0.55,0.6" scale="0.4">
+        <LightComponent range="200.0" lightcolor="255,255,0,255" powerconsumption="10" IsOn="true" allowingameediting="false">
+          <StatusEffect type="OnWearing" target="This,Character" Voltage="1.0" setvalue="true">
+            <Conditional IsDead="false" />
+          </StatusEffect>
+          <LightTexture texture="Content/Lights/divinghelmetlight.png" origin="0.05, 0.49" size="1.0,1.0" />
+        </LightComponent>
+      </sprite>
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="Torso" inheritlimbdepth="true" hidelimb="true" hideotherwearables="false" inheritorigin="false" inherittexturescale="false" origin="0.6,0.48" sourcerect="0,0,128,256" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="Waist" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.44,0.41" sourcerect="8,428,88,92" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightForearm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="202,9,48,123" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftForearm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="202,135,48,119" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightArm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="132,4,56,117" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftArm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="132,130,51,117" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightHand" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="0,0,1,1" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftHand" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="0,0,1,1" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightThigh" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="95,262,62,132" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftThigh" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="188,260,62,132" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightLeg" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="113,400,58,125" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftLeg" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="193,400,58,125" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="RightFoot" sound="footstep_armor_heavy" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.45,0.45" sourcerect="12,264,50,90" scale="0.4" rotation="90" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/EEL_DivingSuit_Body_Alt.png" limb="LeftFoot" sound="footstep_armor_heavy" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.45,0.45" sourcerect="12,264,50,90" scale="0.4" rotation="90" />
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="-100.0" UseHullOxygen="false" />
+      <StatusEffect type="OnWearing" target="Character" HideFace="true" ObstructVision="true" PressureProtection="8000.0" SpeedMultiplier="0.8" LowPassMultiplier="0.2" addedrepairspeedmultiplier="0.15" setvalue="true" disabledeltatime="true">
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="500" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop2.ogg" range="500" />
+      </StatusEffect>
+      <!--Recharging-->
+      <StatusEffect type="OnContained" target="Contained" Condition="1.0" targetslot="0">
+        <Conditional Voltage="gt 0.01" targetcontainer="true" targetgrandparent="true" targetitemcomponent="Powered" />
+        <RequiredItem items="refillableoxygensource" type="Contained" excludebroken="false" />
+      </StatusEffect>
+      <!--What goes in here?-->
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.3" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygentank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" Oxygen="-20.0" Condition="-0.5" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="weldingfueltank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" Oxygen="-20.0" Condition="-0.5" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="incendiumfueltank" type="Contained" />
+        <Affliction identifier="burn" amount="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.1" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" SpeedMultiplier="1.3" setvalue="true" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <!-- We get to define item-side effects for once so might aswell make use of it -->
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.07" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem identifier="tag_oxygencell1" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem identifier="tag_oxygencell2" type="Contained" />
+      </StatusEffect>
+      <!-- Enables a minimap on this suit for more practical use around the ship-->
+      <MiniMap enableitemfinder="false" enablehullstatus="false" enablehullcondition="false" drawhudwhenequipped="true" displaybordersize="-0.1" characterusable="false" allowuioverlap="true">
+        <GuiFrame relativesize="0.25,0.25" anchor="TopRight" relativeoffset="0.006, -0.001" style="ItemUI" />
+      </MiniMap>
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,gunshotwound,bitewounds,bleeding" damagemultiplier="0.65" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="stun" probabilitymultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="huskinfection" damagemultiplier="0.5" probabilitymultiplier="0.35" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.05" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="poison,paralysis" damagemultiplier="0.75" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="explosiondamage" damagemultiplier="0.75" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="contamination" damagemultiplier="0.0" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="activesonar" damagemultiplier="0.6" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acoustictrauma" damagemultiplier="0.15" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="vibrationdamage" damagemultiplier="0.5" damagesound="LimbArmor" />
+      <!-- Skyrim Logic -->
+      <SkillModifier skillidentifier="electrical" skillvalue="20" />
+      <StatValue stattype="FlowResistance" value="0.9" />
+    </Wearable>
+    <ItemContainer capacity="0" maxstacksize="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0" autoinject="false">
+      <Containable items="none" />
+      <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,93,120,29" origin="0.5,0.45" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="oxygensource,weldingtoolfuel" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1" autoinject="true">
+        <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,93,120,29" origin="0.5,0.45" />
+        <Containable items="chem,medical" />
+      </SubContainer>
+    </ItemContainer>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
+      <Containable items="oxygensource,weldingtoolfuel" />
+      <StatusEffect type="OnWearing" target="Contained" targetslot="0">
+        <RequiredItem items="oxygensource" type="Contained" />
+        <Conditional condition="lt 5.0" />
+        <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_warningslow.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true" targetslot="0">
+        <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
+        <Conditional condition="lte 0.0" />
+        <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/eelsuit_warning.ogg" range="500" />
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+  <Item name="Странный скафандр" identifier="ZenitharDS" aliases="renegade_suit" category="Diving" subcategory="ZHFU Модные скафандры гигачадов" tags="diving,deepdiving,divingsuit,light" scale="0.5" fireproof="true" description="Водолазный скафандр. Создан по чертежам Святого флота и создавался с применением инопланетных технологий." allowdroppingonswap="true" impactsoundtag="impact_metal_heavy">
+    <!-- "Smells like worms." -->
+    <Sprite name="Diving Suit Item" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_lockersprites.png" sourcerect="84,0,134,132" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon name="Diving Suit Item" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_lockersprites.png" sourcerect="0,0,64,64" origin="0.5,0.5" />
+    <ContainedSprite name="Diving Suit Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/renegadesuit_inlocker.png" sourcerect="12,30,77,209" depth="0.55" origin="-0.12,-0.13" />
+    <ContainedSprite name="Diving Suit In Horizontal Locker" allowedcontainertags="divingsuitcontainerhorizontal" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_lockersprites.png" sourcerect="14,158,237,50" depth="0.55" origin="0.58,0.5" />
+    <Body radius="45" width="34" density="15" />
+    <!-- I'm just gonna leave this line here because its not like its breaking anything by itself, it just doesn't work yet -->
+    <Holdable slots="RightHand+LeftHand" msg="ItemMsgPickUpUse" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" canbeselected="false" canbepicked="true" pickkey="Use" allowswappingwhenpicked="false" />
+    <Wearable slots="OuterClothes" msg="ItemMsgEquipSelect">
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_lockersprites.png" limb="Head" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" sourcerect="240,32,144,128" origin="0.55,0.6" scale="0.4">
+        <LightComponent range="150.0" lightcolor="255,0,0,250" powerconsumption="10" IsOn="true">
+          <Upgrade gameversion="0.1300.0.3" allowingameediting="false" />
+          <StatusEffect type="OnWearing" target="This,Character" Voltage="1.0" setvalue="true">
+            <Conditional IsDead="false" />
+          </StatusEffect>
+          <LightTexture texture="Content/Lights/light.png" origin="0.5,0.5" size="1.0,1.0" />
+        </LightComponent>
+      </sprite>
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="Torso" inheritlimbdepth="true" hidelimb="true" hideotherwearables="false" inheritorigin="false" inherittexturescale="false" origin="0.6,0.48" sourcerect="0,0,120,256" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="Waist" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.41" sourcerect="8,436,84,89" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightForearm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="198,9,51,120" scale="0.43" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftForearm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="201,138,51,120" scale="0.43" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightArm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="127,8,68,116" scale="0.43" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftArm" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.45" sourcerect="123,139,68,115" scale="0.43" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightHand" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="0,0,1,1" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftHand" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="0,0,1,1" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightThigh" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="84,260,79,140" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftThigh" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.5,0.5" sourcerect="178,260,82,140" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightLeg" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.25,0.5" sourcerect="108,407,64,113" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftLeg" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.25,0.5" sourcerect="187,407,64,113" scale="0.4" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="RightFoot" sound="footstep_armor_heavy" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.45,0.25" sourcerect="8,262,65,95" scale="0.4" rotation="90" />
+      <sprite texture="%ModDir%/Assets/Items/Equipment/DivingSuits/Renegade_diving_suit_body.png" limb="LeftFoot" sound="footstep_armor_heavy" inheritlimbdepth="true" hidelimb="true" hideotherwearables="true" inherittexturescale="false" origin="0.45,0.25" sourcerect="8,262,65,95" scale="0.4" rotation="90" />
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="-100.0" UseHullOxygen="false" />
+      <StatusEffect type="OnWearing" target="Character" HideFace="true" ObstructVision="true" PressureProtection="10000.0" SpeedMultiplier="0.9" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true">
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="500" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop2.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="Contained" Condition="1.0">
+        <Conditional Voltage="gt 0.01" targetcontainer="true" targetgrandparent="true" targetitemcomponent="Powered" />
+        <RequiredItem items="oxygentank" type="Contained" excludebroken="false" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.3" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygentank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" Oxygen="-20.0" Condition="-0.5">
+        <Conditional IsDead="false" />
+        <RequiredItem items="weldingfueltank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" Oxygen="-20.0" Condition="-0.5">
+        <Conditional IsDead="false" />
+        <RequiredItem items="incendiumfueltank" type="Contained" />
+        <Affliction identifier="burn" amount="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.1" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" SpeedMultiplier="1.3" setvalue="true" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <!-- We get to define item-side effects for once so might aswell make use of it -->
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.07" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem identifier="tag_oxygencell1" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem identifier="tag_oxygencell2" type="Contained" />
+      </StatusEffect>
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,gunshotwound,bitewounds,lacerations,bleeding" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="stun" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="huskinfection" damagemultiplier="0.35" probabilitymultiplier="0.3" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="burn,radiationsickness" damagemultiplier="0.45" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="sufforinpoisoning,morbusinepoisoning,cyanidepoisoning,paralysis" damagemultiplier="0.55" probabilitymultiplier="0.5" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="organdamage" damagemultiplier="0.65" probabilitymultiplier="0.32" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="contamination" damagemultiplier="0.0" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.75" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="activesonar" damagemultiplier="0.6" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acoustictrauma" damagemultiplier="0.15" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="vibrationdamage" damagemultiplier="0.5" damagesound="LimbArmor" />
+      <!-- Skyrim Logic -->
+      <SkillModifier skillidentifier="helm" skillvalue="20" />
+      <StatValue stattype="FlowResistance" value="0.9" />
+    </Wearable>
+    <ItemContainer capacity="0" maxstacksize="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0" autoinject="false">
+      <Containable items="none" />
+      <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,93,120,29" origin="0.5,0.45" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="oxygensource,weldingtoolfuel" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+        <Containable items="smallitem" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1" autoinject="true">
+        <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,93,120,29" origin="0.5,0.45" />
+        <Containable items="chem,medical" />
+      </SubContainer>
+    </ItemContainer>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
+      <Containable items="oxygensource,weldingtoolfuel" />
+      <StatusEffect type="OnWearing" target="Contained">
+        <RequiredItem items="oxygensource" type="Contained" />
+        <Conditional condition="lt 5.0" />
+        <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_warnlow.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true">
+        <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
+        <Conditional condition="lte 0.0" />
+        <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/renegade_warnempty.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" />
+    </ItemContainer>
+  </Item>
+  <Item name="MRDSS (скафандр)-«Лазарь»" identifier="zhsu-lazarus-suit" description="MRDSS - «Лазарь» (Medical Rapid Deployment Swimsuit) это скафандр, созданный корпорацией «Hope Medicine» для оказания услуг в боевых условиях. Впрочем с нужным количеством связей можно попробовать получить у них чертежи или даже образец. Внутрь игтегрирована система дыхания, позволяющая дышать внешним воздухом (если таковой имеется), а в ладони интегрирована система автоинъекторов и дефибрилляторов, которые значительно усиливают реанимационные действия и эффективность введённых препаратов. Также стоит отметить удобный медицинский визор. Hope - На здоровьи не экономят!" category="Diving" subcategory="ZHFU Модные скафандры гигачадов" tags="diving,deepdiving,divingsuit,divinggear_wearableindoors,provocative" scale="0.5" fireproof="true" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_heavy">
+    <Price baseprice="1250" soldeverywhere="false">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" />
+      <Price storeidentifier="merchantmilitary" sold="false" />
+      <Price storeidentifier="merchantmine" sold="false" />
+    </Price>
+    <PreferredContainer primary="divingsuitcontainer" spawnprobability="0.0" />
+    <Deconstruct time="30">
+      <Item identifier="titaniumaluminiumalloy" />
+      <Item identifier="steel" />
+      <Item identifier="fulgurium" />
+      <Item identifier="fpgacircuit" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="90" requiresrecipe="true">
+      <RequiredSkill identifier="medical" level="50" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="combatdivingsuit" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="6" />
+      <RequiredItem identifier="fpgacircuit" amount="4" />
+      <RequiredItem identifier="fulgurium" amount="4" />
+      <RequiredItem identifier="oxygeniteshard" amount="4" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Equipment/DivingSuits/icons.png" sourcerect="64,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Diving Suit Item" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_item.png" sourcerect="0,0,148,136" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Diving Suit In Vertical Locker" allowedcontainertags="divingsuitcontainervertical" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_item.png" sourcerect="178,0,75,193" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Diving Suit Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_inlocker.png" sourcerect="12,30,77,209" depth="0.55" origin="-0.12,-0.14" />
+    <ContainedSprite name="Diving Suit In Horizontal Locker" allowedcontainertags="divingsuitcontainerhorizontal" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_item.png" sourcerect="0,193,230,63" depth="0.55" origin="0.6,0.5" />
+    <Body radius="45" width="34" density="15" />
+    <Wearable slots="OuterClothes" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="Diving Suit Helmet Wearable" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.75" hidelimb="true" hideotherwearables="true" sourcerect="420,2,90,94" origin="0.5,0.5">
+        <LightComponent range="200.0" lightcolor="0,255,0,255" powerconsumption="10" IsOn="true" allowingameediting="false">
+          <StatusEffect type="OnWearing" target="This,Character" Voltage="1.0" setvalue="true">
+            <Conditional IsDead="false" />
+          </StatusEffect>
+          <LightTexture texture="Content/Lights/divinghelmetlight.png" origin="0.05, 0.5" size="1.0,1.0" />
+        </LightComponent>
+      </sprite>
+      <sprite name="Lamprey Diving Suit Torso" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="Torso" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true">
+        <LightComponent range="150.0" lightcolor="0,255,0,250" minvoltage="0.5" powerconsumption="10" flicker="0.6" flickerspeed="1.0" IsOn="true" allowingameediting="false">
+          <poweronsound file="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_activate.ogg" range="1000" loop="false" />
+          <StatusEffect type="OnActive" targettype="Contained" Condition="-0.3" comparison="And" targetslot="1" />
+          <StatusEffect type="OnActive" targettype="Contained" Condition="0.15" compairion="And" targetslot="1">
+            <RequiredItem items="fulguriumbatterycell" type="Contained" />
+          </StatusEffect>
+          <LightTexture texture="Content/Lights/light.png" origin="0.5,0.4" size="1.0,1.0" />
+          <IsActive hasstatustag="stabilized" />
+        </LightComponent>
+      </sprite>
+      <sprite name="Lamprey Diving Suit Right Hand" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightHand" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Hand" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Right Lower Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightArm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Lower Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Right Upper Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Upper Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Waist" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="Waist" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Right Thigh" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Thigh" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Right Leg" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Leg" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Left Shoe" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="LeftFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Lamprey Diving Suit Right Shoe" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_body.png" limb="RightFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="0.0" UseHullOxygen="true" />
+      <StatusEffect type="OnWearing" target="Character" HideFace="true" ObstructVision="true" PressureProtection="6000.0" SpeedMultiplier="0.7" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true">
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="500" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop2.ogg" range="500" />
+      </StatusEffect>
+      <statuseffect type="OnWearing" target="Character">
+        <statidentifier stattype="afflictionmultiplier" identifier="cpreffectiveness" value="2.0" />
+        <statidentifier stattype="medicalitemefficiency" value="1.25" />
+      </statuseffect>
+      <!-- Refill oxygen when the suit is contained. -->
+      <StatusEffect type="OnContained" target="Contained" Condition="1.0" targetslot="0" interval="1" disabledeltatime="true">
+        <Conditional Voltage="gt 0.01" targetcontainer="true" targetgrandparent="true" targetitemcomponent="Powered" />
+        <RequiredItem items="oxygentank" type="Contained" excludebroken="false" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1000.0" Condition="-0.45" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem items="oxygentank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1000.0" Condition="-0.45" comparison="And" targetslot="0">
+        <Conditional InWater="true" />
+        <RequiredItem items="oxygentank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" Oxygen="-20.0" Condition="-0.5" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="weldingfueltank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" Oxygen="-20.0" Condition="-0.5" targetslot="0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="incendiumfueltank" type="Contained" targetslot="0" />
+        <Affliction identifier="burn" amount="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1500.0" Condition="-0.15" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1500.0" Condition="-0.15" comparison="And" targetslot="0">
+        <Conditional InWater="true" />
+        <RequiredItem items="oxygenitetank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" SpeedMultiplier="1.3" setvalue="true" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1000.0" Condition="-0.09" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem items="tag_oxygencell1" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1000.0" Condition="-0.09" comparison="And" targetslot="0">
+        <Conditional InWater="true" />
+        <RequiredItem items="tag_oxygencell1" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1500.0" Condition="-0.07" comparison="And" targetslot="0">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem items="tag_oxygencell2" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1500.0" Condition="-0.07" comparison="And" targetslot="0">
+        <Conditional InWater="true" />
+        <RequiredItem items="tag_oxygencell2" type="Contained" targetslot="0" />
+      </StatusEffect>
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,gunshotwound,bitewounds,bleeding" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.4" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="huskinfection" damagemultiplier="0.7" probabilitymultiplier="0.45" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.1" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="poison,paralysis" damagemultiplier="0.25" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="explosiondamage" damagemultiplier="0.5" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="contamination" damagemultiplier="0.1" damagesound="LimbArmor" />
+      <SkillModifier skillidentifier="medical" skillvalue="20" />
+      <ItemComponent>
+        <IsActive HullOxygenPercentage="lt 50" />
+        <StatusEffect type="OnActive" target="Contained,Character" comparison="And" targetslot="0">
+          <RequiredItem items="oxygensource" type="Contained" targetslot="0" />
+          <Conditional condition="lt 5.0" />
+          <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_oxygenlow.ogg" range="500" />
+        </StatusEffect>
+        <StatusEffect type="OnActive" target="Contained" comparison="And" targetslot="0" playsoundonrequireditemfailure="true">
+          <RequiredItem items="oxygensource" type="Contained" targetslot="0" matchonempty="true" />
+          <Conditional condition="lte 0.0" />
+          <Sound file="%ModDir%/Assets/Items/Equipment/DivingSuits/lampreysuit_oxygenempty.ogg" range="500" />
+        </StatusEffect>
+      </ItemComponent>
+    </Wearable>
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
+      <Upgrade gameversion="0.1401.0.0" msg="ItemMsgPickUpUse" />
+    </Holdable>
+    <ItemContainer capacity="0" maxstacksize="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="none" />
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="oxygensource,weldingtoolfuel" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="mobilebattery">
+          <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true">
+            <Conditional IsOn="true" />
+          </StatusEffect>
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="6" maxstacksize="8">
+        <Containable items="chem,medical,syringe" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget maxsightrange="1500" />
+    <StatusHUD drawhudwhenequipped="true" />
+  </Item>
+  <Item name="MLSS-«СинкСьют»" identifier="zhfu-synksuit" description="Костюм прекогнитивной синхронизации обеспечивает носителю возможность активировать одну из наиболее компактных моделей OL-PSL в интегрированном тандеме с MLDS-Omega. Обеспечивает минимальный уровень синхронизации. Вопреки тому, что шина синхронизации имеет примерно в тридцать раз менее сильный синаптический контакт, это позволяет отправлять простые команды и чувствовать часть сенсоров. Для многих этот опыт является первым шажком в операционную палату за настоящим прекогнитивным имплантом. Сам костюм хоть и плохо защищает — отлично уберегает от течения и тупых ранений. Это позволяет продолжать управление даже в условиях борьбы за живучесть." category="Diving" subcategory="ZHFU Модные скафандры гигачадов" tags="smallitem,provocative,diving,deepdiving,divinggear_wearableindoors" fireproof="true" cargocontaineridentifier="metalcrate" hideinmenus="false" HideConditionBar="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="1080" sold="false" minleveldifficulty="33">
+      <Price storeidentifier="merchantoutpost" multiplier="1.3" />
+      <Price storeidentifier="merchantcity" multiplier="1.15" />
+      <Price storeidentifier="merchantresearch" multiplier="1" sold="true" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" />
+      <Price storeidentifier="merchantmine" multiplier="1.2" />
+      <Price storeidentifier="merchantengineering" multiplier="1.2" />
+    </Price>
+    <Deconstruct time="120">
+      <Item identifier="dementonite" />
+      <Item identifier="dementonite" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="elastin" />
+      <Item identifier="elastin" />
+      <Item identifier="elastin" />
+      <Item identifier="elastin" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="helm" level="60" />
+      <RequiredItem identifier="dementonite" amount="2" />
+      <RequiredItem identifier="ballisticfiber" amount="4" />
+      <RequiredItem identifier="pressurestabilizer" amount="2" />
+      <RequiredItem identifier="elastin" amount="4" />
+    </Fabricate>
+    <InventoryIcon name="MLSSinv" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" sourcerect="573,134,90,90" origin="0.5,0.5" />
+    <Sprite name="MLSSground" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" sourcerect="564,53,117,62" depth="0.6" origin="0.5,0.5" />
+    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <ContainedSprite name="SyncSuit Vertical" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/syncsuit_inlocker.png" sourcerect="12,30,77,209" depth="0.55" origin="-0.12,-0.14" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
+      <Upgrade gameversion="0.1401.0.0" msg="ItemMsgPickUpUse" />
+    </Holdable>
+    <Wearable slots="OuterClothes" msg="ItemMsgPickUpSelect" canbepicked="true" pickkey="Select">
+      <sprite name="MLSS Head" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="Head" hidelimb="true" sourcerect="411,36,110,124" origin="0.54,0.6" scale="0.45" />
+      <sprite name="MLSS Torso" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="Torso" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Hand" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Hand" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Lower Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Lower Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Upper Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Upper Arm" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Waist" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Thigh" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Thigh" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Leg" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Leg" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Left Shoe" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="MLSS Right Shoe" texture="%ModDir%/Assets/Items/Equipment/DivingSuits/MLSS.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,lacerations,bitewounds" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="organdamage,explosiondamage" damagemultiplier="0.6" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="concussion" damagemultiplier="0.4" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="stun" damagemultiplier="0.25" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="hallucinating" damagemultiplier="1.5" />
+      <StatValue stattype="FlowResistance" value="0.9" />
+      <StatusEffect type="OnWearing" target="Character" HideFace="true" LowPassMultiplier="0.5" setvalue="true" disabledeltatime="true" />
+      <CustomInterface drawhudwhenequipped="true">
+        <GuiFrame relativesize="0.12,0.08" anchor="BottomLeft" absoluteoffset="20,148" style="ItemUI" />
+        <TickBox text="Интерфейс" IsOn="false">
+          <StatusEffect type="OnUse" target="This" IsOn="true">
+            <Hook name="zhfu_checkbox_toggle" custom="on" />
+          </StatusEffect>
+          <StatusEffect type="OnSecondaryUse" target="This" IsOn="false">
+            <Hook name="zhfu_checkbox_toggle" custom="off" />
+          </StatusEffect>
+        </TickBox>
+      </CustomInterface>
+      <StatusEffect type="OnWearing" target="Character" HideFace="false" ObstructVision="false" PressureProtection="12000.0" SpeedMultiplier="1.05" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true">
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="500" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop2.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="Contained" Condition="1.0" targetslot="0" interval="1" disabledeltatime="true">
+        <Conditional Voltage="gt 0.01" targetcontainer="true" targetgrandparent="true" targetitemcomponent="Powered" />
+        <RequiredItem items="oxygentank" type="Contained" excludebroken="false" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.4" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem identifier="oxygentank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.4" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional InWater="true" />
+        <RequiredItem identifier="oxygentank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="-100.0" Oxygen="-20.0" Condition="-0.37">
+        <Conditional IsDead="false" />
+        <RequiredItem identifier="weldingfueltank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="-100.0" Oxygen="-20.0" Condition="-0.37">
+        <RequiredItem identifier="incendiumfueltank" type="Contained" />
+        <Affliction identifier="burn" amount="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.22" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem identifier="oxygeniteshard" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.22" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional InWater="true" />
+        <RequiredItem identifier="oxygeniteshard" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem identifier="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional InWater="true" />
+        <RequiredItem identifier="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.1" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem identifier="tag_oxygencell1" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.1" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional InWater="true" />
+        <RequiredItem identifier="tag_oxygencell1" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HullOxygenPercentage="lt 50" />
+        <Conditional InWater="false" />
+        <RequiredItem identifier="tag_oxygencell2" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.05" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional InWater="true" />
+        <RequiredItem identifier="tag_oxygencell2" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="0.0" UseHullOxygen="true" />
+    </Wearable>
+    <ItemContainer autofill="False" capacity="1" maxstacksize="1" hideitems="true">
+      <ContainedStateIndicator texture="Content/UI/ContainerIndicators.png" sourcerect="0,96,120,24" />
+      <Containable identifiers="oxygentank,weldingfueltank,oxygeniteshard,oxygenitetank,incendiumfueltank,oxygensource" />
+      <StatusEffect type="OnWearing" target="Contained">
+        <RequiredItem items="oxygensource" type="Contained" />
+        <Conditional condition="lt 5.0" />
+        <Sound file="Content/Items/WarningBeepSlow.ogg" range="500" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true">
+        <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
+        <Conditional condition="lte 0.0" />
+        <Sound file="Content/Items/WarningBeep.ogg" range="500" />
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+</Items>

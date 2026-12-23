@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="textdisplaylb" scale="0.5">
+    <Upgrade gameversion="1.0.22.0" scale="0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/BaroCraftables/Assets/Items/labelsSL.png" depth="0.65" sourcerect="3,2,187,49" />
+    <Fabricate suitablefabricators="fabricatorm" requiredtime="10">
+      <RequiredSkill identifier="electrical" level="25" />
+      <Requireditem identifier="fpgacircuit" amount="2" />
+      <Requireditem identifier="plastic" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="fpgacircuit" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" hudpriority="20" depth="9">
+      <GuiFrame relativesize="0.15,0.15" anchor="BottomCenter" absoluteoffset="20,20" style="ItemUI" />
+      <Button text="Rotation 0">
+        <StatusEffect type="OnUse" targettype="This" rotation="0" setvalue="true" />
+      </Button>
+      <Button text="Rotation 90">
+        <StatusEffect type="OnUse" targettype="This" rotation="90" setvalue="true" />
+      </Button>
+      <Button text="Rotation 180">
+        <StatusEffect type="OnUse" targettype="This" rotation="180" setvalue="true" />
+      </Button>
+      <Button text="Rotation 270">
+        <StatusEffect type="OnUse" targettype="This" rotation="270" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <ItemLabel scrollable="true" padding="10,5,10,12" textcolor="1,1,1,1">
+      <Upgrade gameversion="0.12.0.0" padding="10,5,10,12" />
+    </ItemLabel>
+    <LightComponent range="0.0" lightcolor="255,255,255,0" IsOn="true" castshadows="false" alphablend="false">
+      <Upgrade gameversion="0.17.15.0" range="0" />
+      <sprite texture="%ModDir%/Ripoffs/BaroCraftables/Assets/Items/labelsSL.png" sourcerect="1,57,174,39" depth="0.025" origin="0.5,0.5" alpha="1.0" />
+    </LightComponent>
+    <Body width="126" height="48" density="40" />
+    <Holdable selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="itemmsgdetachcrowbar" PickingTime="10.0" aimpos="35,-10" handle1="0,0" attachable="true" attachedbydefault="true" aimable="true">
+      <requireditem identifier="crowbar" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" setvalue="true" />
+    </Holdable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <requireditem items="screwdriver" type="Equipped" />
+      <input name="set_text" displayname="connection.set_text" fallbackdisplayname="connection.setoutput" />
+      <input name="set_color" displayname="connection.setcolor" />
+      <input name="set_text_color" displayname="connection.settextcolor" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="" identifier="textdisplaysb" scale="0.5">
+    <Upgrade gameversion="1.0.22.0" scale="0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/BaroCraftables/Assets/Items/labelsSL.png" depth="0.65" sourcerect="4,102,97,49" />
+    <Fabricate suitablefabricators="fabricatorm" requiredtime="10">
+      <RequiredSkill identifier="electrical" level="25" />
+      <Requireditem identifier="fpgacircuit" amount="2" />
+      <Requireditem identifier="plastic" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="fpgacircuit" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" hudpriority="20" depth="9">
+      <GuiFrame relativesize="0.15,0.15" anchor="BottomCenter" absoluteoffset="20,20" style="ItemUI" />
+      <Button text="Rotation 0">
+        <StatusEffect type="OnUse" targettype="This" rotation="0" setvalue="true" />
+      </Button>
+      <Button text="Rotation 90">
+        <StatusEffect type="OnUse" targettype="This" rotation="90" setvalue="true" />
+      </Button>
+      <Button text="Rotation 180">
+        <StatusEffect type="OnUse" targettype="This" rotation="180" setvalue="true" />
+      </Button>
+      <Button text="Rotation 270">
+        <StatusEffect type="OnUse" targettype="This" rotation="270" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <ItemLabel scrollable="true" padding="10,5,10,12" textcolor="1,1,1,1">
+      <Upgrade gameversion="0.12.0.0" padding="10,5,10,12" />
+    </ItemLabel>
+    <LightComponent range="0.0" lightcolor="255,255,255,0" IsOn="true" castshadows="false" alphablend="false">
+      <Upgrade gameversion="0.17.15.0" range="0" />
+      <sprite texture="%ModDir%/Ripoffs/BaroCraftables/Assets/Items/labelsSL.png" sourcerect="2,155,90,39" depth="0.025" origin="0.5,0.5" alpha="1.0" />
+    </LightComponent>
+    <Body width="126" height="48" density="40" />
+    <Holdable selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="itemmsgdetachcrowbar" PickingTime="10.0" aimpos="35,-10" handle1="0,0" attachable="true" attachedbydefault="true" aimable="true">
+      <requireditem identifier="crowbar" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" setvalue="true" />
+    </Holdable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <requireditem items="screwdriver" type="Equipped" />
+      <input name="set_text" displayname="connection.set_text" fallbackdisplayname="connection.setoutput" />
+      <input name="set_color" displayname="connection.setcolor" />
+      <input name="set_text_color" displayname="connection.settextcolor" />
+    </ConnectionPanel>
+  </Item>
+</Items>

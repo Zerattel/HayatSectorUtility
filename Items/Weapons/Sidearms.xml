@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Револьвер ''Шершень''" identifier="hornet" description="Модификация крупнокалиберного револьвера которая ведёт гибридный огонь не слабо разгоняя патроны. Вледелец этой пушки Капитан Зенитар Роберт" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" scale="0.445" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Atlases/weaponsinv.png" sourcerect="277,0,54,80" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Atlases/pistols.png" sourcerect="101,154,129,62" depth="0.55" origin="0.5,0.5" />
+    <Body width="72" height="40" density="50" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-50,-4" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="1.15" reloadnoskill="2.25" reloadskillrequirement="70" barrelpos="45,11" spread="1" unskilledspread="10" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.3" holdtrigger="true">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <Sound file="%ModDir%/Assets/Audio/rsh121.ogg" type="OnUse" range="3000" volume="1.25" selectionmode="Random" />
+      <Sound file="%ModDir%/Assets/Audio/rsh122.ogg" type="OnUse" range="3000" volume="1.25" />
+      <ChargeSound file="%ModDir%/Assets/Audio/doubleaction.ogg" range="1000" volume="1.25" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="14.0,14.0" colormultiplier="255,200,200,200" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="50.0" />
+      </StatusEffect>
+      <RequiredItems items="hornet_round" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="85" />
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="5" hideitems="true" containedstateindicatorstyle="bullet">
+      <Containable items="hornet_round" />
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="5000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="titaniumaluminiumalloy" />
+      <Item identifier="carbon" />
+      <Item identifier="thorium" />
+    </Fabricate>
+    <Deconstruct time="5">
+      <Item identifier="titaniumaluminiumalloy" />
+      <Item identifier="lead" outcondition="0.5" />
+    </Deconstruct>
+  </Item>
+  <Item name="Боеприпас к Шершню" identifier="hornet_round" interactthroughwalls="true" description="Не малый патрон. Очень похож на боеприпас Бомбарды." cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo" scale="0.2" maxstacksize="15" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="hornet" minamount="5" maxamount="5" spawnprobability="0.85" />
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="5" spawnprobability="0.05" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.06" />
+    <Fabricate requiredtime="30" suitablefabricators="fabricator" amount="6">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="titanium" />
+    </Fabricate>
+    <Deconstruct time="5">
+      <Item identifier="flashpowder" outcondition="0.5" />
+      <Item identifier="lead" outcondition="0.5" />
+    </Deconstruct>
+    <InventoryIcon name="arvolverroundinv" texture="%ModDir%/Assets/Items/Weapons/Atlases/ammo.png" sourcerect="0,280,88,102" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Atlases/ammo.png" sourcerect="642,150,13,63" depth="0.15" origin="0.5,0.5" />
+    <Body width="29" height="10" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,125,125,175" scalemultiplier="1,0.6" />
+      <Attack structuredamage="15" targetforce="17" itemdamage="20" severlimbsprobability="0.25" penetration="0.45">
+        <Affliction identifier="bleeding" strength="30" />
+        <Affliction identifier="bleeding" strength="30" probability="0.2" />
+        <Affliction identifier="gunshotwound" strength="35" />
+        <Affliction identifier="explosiondamage" strength="15" probability="0.25" />
+        <Affliction identifier="stun" strength="0.5" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="2" scalemax="3" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+</Items>

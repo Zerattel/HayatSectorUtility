@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item identifier="drone_handle" tags="drone_handle" name="Поручень дрона" scale="0.5" category="Misc">
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="906,769,73,38" depth="0.51" origin="0.5,0.5" />
+    <Body width="73" height="38" density="15" />
+    <Controller selectkey="Select" canbeselected="true" drawhudwhenactive="false">
+  </Controller>
+    <Holdable attachable="true" canbepicked="false">
+  </Holdable>
+  </Item>
+  <Item name="Прекогнитивный прокси-контроль" identifier="zhfu-proxycontrol" description="" category="Equipment" nonplayerteaminteractable="True" Tags="smallitem" scale="0.5">
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="0,0,1,1" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/InventoryIconAtlas.png" sourcerect="0,0,1,1" depth="0.6" origin="0.5,0.5" />
+    <Body width="20" height="20" density="5" />
+    <!-- важное добавление -->
+    <Holdable slots="RightHand" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="onnotcontained" target="This" disabledeltatime="true">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <RemoteController target="navterminal" onlyinownsub="false" msg="ItemMsgInteractSelect" AllowInGameEditing="false" drawhudwhenequipped="true" />
+  </Item>
+</Items>

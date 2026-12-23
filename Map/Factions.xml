@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+<Faction identifier="noblefleet" initialreputation="0" minreputation="-100" maxreputation="100" menuorder="0" controlledoutpostpercentage="60" opposingfaction="dunar">
+    <Icon name="noblefleetIcon" texture="%ModDir%/Assets/Images/factions.png" sourcerect="0,682,128,128" color="200,50,50,255"/>
+    <IconSmall name="noblefleetIconSmall" texture="%ModDir%/Assets/Images/factions.png" sourcerect="0,810,50,50"/>
+    <Portrait name="noblefleetPortrait" texture="%ModDir%/Assets/Images/factions.png" sourcerect="0,0,853,341" />
+    <Hireable npcsetidentifier="noblecoalitionoutpost" npcidentifier="hireableadmiral" minreputation="20" />
+    <Hireable npcsetidentifier="noblecoalitionoutpost" npcidentifier="hireablehfengineer" minreputation="20" />
+    <Hireable npcsetidentifier="noblecoalitionoutpost" npcidentifier="hireablexenogenetic" minreputation="20" />
+    <AutomaticMission leveltype="LocationConnection" missiontag="noblefleetattack" minreputation="-100" maxreputation="-50" MaxDistanceFromFactionOutpost="3" DisallowBetweenOtherFactionOutposts="true" minprobability="0.2" maxprobability="0.01"/>
+  </Faction>
+  <Faction identifier="dunar" initialreputation="0" minreputation="-100" maxreputation="100" menuorder="0" controlledoutpostpercentage="60" opposingfaction="noblefleet">
+    <Icon name="dunarIcon" texture="%ModDir%/Assets/Images/factions.png" sourcerect="128,682,128,128" color="200,180,80,255"/>
+    <IconSmall name="dunarIconSmall" texture="%ModDir%/Assets/Images/factions.png" sourcerect="50,810,50,50"/>
+    <Portrait name="dunarPortrait" texture="%ModDir%/Assets/Images/factions.png" sourcerect="0,341,853,341" />
+    <Hireable npcsetidentifier="klemantisoutpost" npcidentifier="hireabledunarminer" minreputation="20" />
+    <Hireable npcsetidentifier="klemantisoutpost" npcidentifier="hireablesupplychief" minreputation="20" />
+    <AutomaticMission leveltype="LocationConnection" missiontag="dunarattack" minreputation="-100" maxreputation="-50" MaxDistanceFromFactionOutpost="3" DisallowBetweenOtherFactionOutposts="true" minprobability="0.2" maxprobability="0.01"/>
+  </Faction>
+<Override>
+
+  <Faction identifier="separatists" initialreputation="-10" minreputation="-100" maxreputation="100" menuorder="1" controlledoutpostpercentage="40" opposingfaction="coalition">
+    <Icon name="SeparatistIcon" texture="%ModDir%/Assets/Images/factions.png" sourcerect="256,682,128,128" color="215,156,85,255"/>
+    <IconSmall name="SeparatistIconSmall" texture="%ModDir%/Assets/Images/factions.png" sourcerect="100,810,50,50"/>
+    <Portrait name="SeparatistPortrait" texture="Content/UI/Server/ServerAtlas1.png" sourcerect="0,342,852,340"/>
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistsecurityofficer" minreputation="20"/>
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistengineer" minreputation="20" />
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistmechanic" minreputation="20" />
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistmedic" minreputation="20" />
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistsecurityofficerveteran" minreputation="50"/>
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistengineerveteran" minreputation="50" />
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistmechanicveteran" minreputation="50" />
+    <Hireable npcsetidentifier="outpostnpcs1" npcidentifier="hireableseparatistmedicveteran" minreputation="50" />
+    <AutomaticMission leveltype="LocationConnection" missiontag="separatistattack" minreputation="-100" maxreputation="-50" MaxDistanceFromFactionOutpost="3" DisallowBetweenOtherFactionOutposts="true" minprobability="0.2" maxprobability="0.01"/>
+  </Faction>
+  
+</Override>
+</Factions>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Заправочная станция" identifier="fuelrefillstation" tags="container,concentratedweldingrefill" category="Machines" subcategory="ZHFU Корабельное оборудование" description="Корабельная станция для дозаправки сварочных баллонов и огнетушителей из подходящих канистр. Требует электропитания." scale="0.5" isshootable="true" requireaimtouse="true" impactsoundtag="impact_metal_heavy">
+    <Sprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" depth="0.786" sourcerect="0,0,185,346" origin="0.5,0.5" />
+    <!-- DecorativeSprite to display the concentrated welding fuel canister when it is contained -->
+    <DecorativeSprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="186,0,56,284" depth="0.785" origin="1.35,0.44" comparison="And">
+      <IsActiveConditional HasTag="largeconcentratedweldingfueltank" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <!-- DecorativeSprite to display the concentrated welding fuel tank when it is contained -->
+    <DecorativeSprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="300,132,22,56" depth="0.785" origin="-0.09,1.68" comparison="And">
+      <IsActiveConditional HasTag="weldingfuel" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <!-- DecorativeSprite to display the extinguisher fuel canister when it is contained -->
+    <DecorativeSprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="243,0,56,284" depth="0.785" origin="1.35,0.44" comparison="And">
+      <IsActiveConditional HasTag="extinguisherfuelcanister" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <!-- DecorativeSprite to display the fire extinguisher when it is contained -->
+    <DecorativeSprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="300,192,31,94" depth="0.785" origin="-1.37,1" comparison="And">
+      <IsActiveConditional HasTag="fireextinguisher" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <Body width="184" height="345" density="20" />
+    <CustomInterface drawhudwhenequipped="false" canbeselected="true" selectkey="Select">
+      <GuiFrame relativesize="0.1,0.1" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <Button text="interaction.hsu_refill">
+        <StatusEffect type="OnUse" target="This">
+          <Conditional IsOn="true" targetitemcomponent="LightComponent" />
+          <Sound file="%ModDir%/Assets/Items/Ship/Refueling/CompressorStop.ogg" loop="false" range="500" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="This">
+          <Hook name="hsu_refill_toggle" />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
+    <LightComponent LightColor="0,0,0,0" IsOn="false" powerconsumption="400" minvoltage="0.5" range="0" castshadows="false" allowingameediting="false" canbeselected="false">
+      <Sound file="%ModDir%/Assets/Items/Ship/Refueling/CompressorLoop.ogg" type="OnActive" loop="true" range="500" />
+      <StatusEffect type="OnActive" target="This">
+        <Hook name="hsu_refill_tick" />
+      </StatusEffect>
+    </LightComponent>
+    <Deconstruct time="10">
+      <Item identifier="steel" amount="2" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="false">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <!-- ItemComponent is used to turn the LightComponent off and reset the timeframe, if one of the contained items was removed during refilling -->
+    <!-- CONCENTRATED WELDING FUEL REFILL -->
+    <!-- FIRE EXTINGUISHER REFILL -->
+    <Holdable slots="RightHand+LeftHand" canbeselected="true" selectkey="Select" canbepicked="true" pickkey="Action" PickingTime="5" attachable="true" holdpos="70,-40" handle1="-60,30" handle2="-20,50">
+      <RequiredItem items="wrench" type="Equipped" />
+      <!-- slow down the character carrying the device -->
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.3" PropulsionSpeedMultiplier="0.3" setvalue="true" duration="0.1" />
+      <!-- drop contained items if the device is detached -->
+      <StatusEffect type="OnContained" target="This">
+        <DropContainedItems />
+      </StatusEffect>
+      <!-- tag the device with "canrefill" if both required items for a refill are contained -->
+      <StatusEffect type="Always" target="This">
+        <Hook name="hsu_refill_watchdog" />
+      </StatusEffect>
+    </Holdable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="MistSmoke" particlespersecond="60" anglemin="0" anglemax="360" distancemin="0" distancemax="10" velocitymin="0" velocitymax="20" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particleamount="5" emitinterval="2" particlespersecond="5" anglemax="360" distancemax="30" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+    <ItemContainer canbeselected="true" selectkey="Select" capacity="1" maxstacksize="1" hideitems="true">
+      <GuiFrame relativesize="0.11,0.17" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI" />
+      <SlotIcon slotindex="0" texture="%ModDir%/Assets/Items/Ship/Refueling/IconsAtlas.png" sourcerect="510,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+      <Containable items="concentratedweldingfuelcanister,extinguisherfuelcanister" />
+      <SubContainer capacity="1">
+        <Containable items="concentratedweldingfueltank,weldingfueltank,extinguisher" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+</Items>

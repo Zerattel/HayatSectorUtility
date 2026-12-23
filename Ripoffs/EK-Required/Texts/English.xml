@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.ek_chaingunammoexplosive>Explosive Chaingun Ammunition Box</entityname.ek_chaingunammoexplosive>
+  <entitydescription.ek_chaingunammoexplosive>Explosive ammunition for the chaingun. Explodes on impact, but contains less ammunition per box.</entitydescription.ek_chaingunammoexplosive>
+  <entityname.ek_chaingunboltexplosive>Explosive Chaingun Bolt</entityname.ek_chaingunboltexplosive>
+  <entitydescription.ek_chaingunboltexplosive />
+  <entityname.ekgunnery_periscopesonar_style1>Sonar Fire-Control System</entityname.ekgunnery_periscopesonar_style1>
+  <entitydescription.ekgunnery_periscopesonar_style1>Fire-control system linked to the submarine's sonar array. Designed for engaging targets at long-range via sonar instrumentation.</entitydescription.ekgunnery_periscopesonar_style1>
+  <entityname.ekgunnery_heavyrailgunshellrack2>Heavy Railgun Shell Rack</entityname.ekgunnery_heavyrailgunshellrack2>
+  <entitydescription.ekgunnery_heavyrailgunshellrack2 />
+  <entityname.ek_heavyrailgunshell>Heavy Railgun Shell</entityname.ek_heavyrailgunshell>
+  <entitydescription.ek_heavyrailgunshell>Basic shell for a heavy railgun.</entitydescription.ek_heavyrailgunshell>
+  <entityname.ek_light_chaingunammo>Light Chaingun Ammunition Box</entityname.ek_light_chaingunammo>
+  <entitydescription.ek_light_chaingunammo>Conventional ammunition for a chaingun turret.</entitydescription.ek_light_chaingunammo>
+  <entityname.ek_light_chaingunround>Light Chaingun Turret Round</entityname.ek_light_chaingunround>
+  <entitydescription.ek_light_chaingunround />
+  <entityname.ek_light_chaingunloader>Light Chaingun Loader</entityname.ek_light_chaingunloader>
+  <entitydescription.ek_light_chaingunloader>Feeds chaingun ammunition into a linked chaingun turret.</entitydescription.ek_light_chaingunloader>
+  <entityname.ek_heavyrailgunloader>Heavy Railgun Loader (Small)</entityname.ek_heavyrailgunloader>
+  <entitydescription.ek_heavyrailgunloader>Feeds heavy railgun ammunition into a linked railgun turret.</entitydescription.ek_heavyrailgunloader>
+  <entityname.ek_heavyrailgunturret>Heavy Railgun</entityname.ek_heavyrailgunturret>
+  <entitydescription.ek_heavyrailgunturret>Large diameter railgun with formidable stopping power. Requires an even greater energy supply to fire than a standard railgun.</entitydescription.ek_heavyrailgunturret>
+  <entityname.ekgunnery_meleespikessmall7b>Shell Spike (Small)</entityname.ekgunnery_meleespikessmall7b>
+  <entitydescription.ekgunnery_meleespikessmall7b>A rugged metal spike attached to the submarine. Crude but effective defensive measure.</entitydescription.ekgunnery_meleespikessmall7b>
+  <entityname.ek_minigunturret>Light Rotary Chaingun</entityname.ek_minigunturret>
+  <entitydescription.ek_minigunturret>Conventional weapons system with a very high rate of fire utilizing self-propelled cartridges. Has a short windup period.</entitydescription.ek_minigunturret>
+  <entityname.ekgunnery_modularmissile_pump1>Missile Pump</entityname.ekgunnery_modularmissile_pump1>
+  <entitydescription.ekgunnery_modularmissile_pump1>Component of modular shuttle-based munitions. Buoyancy control.</entitydescription.ekgunnery_modularmissile_pump1>
+  <entityname.ekgunnery_modularmissile_transducer1>Missile Transducer 1</entityname.ekgunnery_modularmissile_transducer1>
+  <entitydescription.ekgunnery_modularmissile_transducer1>Component of modular shuttle-based munitions. Remote camera and sonar data feed.</entitydescription.ekgunnery_modularmissile_transducer1>
+  <entityname.ekutility_craterack_freezer>Climate-Controlled Crate Rack</entityname.ekutility_craterack_freezer>
+  <entitydescription.ekutility_craterack_freezer>An enclosed crate shelf with controls for temperature or humidity sensitive cargo. Requires electricity. ( Place by pressing aim + use )</entitydescription.ekutility_craterack_freezer>
+  <entityname.ekutility_handtruck_reactorfuel>Fuelrod Handling Truck</entityname.ekutility_handtruck_reactorfuel>
+  <entitydescription.ekutility_handtruck_reactorfuel>A hand truck with shielded pig for moving fuel rods outside the reactor.</entitydescription.ekutility_handtruck_reactorfuel>
+  <entityname.ekutility_placeableterminal>Portable Terminal</entityname.ekutility_placeableterminal>
+  <entitydescription.ekutility_placeableterminal>Outputs a user-submitted string.</entitydescription.ekutility_placeableterminal>
+  <entityname.ekutility_placeablefabricator>Portable Fabricator</entityname.ekutility_placeablefabricator>
+  <entitydescription.ekutility_placeablefabricator>A machine capable of manufacturing a wide range of items out of basic raw materials. ( Place by pressing aim + use )</entitydescription.ekutility_placeablefabricator>
+  <entityname.ekutility_placeablefabricator_adaptive>Portable Fabricator (Adaptive)</entityname.ekutility_placeablefabricator_adaptive>
+  <entitydescription.ekutility_placeablefabricator_adaptive>An improved fabricator unit with adaptive control computer and improved manufacturing tolerances. Lower calibration skill requirements. ( Place by pressing aim + use )</entitydescription.ekutility_placeablefabricator_adaptive>
+  <entityname.ekutility_arcwelder>Arc Welder</entityname.ekutility_arcwelder>
+  <entitydescription.ekutility_arcwelder>Electrically powered welding tool which utilizes a heavy electrode to create arcs of plasma.</entitydescription.ekutility_arcwelder>
+</infotexts>

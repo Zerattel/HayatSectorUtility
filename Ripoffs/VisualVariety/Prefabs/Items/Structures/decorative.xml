@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<prefabs>
+  <fin name="Periscope Mast 2 midpiece" identifier="periscope 2 midpiece" scale="0.41" description="a periscope" body="false">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Items/Structures/periscopes.png" sourcerect="132,509,122,91" depth="0.985" origin="0.5,0.5" />
+  </fin>
+  <fin name="Periscope Mast 3 midpiece" identifier="periscope 3 midpiece" scale="0.41" description="a middle piece of the periscope mast" body="false">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Items/Structures/periscopes.png" sourcerect="261,502,109,87" depth="0.985" origin="0.5,0.5" />
+  </fin>
+  <fin name="Periscope Mast 1" identifier="periscope mast 1" scale="0.41" description="a periscope mast" body="false" resizevertical="true">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Items/Structures/periscopes.png" sourcerect="17,442,56,360" depth="0.985" origin="0.5,0.5" />
+  </fin>
+  <fin name="Periscope Mast 2 base" identifier="periscope mast 2 base" scale="0.41" description="a periscope mast" body="false" resizevertical="true">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Items/Structures/periscopes.png" sourcerect="164,600,58,416" depth="0.985" origin="0.5,0.5" />
+  </fin>
+  <fin name="Periscope Mast 3" identifier="periscope mast 3" scale="0.41" description="a periscope mast, too" body="false" resizevertical="true">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Items/Structures/periscopes.png" sourcerect="262,610,87,408" depth="0.985" origin="0.5,0.5" />
+  </fin>
+  <FrontG2p2 name="Front G2 p2_dec" identifier="subfrontg2p2_deco" description="Submarine front C temp, adapted to fit railgun launch hatches" scale="1.5" body="true" bodywidth="300" bodyheight="120" bodyrotation="90" bodyoffset="0,0" castshadow="false" health="400">
+    <sprite texture="Content/Map/MiscStructures.png" sourcerect="635,149,219,223" depth="0.01" origin="0.5,0.5" />
+  </FrontG2p2>
+</prefabs>

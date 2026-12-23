@@ -1,0 +1,672 @@
+# Ворожeя / HSU — локальный порт зависимостей
+
+## Назначение папки
+
+Ripoffs — слой совместимости для Fading Light. Его задача — сохранить внешний вид, проводку, размещение и идентификаторы объектов существующих подлодок без необходимости включать старые крупные контентные моды целиком. Это не самостоятельный игровой мод и не источник нового баланса.
+
+Полностью перенесён только сегмент EK Dockyard. Остальные объекты отбирались по фактическим зависимостям субмарин; HE-станки являются временными нефункциональными префабами с сохранённой проводкой, которые впоследствии переопределит мод Сурви. У всех EK-префабов в этой папке удалены рецепты изготовления и цены/доступность в магазинах: предметы предназначены для редактора и сценарного размещения, а не для ванильной экономики. Разборка и прочие игровые характеристики не менялись.
+
+Оригинальные моды и их авторство указаны ниже. Публикация исходников HSU не является лицензией на чужие ассеты.
+
+
+Использован дамп загрузки и Vorozheya.sub. Исходная субмарина не изменена. Manna/WB Buildables оставлен отдельным модом.
+Полностью перенесён только EK Dockyard (495 уникальных item/structure из EK Mods Definitive Edition); остальные пакеты выборочно.
+Не включать старый EK, полную Definitive Edition или исходные порты параллельно HSU: общие идентификаторы.
+Весь импорт находится в Ripoffs/. Для будущей публикации необходимо отдельно проверить права на сторонние ресурсы.
+
+## Разделы
+- BaroCraftables: 12 определений
+- EK-Dockyard: 495 определений
+- EK-Required: 20 определений
+- EnhancedArmaments: 2 определений
+- HungryEuropans-Stubs: 22 определений
+- NewHorizons: 15 определений
+- TalentRework: 2 определений
+- VisualVariety: 15 определений
+
+## Заготовки Hungry Europans (не работают)
+Сохранены идентификаторы, основная графика, геометрия и пассивные контейнеры. У 16 станков доступны панели проводки, из них 15 имеют power_in. Все 5 сохранённых проводных подключений Ворожеи совпадают с клеммами новых префабов. Убраны фабрикация/рецепты/автозаполнение/питание/эффекты еды и автоматизация. Сурви может заменить их по тем же ID.
+- coffeemachine
+- he-blender
+- he-bottleprinter
+- he-brewkettle
+- he-coolercrate
+- he-cuttingboard
+- he-dishwasher
+- he-dishwashermobile
+- he-distiller
+- he-electricgrill
+- he-fryer
+- he-kitchencounter
+- he-kitchencounter2
+- he-liquorcrateshelf
+- he-liquorcrateshelfsmall
+- he-liquordisplayshelf
+- he-oven
+- he-refillstation
+- he-refrigerator
+- he-refrigeratornobattery
+- he-stove
+- sink
+
+## Не переносилось намеренно (остатки на Ворожее)
+- bananacigar (экземпляров на лодке: 1)
+- drugpipe (экземпляров на лодке: 2)
+- he-cookingoil (экземпляров на лодке: 2)
+- he-emptycup (экземпляров на лодке: 4)
+- he-emptyglass (экземпляров на лодке: 4)
+- he-emptyshaker (экземпляров на лодке: 2)
+- he-flour (экземпляров на лодке: 1)
+- he-hammerheadmeatchunk (экземпляров на лодке: 4)
+- he-hose (экземпляров на лодке: 1)
+- he-kegwater (экземпляров на лодке: 2)
+- he-ketchup (экземпляров на лодке: 2)
+- he-pepper (экземпляров на лодке: 2)
+- he-pot (экземпляров на лодке: 1)
+- he-rawnuggets (экземпляров на лодке: 1)
+- he-salt (экземпляров на лодке: 3)
+- he-sugar (экземпляров на лодке: 2)
+- he-teakettle (экземпляров на лодке: 1)
+- he-water (экземпляров на лодке: 12)
+- he-waterfilter (экземпляров на лодке: 1)
+- heexp-bagofrice (экземпляров на лодке: 1)
+- holymead (экземпляров на лодке: 7)
+- magazine1 (экземпляров на лодке: 1)
+- magazine6 (экземпляров на лодке: 1)
+
+Portal Walls: в Vorozheya.sub нет идентификаторов из установленных Portal 2 Back Wall Textures2 и Decals; перенос не производился.
+Старые журналы magazine1/magazine6, HolyMead, drugpipe не возвращались; HE-еда и переносные инструменты не импортировались по ТЗ.
+Два устаревших типа сущностей из ванили (ladder, opdeco_diningtablesmall) имеют одноимённый актуальный префаб другого типа; игра умеет конвертировать, субмарину не меняла.
+
+## Найденные посторонние ошибки
+- Активный старый EK: устаревшие ссылки ballastflora_burned.png. Локальный порт использует более новую Definitive Edition.
+- Отсутствующий звуковой файл plasmaThrusterLoop в исходнике EK заменён ванильным Engine.ogg, ошибочный двойной %%ModDir исправлен. Четыре исходные области спрайтов ограничены размерами современных ванильных атласов.
+- HSU: опечатка звукового ActionType OnSecondaryUseUse исправлена.
+- HSU CSharp/Client/mm.cs: конфликт компиляции сборки с HayatFabricatorClient/MonoMod; не редактировался.
+- WB Buildables: ошибка Lua shield.lua AddDamage; исходный Manna не изменялся.
+- Предупреждение о HFRanks.png (1000×327) и потоковых аудиофайлах не является отсутствием префабов.
+
+## Реестр портов
+- item advancedperiscope — NewHorizons (3590987111) / HayatItemCore/Items/Weapons/Turrets/turrets.xml
+- item ammo shelf — BaroCraftables (2499918466) / Items/containers.xml
+- item botfirefighterhelmet — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item chaingunammoboxdepletedfuel — TalentRework (3447049360) / Talents/Engineer/Items/NewTalentItems.xml
+- item co2grenade — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item co2item — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item coffeemachine — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item copperwire — NewHorizons (3590987111) / HayatItemCore/items/Materials/materials.xml
+- item depletedfuelchaingunbolt — TalentRework (3447049360) / Talents/Engineer/Items/NewTalentItems.xml
+- item effect_flashlightdirectionalmode — NewHorizons (3590987111) / HayatItemCore/Items/Misc/effects.xml
+- item effect_flashlightradialmode — NewHorizons (3590987111) / HayatItemCore/Items/Misc/effects.xml
+- item ek_chaingunammoexplosive — Dockyard (3454053631) / Items/Weapons/ekgunnery_ammunition.xml
+- item ek_chaingunboltexplosive — Dockyard (3454053631) / Items/Weapons/ekgunnery_ammunition.xml
+- item ek_heavyrailgunloader — Dockyard (3454053631) / Items/Weapons/ekgunnery_loaders.xml
+- item ek_heavyrailgunshell — Dockyard (3454053631) / Items/Weapons/ekgunnery_ammunition.xml
+- item ek_heavyrailgunturret — Dockyard (3454053631) / Items/Weapons/ekgunnery_turrets.xml
+- item ek_light_chaingunammo — Dockyard (3454053631) / Items/Weapons/ekgunnery_ammunition.xml
+- item ek_light_chaingunloader — Dockyard (3454053631) / Items/Weapons/ekgunnery_loaders.xml
+- item ek_light_chaingunround — Dockyard (3454053631) / Items/Weapons/ekgunnery_ammunition.xml
+- item ek_minigunturret — Dockyard (3454053631) / Items/Weapons/ekgunnery_turrets.xml
+- item ekdockyard_advancedvent — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_alarmbuzzer_ek1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_battery_style1 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_battery_style2 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_battery_style3 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_battery_style4 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_battery_style5 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_beepwarning_ek1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_beepwarning_ek2 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_beepwarning_ek3 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_beepwarning_ek4 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_beepwarning_ek5 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_biomeaphotic_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeaphotic_levelobjects2 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeaphotic_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeforest_backgroundchunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeforest_cavehazards1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeforest_cavehazards2 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeforest_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeforest_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeice_backgroundchunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeice_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomeice_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomemushroom_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomemushroom_levelobjects2 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomemushroom_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomerock_backgroundchunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomerock_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomerock_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomevolcanic_levelobjects1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_biomevolcanic_walledgechunks1 — Dockyard (3454053631) / Map/customitems_natureprops.xml
+- item ekdockyard_blastdoor — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_blastdoorwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_blasthatch — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_blasthatchwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_cameradeco_sensor1 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_cameradeco_sensor2 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_cameradeco_sensor3 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_camerasmall1 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_cargocompartment_freezer1 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_cargocompartment_style1 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_cargocompartment_style2 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_cargocompartment_style3 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_cargocompartment_style4 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_cargocompartment_style5 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_customenvironment_lightning1 — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironment_lightning2 — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmenthazard_burnemitter1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_burnemitter2 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_burnemitter3 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_burnemitter4 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_burnemitter5 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_burnemitter6 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_oxygenemitter1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_oxygenremover1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter2 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter3 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter4 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter5 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_psychosisemitter6 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_pump1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter1 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter2 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter3 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter4 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter5 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmenthazard_radiationemitter6 — Dockyard (3454053631) / Items/Environment/environment_hazards.xml
+- item ekdockyard_customenvironmentparticles_precipitationrain1large — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationrain1medium — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationrain1small — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow1large — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow1medium — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow1small — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow2large — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow2medium — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentparticles_precipitationsnow2small — Dockyard (3454053631) / Items/Environment/environment_particles.xml
+- item ekdockyard_customenvironmentsounds_rain1medium — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_rain1small — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_rain2medium — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_rain2small — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_rain3medium — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_rain3small — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_thunder2large — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customenvironmentsounds_thunder2medium — Dockyard (3454053631) / Items/Environment/environment_sounds.xml
+- item ekdockyard_customgauge1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge1b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge2a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge2b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge_engine1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge_engine1b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgauge_turret1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugemarkings_engine1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugemarkings_engine1b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugemarkings_turret1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugemarkings_turret1b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector1b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector1c — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector2a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector2b — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector2c — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customgaugesector_engine1a — Dockyard (3454053631) / Items/Electricity/custom_gauges.xml
+- item ekdockyard_customwire_pipe1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1black — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1blue — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1bracket — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1green — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1orange — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_customwire_pipe1red — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_divingsuitlocker2 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_divingsuitlocker_secure — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_dockinghatchlarge — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockinghatchmicro — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockinghatchsilent — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockinghatchsmall — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockinghatchsmallsilent — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingportlarge — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingportmicro — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingportsilent — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingportsmall — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingportsmallsilent — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingrailhorizontal — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_dockingrailvertical — Dockyard (3454053631) / Items/Door/custom_dockingports.xml
+- item ekdockyard_doormaintenance1_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance1_horizontal384 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance1_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance1_vertical416 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance2_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance2_horizontal384 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance2_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance2_vertical416 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance3_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance3_horizontal384 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance3_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance3_vertical416 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance4_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance4_horizontal384 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance4_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_doormaintenance4_vertical416 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_dummyprojectile — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_dynamicfinvanilla1 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla10 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla10mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla1mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla2 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla2mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla3 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla3mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla4 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla4mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla5 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla5mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla6 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla6mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla7 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla7mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla8 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla8mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla9 — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_dynamicfinvanilla9mirror — Dockyard (3454053631) / Items/Misc/dynamic_fins.xml
+- item ekdockyard_emergencylightadvanced — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_emergencysiren_ek1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencysiren_ek2 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencysiren_legacy1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencysiren_legacy2 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencysiren_legacy3 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek2 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek3 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek4 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek5 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_emergencywarning_ek6 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_fabricator_adaptive — Dockyard (3454053631) / Items/Fabricators/fabricator_variants.xml
+- item ekdockyard_firejet — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_firejet_radial — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_fixedsearchlight — Dockyard (3454053631) / Items/Searchlight/searchlight_custom.xml
+- item ekdockyard_fixedsearchlighthuge — Dockyard (3454053631) / Items/Searchlight/searchlight_custom.xml
+- item ekdockyard_fixedsearchlightwide — Dockyard (3454053631) / Items/Searchlight/searchlight_custom.xml
+- item ekdockyard_function_icebreaker1 — Dockyard (3454053631) / Items/Electricity/custom_submarine_function.xml
+- item ekdockyard_function_icebreaker2 — Dockyard (3454053631) / Items/Electricity/custom_submarine_function.xml
+- item ekdockyard_function_icebreaker3 — Dockyard (3454053631) / Items/Electricity/custom_submarine_function.xml
+- item ekdockyard_fusionfuel_aliencell — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionfuel_helium3 — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionfuel_oxygenite — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionfuel_tritiumdeuterium — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionlarge_aftereffectemitter — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionmedium_aftereffectemitter — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_fusionsmall_aftereffectemitter — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_generatordiesel_large — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_generatordiesel_medium — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_generatordiesel_small — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_generatorfuel — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_glassdoor — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_glassdoorwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_glasshatch — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_glasshatchwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_heavydoorvanilla — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_heavydoorvanillawbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_integraldetonator — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_ioterminal_chair1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_ioterminal_deconstructor — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_ioterminal_fabricator — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_ioterminal_reactor — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_junctionbox_style2 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_junctionbox_style3 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_junctiondata1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_junctiondistributor — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_junctiondistributor_style2 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_junctiondistributor_style3 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_keypad — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_kineticcapacitor1 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_kineticcapacitor2 — Dockyard (3454053631) / Items/Electricity/poweritem_variants.xml
+- item ekdockyard_lazynavterminal_switchboard — Dockyard (3454053631) / Items/Command/lazy_navterminal.xml
+- item ekdockyard_lazynavterminal_terminals — Dockyard (3454053631) / Items/Command/lazy_navterminal.xml
+- item ekdockyard_lightadvanced01 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightadvanced02 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightadvanced03 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightadvanced04 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightadvanced05 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightindicator1 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightindicator2 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightindicator3 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_lightspinner1 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_looseadvancedvent — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_mediumduct1 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_mediumduct2 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_mediumduct3 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_navcomputer1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_navterminal_eva — Dockyard (3454053631) / Items/Command/custom_commandterminal.xml
+- item ekdockyard_newthrusterengine_fixedmedium1000 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedmedium2000 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedmedium500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedmediumalt300 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedmediumalt500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedsmall300 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedsmall500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedtiny050 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterengine_fixedtiny100 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_medium_1000 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_medium_2000 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_medium_500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_mediumalt_300 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_mediumalt_500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_small_300 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_small_500 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_tiny_050 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_newthrusterforcer_tiny_100 — Dockyard (3454053631) / Items/Engine/thruster_engines.xml
+- item ekdockyard_opdeco_lighttower — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_opdeco_lighttower2 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_opdeco_surgicallights — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_portablesprinkler — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_pumpfloor1 — Dockyard (3454053631) / Items/Pump/custom_pumps.xml
+- item ekdockyard_reactor_mini — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_reactor_small — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_reactorfusion_medium — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_reactorfusion_small — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_reactorslow_small — Dockyard (3454053631) / Items/Generator/generator.xml
+- item ekdockyard_scalablepipe1 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablepipe2 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablepipe3 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablepipe4 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablevent1 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablevent2 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_scalablevent3 — Dockyard (3454053631) / Items/Misc/custom_decoration.xml
+- item ekdockyard_searchlighthuge — Dockyard (3454053631) / Items/Searchlight/searchlight_custom.xml
+- item ekdockyard_searchlightwide — Dockyard (3454053631) / Items/Searchlight/searchlight_custom.xml
+- item ekdockyard_shelldoor1_horizontal1024 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal1024mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal1536 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal1536mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal256mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal512 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal512mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal768 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_horizontal768mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical1024 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical1024mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical256mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical512 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical512mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical768 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1_vertical768mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal1024 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal1024mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal1536 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal1536mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal256mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal512 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal512mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal768 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_horizontal768mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical1024 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical1024mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical256 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical256mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical512 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical512mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical768 — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shelldoor1windowed_vertical768mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shellduct1_horizontal — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shellduct1_horizontalmirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shockcoil1 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_shortdoor — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shortdoorwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shuttleshellhatch — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shuttleshellhatch_mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shuttleshellhatchwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_shuttleshellhatchwbuttons_mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_steamjet — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_steamjet_radial — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_switchboard — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_switchboard2 — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_textdisplaylong — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_thrusterengine_fixedmedium1000 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedmedium2000 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedmedium500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedmediumalt300 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedmediumalt500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedsmall300 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedsmall500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedtiny050 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterengine_fixedtiny100 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_medium_1000 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_medium_2000 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_medium_500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_mediumalt_300 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_mediumalt_500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_small_300 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_small_500 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_tiny_050 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_thrusterforcer_tiny_100 — Dockyard (3454053631) / Items/Engine/Legacy/thruster_engines_legacy.xml
+- item ekdockyard_transducer_sonardome1 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_transducer_sonardome2 — Dockyard (3454053631) / Items/Electricity/custom_cameras.xml
+- item ekdockyard_vacuumpumplarge — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_vacuumpumpsmall — Dockyard (3454053631) / Items/Electricity/custom_devices.xml
+- item ekdockyard_vanillafix_door — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillafix_doorwbuttons — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillafix_hatch — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillafix_hatchwbuttons — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillafix_windoweddoor — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillafix_windoweddoorwbuttons — Dockyard (3454053631) / Items/Door/vanilla_door_fix.xml
+- item ekdockyard_vanillalightadvanced01 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_vanillalightadvanced02 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_vanillalightadvanced03 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_vanillalightadvanced04 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_vanillalightadvanced05 — Dockyard (3454053631) / Items/Electricity/custom_lights.xml
+- item ekdockyard_weaponholder_secure — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekdockyard_windowedshuttleshellhatch — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_windowedshuttleshellhatch_mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_windowedshuttleshellhatchwbuttons — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekdockyard_windowedshuttleshellhatchwbuttons_mirrored — Dockyard (3454053631) / Items/Door/custom_doors.xml
+- item ekgunnery_heavyrailgunshellrack2 — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekgunnery_meleespikessmall7b — Dockyard (3454053631) / Items/Weapons/ekgunnery_melee.xml
+- item ekgunnery_modularmissile_pump1 — Dockyard (3454053631) / Items/Weapons/ekgunnery_modularmissile.xml
+- item ekgunnery_modularmissile_transducer1 — Dockyard (3454053631) / Items/Weapons/ekgunnery_modularmissile.xml
+- item ekgunnery_periscopesonar_style1 — Dockyard (3454053631) / Items/Command/ekgunnery_command.xml
+- item ekutility_arcwelder — Dockyard (3454053631) / Items/Tools/ekutility_tools.xml
+- item ekutility_craterack_freezer — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekutility_handtruck_reactorfuel — Dockyard (3454053631) / Items/Containers/ek_containers.xml
+- item ekutility_placeablefabricator — Dockyard (3454053631) / Items/Tools/ekutility_placeablemachines.xml
+- item ekutility_placeablefabricator_adaptive — Dockyard (3454053631) / Items/Tools/ekutility_placeablemachines.xml
+- item ekutility_placeableterminal — Dockyard (3454053631) / Items/Tools/ekutility_placeablemachines.xml
+- item emergencylightb — BaroCraftables (2499918466) / Items/lights.xml
+- item engineoil — NewHorizons (3590987111) / HayatItemCore/Items/Engine/engine.xml
+- item fireaxe — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item firefightercabinet — NewHorizons (3590987111) / HayatItemCore/items/Containers/containers.xml
+- item firefighterhelmet — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item firefightersuit — NewHorizons (3590987111) / HayatItemCore/Items/Jobgear/Mechanic/mechanic_talent_items.xml
+- item generatordiesel_small — NewHorizons (3590987111) / HayatItemCore/Items/Reactor/reactor.xml
+- item generatorfuel — NewHorizons (3590987111) / HayatItemCore/Items/Reactor/reactor.xml
+- item he-blender — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-bottleprinter — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-brewkettle — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-coolercrate — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-cuttingboard — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-dishwasher — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-dishwashermobile — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-distiller — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-electricgrill — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-fryer — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-kitchencounter — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-kitchencounter2 — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-liquorcrateshelf — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-liquorcrateshelfsmall — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-liquordisplayshelf — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-oven — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-refillstation — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item he-refrigerator — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-refrigeratornobattery — HE (2954998725) / Content/Items/Containers/Containers.xml
+- item he-stove — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item industrialflashlight — NewHorizons (3590987111) / HayatItemCore/Items/Tools/tools.xml
+- item lightfluorescentl02b — BaroCraftables (2499918466) / Items/lights.xml
+- item medical fabricatorm — BaroCraftables (2499918466) / Items/fabricators.xml
+- item opdeco_medcompartment2b — BaroCraftables (2499918466) / Items/OutpostItems.xml
+- item opdeco_medcurtain2b — BaroCraftables (2499918466) / Items/OutpostItems.xml
+- item railgun_var_01_zdown — VisualVariety (3089127029) / Items/Weapons/weaponsystems.xml
+- item scp_ammofabricator — EnhancedArmaments (2764968387) / Misc/fabricators.xml
+- item scp_weaponfabricator — EnhancedArmaments (2764968387) / Misc/fabricators.xml
+- item secure locker — VisualVariety (3089127029) / Items/Containers/containers_01.xml
+- item secure steel cabinetm — BaroCraftables (2499918466) / Items/containers.xml
+- item shuttleengineb — BaroCraftables (2499918466) / Items/engine.xml
+- item sink — HE (2954998725) / Content/Items/Fabricators/Fabricators.xml
+- item smallpumpm — BaroCraftables (2499918466) / Items/pump.xml
+- item storage_locker_01 — VisualVariety (3089127029) / Items/Containers/containers_01.xml
+- item storage_locker_02 — VisualVariety (3089127029) / Items/Containers/containers_01.xml
+- item supercapacitormb — BaroCraftables (2499918466) / Items/poweritems.xml
+- item textdisplaylb — BaroCraftables (2499918466) / Items/Items.xml
+- item textdisplaysb — BaroCraftables (2499918466) / Items/Items.xml
+- structure bridge_wall_03 — VisualVariety (3089127029) / Content/Map/customwalls01.xml
+- structure bridge_wall_04 — VisualVariety (3089127029) / Content/Map/customwalls01.xml
+- structure bridge_wall_04_overlay — VisualVariety (3089127029) / Content/Map/customwalls01.xml
+- structure ekdockyard_biomeaphotic_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomeaphotic_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomeforest_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomeforest_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomeice_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomeice_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomemushroom_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomemushroom_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomerock_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomerock_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomevolcanic_wall — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_biomevolcanic_wall90 — Dockyard (3454053631) / Map/customstructures_naturalwall.xml
+- structure ekdockyard_labelsiconbiohazard — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconequipment — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconexclamation — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconfire — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconmagazine — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconradioactive — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconshell — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconshuttle — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsiconsubmarine — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsicontank — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsicontools — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelspatterncheck — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelspatternhazard — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapecircle — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapediamond — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapehex — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapetri1 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapetri2 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelsshapetri3 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconbiohazard — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconequipment — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconexclamation — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconfire — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconmagazine — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconradioactive — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconshell — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconshuttle — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmalliconsubmarine — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallicontank — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallicontools — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallpatterncheck — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallpatternhazard — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapecircle — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapediamond — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapehex — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapetri1 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapetri2 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_labelssmallshapetri3 — Dockyard (3454053631) / Map/customstructures_labels.xml
+- structure ekdockyard_largeinsidewall_caph1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_caph2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_caph3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_capy1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_capy2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_capy3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_horiz_style1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_horiz_style2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_horiz_style3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_horiz_style4 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_horiz_style5 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_vert_style1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_vert_style2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_largeinsidewall_vert_style3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyglassshell_curve20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_curve70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag1b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag2b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag3 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_diag3b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_eighthsmall1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_eighthsmall2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_horiz — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_quarter — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_quartersmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_quarterverysmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_straight20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_straight20b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_straight70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_straight70b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyglassshell_vert — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_legacyheavywall_horiz_style1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_horiz_style2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_horiz_style3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_horiz_style4 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_vert_style1 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_vert_style2 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_vert_style3 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_legacyheavywall_vert_style4 — Dockyard (3454053631) / Map/customstructures_interiorwall.xml
+- structure ekdockyard_reinforcedglassdeco1_curve20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_curve70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_eighthsmall1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_eighthsmall2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_horiz — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_quarter — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_quartersmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_quarterverysmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_straight20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_straight45 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_straight70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco1_vert — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_curve20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_curve70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_eighthsmall1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_eighthsmall2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_horiz — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_quarter — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_quartersmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_quarterverysmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_straight20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_straight45 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_straight70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_reinforcedglassdeco2_vert — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_shelldeco1a — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_shelldeco1a_solid — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_shelldeco1b — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_shelldeco1b_solid — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_shelldeco1c — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_shelldeco1c_solid — Dockyard (3454053631) / Map/customstructures_shelldeco.xml
+- structure ekdockyard_vanillaglassshell_curve20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_curve70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag1b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag2b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag3 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_diag3b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_eighthsmall1 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_eighthsmall2 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_horiz — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_quarter — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_quartersmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_quarterverysmall — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_straight20 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_straight20b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_straight70 — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_straight70b — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure ekdockyard_vanillaglassshell_vert — Dockyard (3454053631) / Map/customstructures_glass.xml
+- structure engine_room_wall_01 — VisualVariety (3089127029) / Content/Map/customwalls01.xml
+- structure medbay_wall_01_c — VisualVariety (3089127029) / Content/Map/customwalls01.xml
+- structure periscope 2 midpiece — VisualVariety (3089127029) / Items/Structures/decorative.xml
+- structure periscope 3 midpiece — VisualVariety (3089127029) / Items/Structures/decorative.xml
+- structure periscope mast 1 — VisualVariety (3089127029) / Items/Structures/decorative.xml
+- structure periscope mast 2 base — VisualVariety (3089127029) / Items/Structures/decorative.xml
+- structure periscope mast 3 — VisualVariety (3089127029) / Items/Structures/decorative.xml
+- structure subfrontg2p2_deco — VisualVariety (3089127029) / Items/Structures/decorative.xml

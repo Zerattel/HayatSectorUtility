@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Industrial Flashlight" identifier="industrialflashlight" category="Equipment" Tags="smallitem,tool,industrialflashlight,stunbaton,provocative" description="The better option when it comes to lighting up your surroundings. Features 3 different light modes: Directional, Radial and Multi-Light." cargocontaineridentifier="metalcrate" Scale="0.5" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="divingcab" minamount="1" maxamount="2" spawnprobability="1" notcampaign="true" />
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
+    <Price baseprice="200" minavailable="2">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
+      <Price storeidentifier="merchantmine" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem tag="lightcomponent" />
+    </Fabricate>
+    <Fabricate suitablefabricators="storycraft" requiredtime="30">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="aluminium" amount="4" />
+      <RequiredItem identifier="CopperWire" amount="2" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="aluminium" />
+      <Item identifier="lightcomponent" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Tools/tools.png" sourcerect="446,48,65,47" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Tools/tools.png" sourcerect="446,48,65,47" depth="0.55" origin="0.5,0.5" />
+    <Body width="64" height="46" density="10" />
+    <GreaterComponent canbeselected="false" canbepicked="false" allowingameediting="false" timeframe="0" />
+    <LightComponent LightColor="0.5,0.5,0.5,1.0" directional="true" Flicker="0.02" range="1000" powerconsumption="10" IsOn="true" comparison="Or">
+      <ActiveConditional HasTag="directional" targetcontaineditem="true" />
+      <LightTexture texture="Content/Lights/lightcone.png" origin="0.005, 0.502" size="1.0,1.0" />
+      <StatusEffect type="OnActive" target="This" flicker="0.8" pulsefrequency="0.1" pulseamount="0.5" setvalue="true">
+        <Conditional condition="lt 3" targetslot="0" targetcontaineditem="true" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" flicker="0.02" pulsefrequency="0.0" pulseamount="0.0" setvalue="true">
+        <Conditional condition="gte 3" targetslot="0" targetcontaineditem="true" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" targettype="Contained" Condition="-0.3">
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+    </LightComponent>
+    <LightComponent LightColor="0.5,0.5,0.5,1.0" directional="false" Flicker="0.02" range="500" powerconsumption="10" IsOn="true" comparison="Or">
+      <ActiveConditional HasTag="radial" targetcontaineditem="true" />
+      <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="280,305,65,47" origin="0.5,0.28" />
+      <StatusEffect type="OnActive" target="This" flicker="0.8" pulsefrequency="0.1" pulseamount="0.5" setvalue="true">
+        <Conditional condition="lt 3" targetslot="0" targetcontaineditem="true" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" flicker="0.02" pulsefrequency="0.0" pulseamount="0.0" setvalue="true">
+        <Conditional condition="gte 3" targetslot="0" targetcontaineditem="true" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" targettype="Contained" Condition="-0.3">
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+    </LightComponent>
+    <Holdable slots="Any,RightHand,LeftHand" aimable="true" holdpos="30,-50" aimpos="60,0" handle1="-10,20" msg="ItemMsgPickUpSelect" />
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="false">
+      <GuiFrame style="ItemUI" absoluteoffset="0,0" anchor="BottomCenter" relativesize="0.1,0.13" />
+      <Button text="interaction.directionalmode">
+        <StatusEffect type="OnUse" target="This" timeframe="1" setvalue="true">
+          <SpawnItem identifier="effect_flashlightdirectionalmode" spawnposition="ThisInventory" SpawnIfInventoryFull="false" />
+        </StatusEffect>
+      </Button>
+      <Button text="interaction.radialmode">
+        <StatusEffect type="OnUse" target="This" timeframe="2" setvalue="true">
+          <SpawnItem identifier="effect_flashlightradialmode" spawnposition="ThisInventory" SpawnIfInventoryFull="false" />
+        </StatusEffect>
+      </Button>
+      <Button text="interaction.multimode">
+        <StatusEffect type="OnUse" target="This" timeframe="3" setvalue="true">
+          <SpawnItem identifier="effect_flashlightradialmode" spawnposition="ThisInventory" SpawnIfInventoryFull="false" />
+          <SpawnItem identifier="effect_flashlightdirectionalmode" spawnposition="ThisInventory" SpawnIfInventoryFull="false" />
+        </StatusEffect>
+      </Button>
+      <Button text="interaction.turnoff">
+        <StatusEffect type="OnUse" target="This" timeframe="0" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <Containable items="mobilebattery">
+        <StatusEffect type="OnContaining" targettype="This" Voltage="2.0" setvalue="true" />
+      </Containable>
+    </ItemContainer>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="false" removecontaineditemsondeconstruct="true">
+      <Containable identifier="effect_flashlightdirectionalmode" />
+      <SubContainer capacity="1">
+        <Containable identifier="effect_flashlightradialmode" />
+      </SubContainer>
+    </ItemContainer>
+    <AiTarget sightrange="3000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+</Items>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sounds>
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact1.ogg" range="600" />
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact2.ogg" range="600" />
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact3.ogg" range="600" />
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact4.ogg" range="600" />
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact5.ogg" range="600" />
+  <hsu_impact_fueltank file="%ModDir%/Assets/Items/Ship/Refueling/FuelTankImpact6.ogg" range="600" />
+</sounds>

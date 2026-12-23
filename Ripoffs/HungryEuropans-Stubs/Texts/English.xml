@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.he-kitchencounter>Kitchen Counter</entityname.he-kitchencounter>
+  <entitydescription.he-kitchencounter>Can store up to 18 different small or medium items. Has built-in power outlets for all your kitchen devices.</entitydescription.he-kitchencounter>
+  <entityname.he-kitchencounter2>Kitchen Pantry</entityname.he-kitchencounter2>
+  <entitydescription.he-kitchencounter2>Can store up to 30 different small or medium items.</entitydescription.he-kitchencounter2>
+  <entityname.he-refrigerator>Refrigerator</entityname.he-refrigerator>
+  <entitydescription.he-refrigerator>Prevents spoilage. Can only store food and drinks. Needs power.</entitydescription.he-refrigerator>
+  <entityname.he-refrigeratornobattery>Refrigerator</entityname.he-refrigeratornobattery>
+  <entitydescription.he-refrigeratornobattery>Sub-Editor exclusive variant of the refrigerator without the built-in battery. Prevents spoilage. Can only store food and drinks. Needs power.</entitydescription.he-refrigeratornobattery>
+  <entityname.sink>Sink</entityname.sink>
+  <entitydescription.sink>Provides fresh water and cleans tableware.</entitydescription.sink>
+  <entityname.coffeemachine>Coffee Machine</entityname.coffeemachine>
+  <entitydescription.coffeemachine>Brews a nice cup of coffee.</entitydescription.coffeemachine>
+  <entityname.he-stove>Stove</entityname.he-stove>
+  <entitydescription.he-stove>Used for cooking. Needs power.</entitydescription.he-stove>
+  <entityname.he-oven>Oven</entityname.he-oven>
+  <entitydescription.he-oven>Used for baking. Needs power.</entitydescription.he-oven>
+  <entityname.he-dishwasher>Dishwasher</entityname.he-dishwasher>
+  <entitydescription.he-dishwasher>Cleans tableware. Requires power and dishwasher tablets.</entitydescription.he-dishwasher>
+  <entityname.he-dishwashermobile>Mobile Dishwasher</entityname.he-dishwashermobile>
+  <entitydescription.he-dishwashermobile>A somewhat smaller dishwasher compared to a regular dishwasher, but it can be placed anywhere. Requires power and dishwasher tablets.</entitydescription.he-dishwashermobile>
+  <entityname.he-cuttingboard>Cutting Board</entityname.he-cuttingboard>
+  <entitydescription.he-cuttingboard>Used to prepare ingredients.</entitydescription.he-cuttingboard>
+  <entityname.he-fryer>Fryer</entityname.he-fryer>
+  <entitydescription.he-fryer>Used for frying stuff. Needs power.</entitydescription.he-fryer>
+  <entityname.he-electricgrill>Electric Grill</entityname.he-electricgrill>
+  <entitydescription.he-electricgrill>Used for grilling meat. Needs power.</entitydescription.he-electricgrill>
+  <entityname.he-blender>Blender</entityname.he-blender>
+  <entitydescription.he-blender>A blender that can be used for juices and smoothies. Requires Power.</entitydescription.he-blender>
+  <entityname.he-distiller>Disti-Fermenter</entityname.he-distiller>
+  <entitydescription.he-distiller>Can be used to either distill ethanol or ferment foods using a natural adjuvant. Needs power.</entitydescription.he-distiller>
+  <entityname.he-brewkettle>Brewing Kettle</entityname.he-brewkettle>
+  <entitydescription.he-brewkettle>Used to brew kegs of almost any kind of beverage. Needs power.</entitydescription.he-brewkettle>
+  <entityname.he-bottleprinter>Bottle Printer</entityname.he-bottleprinter>
+  <entitydescription.he-bottleprinter>Used to mass produce bottles. Needs power.</entitydescription.he-bottleprinter>
+  <entityname.he-refillstation>Refill Station</entityname.he-refillstation>
+  <entitydescription.he-refillstation>Used to refill empty bottles from a keg.</entitydescription.he-refillstation>
+  <entityname.he-coolercrate>Cooler Crate</entityname.he-coolercrate>
+  <entitydescription.he-coolercrate>Used to prevent meat from spoiling. Needs a battery.</entitydescription.he-coolercrate>
+  <entityname.he-liquorcrateshelf>Liquor Crate Shelf</entityname.he-liquorcrateshelf>
+  <entitydescription.he-liquorcrateshelf>A shelf to store up to 4 of your liquor and jar crates.</entitydescription.he-liquorcrateshelf>
+  <entityname.he-liquorcrateshelfsmall>Liquor Crate Shelf (Small)</entityname.he-liquorcrateshelfsmall>
+  <entitydescription.he-liquorcrateshelfsmall>A small shelf to store up to 2 of your liquor and jar crates.</entitydescription.he-liquorcrateshelfsmall>
+  <entityname.he-liquordisplayshelf>Liquor Display Shelf</entityname.he-liquordisplayshelf>
+  <entitydescription.he-liquordisplayshelf>A shelf to display and store your bottles. Jars don't fit.</entitydescription.he-liquordisplayshelf>
+</infotexts>

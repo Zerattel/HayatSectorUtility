@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Afflictions>
+  <Oily name="Oily" identifier="oily" description="You're covered in oil. You have a risk of slipping and take twice the amount of burn damage. Best to ask someone to spray you down with ethanol!" type="oil" isbuff="false" limbspecific="false" indicatorlimb="Torso" maxstrength="600" showiconthreshold="0" showicontoothersthreshold="0" showinhealthscannerthreshold="0" healableinmedicalclinic="false">
+    <Description textidentifier="afflictiondescription.oily" minstrength="0" maxstrength="600" />
+    <Effect minstrength="0" maxstrength="600" strengthchange="-1" resistancefor="burn" minresistance="-1" maxresistance="-1" multiplybymaxvitality="true">
+      <StatusEffect type="OnActive" target="Character" interval="1" disabledeltatime="true">
+        <Affliction identifier="stun" amount="0.8" probability="0.15" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="128,128,128,128" color="195,136,60,255" origin="0,0" />
+  </Oily>
+</Afflictions>

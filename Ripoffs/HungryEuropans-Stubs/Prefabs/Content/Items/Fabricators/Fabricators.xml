@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Coffee Machine" identifier="coffeemachine" tags="container,coffeemachine,coffeemachine_installed" category="Machines" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Brews a nice cup of coffee." scale="0.5" isshootable="true" impactsoundtag="impact_metal_heavy" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.786" sourcerect="406,301,85,168" origin="0.5,0.5" />
+    <Body width="80" height="164" density="15" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+    <ItemContainer canbeselected="false" selectkey="Select" capacity="3" maxstacksize="1" hideitems="true" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="1" canbeselected="false" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+  </Item>
+  <Item name="Blender" identifier="he-blender" tags="container,blender,blender_installed" category="Machines" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Blends food." scale="0.4" isshootable="true" impactsoundtag="impact_metal_light" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.786" sourcerect="1954,1361,91,158" origin="0.5,0.5" />
+    <ContainedSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.786" sourcerect="0,0,1,1" origin="0.5,0.5" usewhenattached="true" />
+    <DecorativeSprite name="shake" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.786" sourcerect="1954,1361,91,158" origin="0.5,0.5" offset="8,4" offsetanim="Noise" offsetanimspeed="5" comparison="and">
+      <AnimationConditional IsActive="True" targetitemcomponent="Fabricator" />
+    </DecorativeSprite>
+    <Body width="91" height="158" density="15" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+    <ItemContainer canbeselected="false" selectkey="Select" capacity="4" slotsperrow="5" maxstacksize="8" hideitems="true" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="true" slotsperrow="2" uilabel="" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+  </Item>
+  <Item name="Bottle Printer" identifier="he-bottleprinter" tags="bottleprinter,kitchenfabricator,donttakeitems,dontsellitems" description="Used to mass produce bottles. Needs power." texturescale="1.0,1.0" scale="0.5" category="Machine" subcategory="Brewery" isshootable="true" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="695,1,212,332" depth="0.795" premultiplyalpha="false" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="695,334,212,332" depth="0.795" premultiplyalpha="false" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="695,667,212,332" depth="0.795" premultiplyalpha="false" origin="0.5,0.5" maxcondition="0" fadein="false" />
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="134,969,54,45" origin="0.5,0.45" />
+    <ItemContainer selectkey="Select" capacity="0" maxstacksize="1" canbeselected="false" hideitems="true" hudpos="0.5, 0.4" slotsperrow="3" allowuioverlap="true" autofill="false">
+      <SlotIcon slotindex="1" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Blueprints1.png" sourcerect="558,467,278,278" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="256">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+    </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="1" maxstacksize="1" canbeselected="false" hideitems="false" itempos="112,-194" hudpos="0.5, 0.8" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false">
+        
+      </ItemContainer>
+    <Body width="212" height="330" density="20" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="Brewing Kettle" identifier="he-brewkettle" tags="brewkettle,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to brew kegs of almost any kind of beverage. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
+    <Body width="370" height="355" density="20" />
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.46" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1,1,322,410" depth="0.797" premultiplyalpha="false" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1,412,322,410" depth="0.796" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1,823,322,410" depth="0.795" origin="0.5,0.5" maxcondition="0" fadein="false" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="true" slotsperrow="5" uilabel="" allowuioverlap="true" autofill="false">
+      <SlotIcon slotindex="4" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="237,0,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+    </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="1" canbeselected="false" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false">
+        
+      </ItemContainer>
+  </Item>
+  <Item name="Cutting Board" identifier="he-cuttingboard" tags="cuttingboard,cuttingboard_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="" isshootable="true" scale="0.5" damagedbyexplosions="false" GrabWhenSelected="false" canflipx="true" canflipy="false" noninteractable="true" canbepicked="false">
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+    <Body width="123" height="66" density="30" bodytype="static" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1924,0,124,66" depth="0.784" origin="0.45,0.44" />
+    <ItemContainer selectkey="Select" capacity="6" canbeselected="false" hideitems="true" slotsperrow="6" uilabel="" allowuioverlap="true" autofill="false" />
+    <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="false" slotsperrow="2" uilabel="" allowuioverlap="true" itempos="62,-55" containedspritedepth="0.785" autofill="false" />
+  </Item>
+  <Item name="Dishwasher" identifier="he-dishwasher" tags="dishwasher,dishwasher_installed,kitchen,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" isshootable="true" scale="0.5" description="Used for cleaning dishes. Needs power." damagedbyexplosions="true" explosiondamagemultiplier="0.2" noninteractable="false" canbepicked="false">
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.799" sourcerect="1716,429,165,188" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1716,618,165,188" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1716,807,165,188" origin="0.5,0.5" maxcondition="0" />
+    <Body width="165" height="188" density="30" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="18" canbeselected="false" hideitems="true" allowuioverlap="false" slotsperrow="6" autofill="false">
+      <GuiFrame relativesize="0.45,0.55" anchor="Center" relativeoffset="0.0,0.0" style="ItemUI" />
+      <SlotIcon slotindex="18" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="818,937,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="Mobile Dishwasher" identifier="he-dishwashermobile" tags="dishwasher,dishwasher_mobile,kitchen,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" isshootable="true" scale="0.5" description="Used for cleaning dishes. Needs power." damagedbyexplosions="true" explosiondamagemultiplier="0.2" noninteractable="false" canbepicked="false">
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.775" sourcerect="1716,225,107,203" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.776" sourcerect="1608,225,107,203" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.776" sourcerect="1500,225,107,203" origin="0.5,0.5" maxcondition="0" />
+    <Body width="101" height="197" density="30" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="9" canbeselected="false" hideitems="true" allowuioverlap="false" slotsperrow="3" maxstacksize="1" autofill="false">
+      <GuiFrame relativesize="0.2,0.5" anchor="Center" relativeoffset="0.0,0.0" style="ItemUI" />
+      <SlotIcon slotindex="9" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="818,937,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="Distiller" identifier="he-distiller" tags="distiller,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to distill ethanol from sugar and sea yeast shrooms. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
+    <Body width="322" height="410" density="20" />
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.46" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="324,1,370,355" depth="0.791" origin="0.5,0.5" />
+    <DecorativeSprite name="background wall" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="325,1069,91,82" depth="0.799" origin="0.3,0.2" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="324,357,370,355" depth="0.795" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="324,713,370,355" depth="0.794" origin="0.5,0.5" maxcondition="0" fadein="false" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="2" canbeselected="false" hideitems="true" itempos="180,-200" slotsperrow="4" uilabel="" allowuioverlap="true" autofill="false">
+      <SlotIcon slotindex="2" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="407,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Food/DrinksAndIngredients.png" sourcerect="173,67,42,67" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="8">
+          </SubContainer>
+    </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="1" canbeselected="false" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false" />
+  </Item>
+  <Item name="Electric Grill" identifier="he-electricgrill" tags="grill,electricgrill,electricgrill_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used for cooking. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
+    <Body width="158" height="53" density="30" bodytype="static" />
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.46" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1887,1218,160,23" depth="0.796" origin="0.5,-0.355" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1887,1275,160,23" depth="0.795" origin="0.5,-0.355" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1887,1332,160,23" depth="0.794" origin="0.5,-0.355" maxcondition="0" fadein="false" />
+    <DecorativeSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1887,1185,160,33" depth="0.797" origin="0.5,0.745" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="16" maxstacksize="1" canbeselected="false" hideitems="false" allowuioverlap="false" itempos="-42,-3" iteminterval="30,1" itemrotation="0" itemsperrow="4" slotsperrow="4" containedspritedepths="0.797,0.798,0.799,0.797,0.798,0.799,0.797,0.798,0.799,0.798,0.799,0.799,0.799,0.799,0.799,0.799" autofill="false">
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="747,0,85,85" origin="0.5,0.5" />
+      <GuiFrame relativesize="0.22,0.35" anchor="Center" relativeoffset="0.0,0.0" style="ItemUI" />
+    </ItemContainer>
+  </Item>
+  <Item name="Fryer" identifier="he-fryer" tags="fryer,fryer_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" isshootable="true" scale="0.5" description="Used for frying stuff. Needs power." damagedbyexplosions="true" explosiondamagemultiplier="0.2" noninteractable="false" canbepicked="false">
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.797" sourcerect="1975,228,72,66" origin="0.5,0.20" />
+    <InventoryIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1975,228,72,66" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.795" sourcerect="1975,295,72,66" origin="0.5,0.20" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.794" sourcerect="1975,362,72,66" origin="0.5,0.20" maxcondition="0" />
+    <Body width="72" height="66" density="30" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="1" maxstacksize="1" canbeselected="false" hideitems="true" allowuioverlap="false" slotsperrow="4" autofill="false">
+      <GuiFrame relativesize="0.2,0.1" minsize="400,200" maxsize="480,240" anchor="Center" relativeoffset="0.0,0.0" style="ItemUI" />
+      <SlotIcon slotindex="0" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="577,0,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="3" maxstacksize="8">
+          </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="Oven" identifier="he-oven" tags="oven,oven_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" isshootable="true" scale="0.5" description="Used for baking. Needs power." damagedbyexplosions="true" explosiondamagemultiplier="0.2" noninteractable="false" canbepicked="false">
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.799" sourcerect="1882,429,165,188" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1882,618,165,188" origin="0.5,0.5" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" depth="0.798" sourcerect="1882,807,165,188" origin="0.5,0.5" maxcondition="0" />
+    <Body width="165" height="188" density="30" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="6" canbeselected="false" hideitems="true" slotsperrow="6" uilabel="" allowuioverlap="true" autofill="false" />
+    <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="true" slotsperrow="2" uilabel="" allowuioverlap="true" autofill="false" />
+  </Item>
+  <Item name="Refill Station" identifier="he-refillstation" tags="refillstation,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Brewery" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used to refill empty bottles from a keg. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false" noninteractable="false" canbepicked="false">
+    <Body width="167" height="236" density="20" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,1,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,240,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.6" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="912,479,167,238" depth="0.797" premultiplyalpha="false" origin="0.5,0.6" maxcondition="0" fadein="false" />
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.46" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="3" canbeselected="false" hideitems="false" slotsperrow="4" uilabel="" allowuioverlap="true" itempos="80,6" itemrotation="270" containedspritedepth="0.796" autofill="false">
+      <SlotIcon slotindex="3" texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="237,0,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+    </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="3" maxstacksize="1" canbeselected="false" hideitems="false" slotsperrow="3" uilabel="" allowuioverlap="true" itempos="39,-106" iteminterval="41,0" itemrotation="0" containedspritedepth="0.796" autofill="false">
+        </ItemContainer>
+  </Item>
+  <Item name="Stove" identifier="he-stove" tags="stove,stove_installed,kitchen,kitchenfabricator,donttakeitems,dontsellitems" category="Machine" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="Used for cooking. Needs power." isshootable="true" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" impactsoundtag="impact_metal_heavy" noninteractable="false" canbepicked="false">
+    <Upgrade gameversion="0.10.4.0">
+      <Repairable Msg="ItemMsgRepairWrench" />
+    </Upgrade>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.46" />
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,84,162,35" depth="0.796" origin="0.47,0.86" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,137,162,35" depth="0.795" origin="0.47,0.86" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Fabricators/Fabricators.png" sourcerect="1886,190,162,35" depth="0.794" origin="0.47,0.86" maxcondition="0" fadein="false" />
+    <Body width="162" height="15" density="30" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    <ItemContainer selectkey="Select" capacity="6" canbeselected="false" hideitems="true" slotsperrow="6" uilabel="" allowuioverlap="true" autofill="false" />
+    <ItemContainer selectkey="Select" capacity="4" canbeselected="false" hideitems="true" slotsperrow="2" uilabel="" allowuioverlap="true" autofill="false" />
+  </Item>
+  <Item name="Sink" identifier="sink" tags="kitchen,sink,sink_installed" category="Machines" subcategory="Kitchen" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="" scale="0.45" isshootable="true" impactsoundtag="impact_metal_heavy" noninteractable="true" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.786" sourcerect="612,366,135,95" origin="0.5,0.5" />
+    <DecorativeSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" sourcerect="612,456,135,94" depth="0.801" origin="0.5,-0.45" />
+    <Body width="80" height="164" density="15" bodytype="static" />
+    <ItemContainer canbeselected="false" selectkey="Select" capacity="5" maxstacksize="8" hideitems="true" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+    <ItemContainer selectkey="Select" capacity="1" canbeselected="false" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true" autofill="false">
+        </ItemContainer>
+  </Item>
+</Items>

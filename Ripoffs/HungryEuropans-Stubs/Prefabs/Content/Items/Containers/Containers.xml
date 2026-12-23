@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Cooler Crate" identifier="he-coolercrate" category="Equipment" subcategory="Container" description="Used to prevent meat from spoiling. Needs a battery." tags="crate,kitchen,cooler,refrigeratedcontainer" scale="0.5" linkable="true" pickdistance="150" showcontentsintooltip="true" canflipx="false" impactsoundtag="impact_metal_heavy" invulnerabletodamage="false" fireproof="false" noninteractable="true" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.54" sourcerect="878,381,145,83" origin="0.5,0.5" />
+    <Body width="145" height="76" density="25" />
+    <ItemContainer capacity="0" canbeselected="false" selectkey="Use" hideitems="true" containedstateindicatorstyle="battery" containedstateindicatorslot="0" keepopenwhenequipped="false" movableframe="true" msg="itemmsgopenuse" autofill="false">
+      <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="2,184,120,32" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" spawnwithid="batterycell">
+          </SubContainer>
+      <SubContainer capacity="19">
+          </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="Kitchen Counter" identifier="he-kitchencounter" tags="kitchen,kitchencounter,locker,container" linkable="true" category="Misc" subcategory="Container" description="Can store up to 18 different small or medium items and refill empty bottles and kegs with sea water." pickdistance="150" GrabWhenSelected="true" waterproof="false" isshootable="true" scale="0.5" hideconditionbar="true" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.798" sourcerect="0,0,507,299" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.798" sourcerect="390,893,507,128" origin="0.5,-0.2" MaxCondition="90" fadein="false" />
+    <ItemContainer capacity="20" canbeselected="false" hideitems="true" QuickUseMovesItemsInside="false" msg="ItemMsgInteractSelect" autofill="false">
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="20" sourcerect="426,853,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="21" sourcerect="1,853,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="22" sourcerect="1,938,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="23" sourcerect="341,938,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="24" sourcerect="256,853,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="3" maxstacksize="1">
+        <SlotIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="639,926,128,80" origin="0.5,0.5" />
+      </SubContainer>
+    </ItemContainer>
+    <Body width="507" height="300" density="30" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="power_out" displayname="connection.powerout" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="Kitchen Pantry" identifier="he-kitchencounter2" tags="kitchen,kitchencounter,locker,container" linkable="true" category="Misc" subcategory="Container" description="Can store up to 30 different small items." pickdistance="150" waterproof="true" isshootable="true" scale="0.5" GrabWhenSelected="true" hideconditionbar="true" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.798" sourcerect="0,301,405,204" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.798" sourcerect="902,904,405,117" origin="0.5,0.1" MaxCondition="90" fadein="false" />
+    <ItemContainer capacity="30" canbeselected="false" slotsperrow="6" hideitems="true" QuickUseMovesItemsInside="false" msg="ItemMsgInteractSelect" autofill="false">
+      <GuiFrame relativesize="0.35,0.55" anchor="Center" style="ItemUI" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="30" sourcerect="1,853,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="31" sourcerect="341,853,85,85" origin="0.5,0.5" />
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" slotindex="32" sourcerect="86,853,85,85" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+          </SubContainer>
+      <SubContainer capacity="3" maxstacksize="1">
+        <SlotIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="639,926,128,80" origin="0.5,0.5" />
+      </SubContainer>
+    </ItemContainer>
+    <Body width="405" height="204" density="30" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="power_out" displayname="connection.powerout" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="Liquor Crate Shelf" category="Misc" subcategory="Container" description="A shelf to store up to 4 of your liquor and jar crates." identifier="he-liquorcrateshelf" tags="container,liquorcrateshelf" linkable="true" allowedlinks="kitchen,kitchenfabricator" canflipx="false" pickdistance="150" scale="0.5" isshootable="true" noninteractable="true" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="621,1,128,364" origin="0.5,0.47" />
+    <Body width="128" height="364" density="18" />
+    <ItemContainer ItemsUseInventoryPlacement="true" capacity="4" maxstacksize="1" slotsperrow="1" canbeselected="false" hideitems="false" itempos="64,-62" iteminterval="0,-92" msg="ItemMsgInteractSelect" autofill="false">
+      <GuiFrame relativesize="0.15,0.6" anchor="Center" style="ItemUI" />
+    </ItemContainer>
+  </Item>
+  <Item name="Liquor Crate Shelf (Small)" category="Misc" subcategory="Container" description="A small shelf to store up to 2 of your liquor and jar crates." identifier="he-liquorcrateshelfsmall" tags="container,liquorcrateshelf" linkable="true" allowedlinks="kitchen,kitchenfabricator" canflipx="false" pickdistance="150" scale="0.5" isshootable="true" noninteractable="true" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="621,1,128,181" origin="0.5,0.465" />
+    <Body width="128" height="181" density="14" />
+    <ItemContainer ItemsUseInventoryPlacement="true" capacity="2" maxstacksize="1" slotsperrow="1" canbeselected="false" hideitems="false" itempos="64,-57" iteminterval="0,-92" msg="ItemMsgInteractSelect" autofill="false">
+      <GuiFrame relativesize="0.15,0.3" anchor="Center" style="ItemUI" />
+    </ItemContainer>
+  </Item>
+  <Item name="Liquor Display Shelf" category="Misc" subcategory="Container" description="A shelf to display and store your bottles. Jars don't fit." identifier="he-liquordisplayshelf" tags="liquorshelf,liquordisplay" linkable="true" pickdistance="150" waterproof="false" scale="0.5" canflipx="false" isshootable="true" noninteractable="true" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.797" sourcerect="0,506,225,180" canflipx="false" origin="0.5,0.5" />
+    <DecorativeSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="226,506,225,180" canflipx="false" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" sourcerect="0,687,389,180" depth="0.797" origin="0.5,0.5" maxcondition="99" fadein="false" />
+    <Body width="225" height="180" density="18" />
+    <ItemContainer ItemsUseInventoryPlacement="true" capacity="12" maxstacksize="1" canbeselected="false" hideitems="false" itempos="36,-52" iteminterval="30,-80" itemrotation="0" itemsperrow="6" slotsperrow="6" containedspritedepths="0.798,0.798,0.798,0.798,0.798,0.798,0.799,0.799,0.799,0.799,0.799,0.799" msg="ItemMsgInteractSelect" canflipx="false" autofill="false">
+      <GuiFrame relativesize="0.3,0.2" anchor="BottomCenter" pivot="BottomCenter" relativeoffset="0,0.4" style="ItemUI" />
+    </ItemContainer>
+  </Item>
+  <Item name="Refrigerator" identifier="he-refrigerator" tags="kitchen,locker,container,refrigerator" category="Misc" subcategory="Container" description="Prevents spoilage. Can only store food and drinks. Needs power." linkable="true" pickdistance="150" waterproof="true" fireproof="true" isshootable="true" scale="0.5" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/Containers.png" depth="0.799" sourcerect="750,0,273,380" origin="0.5,0.5" />
+    <Upgrade gameversion="2.0.0.0" indicatorposition="5,6" />
+    <ItemContainer capacity="40" slotsperrow="8" canbeselected="false" hideitems="true" msg="ItemMsgInteractSelect" autofill="false">
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="152,0,85,85" origin="0.5,0.5" />
+      <GuiFrame relativesize="0.35,0.45" anchor="Center" style="ItemUI" />
+    </ItemContainer>
+    <Body width="273" height="380" density="30" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="" nameidentifier="he-refrigerator" identifier="he-refrigeratornobattery" tags="kitchen,locker,container,refrigerator" category="Misc" subcategory="Container" descriptionidentifier="he-refrigeratornobattery" description="Sub-Editor exclusive variant of the refrigerator without the built-in battery. Useful when wanting to make custom refrigerator designs using different items and parts in sub-editor as the original refrigerator would always display the battery status on top of the custom build. Prevents spoilage. Can only store food and drinks. Needs power." linkable="true" pickdistance="150" waterproof="true" fireproof="true" isshootable="true" scale="0.5" noninteractable="false" canbepicked="false">
+    <Sprite texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/Items/Containers/NoBatteryRefrigerator.png" depth="0.799" sourcerect="0,0,273,380" origin="0.5,0.49" />
+    <ItemContainer capacity="40" slotsperrow="8" canbeselected="false" hideitems="true" msg="ItemMsgInteractSelect" autofill="false">
+      <SlotIcon texture="%ModDir%/Ripoffs/HungryEuropans-Stubs/Assets/Content/UI/HE-IconsAtlas.png" sourcerect="152,0,85,85" origin="0.5,0.5" />
+      <GuiFrame relativesize="0.35,0.45" anchor="Center" style="ItemUI" />
+    </ItemContainer>
+    <Body width="273" height="380" density="30" bodytype="static" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+  </Item>
+</Items>

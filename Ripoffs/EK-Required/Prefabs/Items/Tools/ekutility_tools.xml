@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="ekutility_arcwelder" aliases="arcwelder" subcategory="Ek_Definitive_Edition" category="Equipment" Tags="smallitem,weldingequipment,tool,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.32" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,piratestoragecab,wreckdivingcab" amount="1" spawnprobability="0.05" />
+    <PreferredContainer primary="divingcab" secondary="engcab" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="titanium" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Tools/ekutility_tools.png" sourcerect="832,0,64,64" />
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Tools/ekutility_tools.png" sourcerect="672,272,224,96" depth="0.55" origin="0.5,0.5" />
+    <Body width="180" height="85" density="30" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-5" aimpos="45,0" handle1="-72,-16" handle2="12,-16" holdangle="-40" msg="ItemMsgPickUpSelect" />
+    <RepairTool firedamage="7.5" structurefixamount="1.5" range="75" barrelpos="35,9" particles="weld" repairmultiple="true" repairthroughwalls="false" combatpriority="2" levelwallfixamount="-0.425" targetforce="10">
+      <RequiredItems items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      <RequiredSkill identifier="mechanical" level="65" />
+      <ParticleEmitter particle="plasma" particlespersecond="25" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
+      <ParticleEmitterHitStructure particle="plasmaspark" particlespersecond="45" anglemin="-120" anglemax="120" velocitymin="50" velocitymax="800" />
+      <ParticleEmitterHitStructure particle="GlowDot" particlespersecond="60" emitinterval="0.7" particleamount="10" scalemin="0.9" scalemax="1.0" anglemin="0" anglemax="360" velocitymin="10" velocitymax="50" />
+      <ParticleEmitterHitStructure particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="20" />
+      <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="plasmaspark" particlespersecond="30" anglemin="-120" anglemax="120" velocitymin="10" velocitymax="800" />
+      <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
+      <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
+      <sound file="Content/Items/Tools/WeldingLoop.ogg" type="OnUse" range="500.0" loop="true" />
+      <StatusEffect type="OnUse" target="Contained" targets="mobilebattery" Condition="-1.5" />
+      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="2.5" />
+      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="item" Condition="-1.5">
+        <Conditional HasTag="neq weldable" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" targettype="Limb">
+        <Affliction identifier="burn" amount="2.5" />
+      </StatusEffect>
+      <Fixable identifier="structure" />
+      <NonFixable identifier="thalamus,ice" />
+      <LightComponent LightColor="0.7,0.9,1.0,1.0" Flicker="0.5">
+        <sprite texture="Content/Items/Electricity/lightsprite.png" origin="0.5,0.5" />
+      </LightComponent>
+    </RepairTool>
+    <ItemContainer autofill="True" capacity="1" maxstacksize="1" hideitems="false" itempos="-8,-20" itemrotation="90" containedstateindicatorstyle="battery">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <Containable items="mobilebattery" />
+    </ItemContainer>
+    <Quality>
+      <QualityStat stattype="RepairToolStructureRepairMultiplier" value="0.1" />
+    </Quality>
+    <SkillRequirementHint identifier="mechanical" level="65" />
+  </Item>
+</Items>

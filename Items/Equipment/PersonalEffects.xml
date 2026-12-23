@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Электрогитара HF" identifier="electroguitar" category="Misc" Tags="bigitem" scale="0.5" description="" price="300" isshootable="true">
+    <Upgrade gameversion="0.9.2.0" scale="0.5" />
+    <Price baseprice="50">
+      <Price storeidentifier="merchantoutpost" minavailable="1" />
+      <Price storeidentifier="merchantcity" minavailable="1" />
+      <Price storeidentifier="merchantresearch" sold="false" />
+      <Price storeidentifier="merchantmilitary" sold="false" />
+      <Price storeidentifier="merchantmine" sold="false" />
+    </Price>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="512,256,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/Misc.png" sourcerect="0,0,97,254" depth="0.6" origin="0.5,0.5" />
+    <Body radius="40" height="160" density="12" />
+    <RangedWeapon reload="1" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" aimpos="30,-20" handle1="-2,-40" handle2="5,50" swingamount="10,20" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="Character">
+        <sound file="%ModDir%/Assets/Items/Misc/1st_riff.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/2nd_riff.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/3rd_riff.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/4rd_riff.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/5th_riff.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/mich.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+        <sound file="%ModDir%/Assets/Items/Misc/Dreadnought_riff1.ogg" type="OnUse" selectionmode="CharacterSpecific" range="600" loop="true" volume="0.33" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="NearbyCharacters" range="800" interval="0.5" disabledeltatime="true">
+        <Affliction identifier="zenmusic" amount="1.0" />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="plastic" />
+      <Item identifier="plastic" />
+      <Item identifier="steel" />
+    </Fabricate>
+  </Item>
+  <Item name="Журнал «Краевиды Земли»" identifier="magazine5" description="Журнал «Краевиды Земли» - Популярен среди моряков как способ расслабится и снять напряжение в здешних условиях, впрочем навевает больше грусти и скорби, чем положительных эмоций. В нём полно красочных и захватывающих изображений давно потерянной планеты «Земля», родины людей. Пускай по вашей щеке и течёт слеза, но в вашей душе горит огонь" category="Misc" subcategory="ZHFU Лорные безделушки" Tags="smallitem" maxstacksize="1" scale="0.35" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate">
+    <PreferredContainer primary="crewcab" />
+    <Deconstruct time="20">
+      <Item identifier="carbon" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Shared/EKInventoryIcons.png" sourcerect="200,615,51,90" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Shared/EKInventoryIcons.png" sourcerect="200,615,51,90" depth="0.6" origin="0.5,0.5" />
+    <Body width="28" height="36" density="20" />
+    <Holdable slots="Any,LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="0" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect tags="medical" type="OnSecondaryUse" target="Character">
+        <Affliction identifier="psychosisresistance" amount="20" />
+        <ReduceAffliction identifier="psychosis" amount="6" />
+        <ReduceAffliction identifier="hallucinating" amount="10" />
+        <ReduceAffliction identifier="reaperstax" amount="1" />
+        <ReduceAffliction identifier="watchersgaze" amount="5" />
+        <sound file="%ModDir%/Assets/Items/Misc/Paperlist.ogg" type="OnSecondaryUse" range="100" loop="true" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="carbon" />
+    </Fabricate>
+  </Item>
+  <Item name="Мягкая Акула" identifier="HFBlahaj" category="Equipment" subcategory="То, что ты не в праве осуждать" description="Мягкая плюшевая акула. Похоже собрана на фабрикаторе из чертежей терранского консенсуса. От неё приятно пахнет, а сама она очень сильно успокаивает. Согласно доктрине Noble Fleet о ведении боя с противником, применяющим психотронное оружие рекомендуется обнимать этот предмет для борьбы с острым психозом." cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft" RequireAimToUse="True" Tags="smallitem,medical,mountableweapon" useinhealthinterface="True" scale="0.130">
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Equipment/blahaj.png" sourcerect="6,326,1008,478" depth="0.55" origin="0.5,0.54" />
+    <Body width="200" height="70" density="9" />
+    <MeleeWeapon slots="RightHand+LeftHand" aimable="true" holdpos="0,-50" handle1="0,0" handle2="25,-14" holdangle="10" aimpos="3,-30" aimangle="-20" reload="1" range="100" combatpriority="5" msg="ItemMsgPickUpSelect">
+      <Attack stun="0.1" targetimpulse="10">
+        <Affliction identifier="psychosisresistance" amount="10" />
+        <ReduceAffliction identifier="psychosis" amount="2.5" />
+        <ReduceAffliction identifier="hallucinating" amount="2.5" />
+        <ReduceAffliction identifier="reaperstax" amount="2.5" />
+        <ReduceAffliction identifier="watchersgaze" amount="2.5" />
+      </Attack>
+      <StatusEffect tags="medical" type="OnSecondaryUse" disabledeltatime="true" target="Character">
+        <Affliction identifier="psychosisresistance" amount="0.4" />
+        <ReduceAffliction identifier="psychosis" amount="0.5" />
+        <ReduceAffliction identifier="hallucinating" amount="0.5" />
+        <ReduceAffliction identifier="reaperstax" amount="0.5" />
+        <ReduceAffliction identifier="watchersgaze" amount="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="this" forceplaysounds="true">
+        <sound file="%ModDir%/Assets/Items/Misc/pillow1.ogg" range="800" selectionmode="Random" />
+        <sound file="%ModDir%/Assets/Items/Misc/pillow2.ogg" range="800" selectionmode="Random" />
+      </StatusEffect>
+    </MeleeWeapon>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="organicfiber" />
+      <Item identifier="organicfiber" />
+      <Item identifier="organicfiber" />
+      <Item identifier="elastin" />
+    </Fabricate>
+  </Item>
+</Items>

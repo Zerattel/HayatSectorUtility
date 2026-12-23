@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Осветительный снаряд Технической Мортиры" identifier="lightshellHF" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" maxstacksize="1" Scale="0.5" tags="largeammo,provocative,mortarammo" impactsoundtag="impact_soft" isshootable="true" description="Осветительный снаряд для технической мортиры. Освещает огромную территорию ярким белым светом. Химический состав является корпоративной тайной Noble Fleet, но точно известно, что ключевую роль в составе этой шашки играет магний. Создан для использования на Дредноутах класса «Зармазд» чтобы вести огонь из дальнобойной артиллерии. Именно по этому всем рекомендуется немедленно уходить с места горения белого флаера.">
+    <Deconstruct time="10">
+      <Item identifier="flashpowder" mincondition="0.9" outcondition="0.25" />
+      <Item identifier="phosphorus" mincondition="0.9" outcondition="0.25" />
+      <Item identifier="plastic" mincondition="0.9" outcondition="0.25" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="flashpowder" mincondition="0.25" usecondition="true" />
+      <RequiredItem identifier="phosphorus" mincondition="0.25" usecondition="true" />
+      <RequiredItem identifier="plastic" mincondition="0.25" usecondition="true" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Equipment/weapons_ek.png" sourcerect="291,706,172,45" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Equipment/weapons_ek.png" sourcerect="291,706,172,45" depth="0.55" origin="0.5,0.5" />
+    <Body width="50" height="15" density="10.5" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Projectile launchimpulse="4" removeonhit="false">
+      <Attack structuredamage="0" targetforce="0" itemdamage="0" severlimbsprobability="0">
+        <Affliction identifier="burn" strength="30" />
+        <Affliction identifier="blunttrauma" strength="20" />
+      </Attack>
+      <StatusEffect type="OnActive" targettype="This" IsOn="true" delay="0.6" disabledeltatime="true">
+        <Conditional IsOn="eq False" targetitemcomponent="LightComponent" />
+        <sound file="Content/Items/Tools/FlareIgnite.ogg" range="800.0" />
+      </StatusEffect>
+    </Projectile>
+    <LightComponent LightColor="255,255,255,255" Flicker="0.5" range="20000" IsOn="false">
+      <StatusEffect type="OnActive" targettype="This" Condition="-1.5" />
+      <StatusEffect type="OnActive" targettype="This">
+        <Conditional PhysicsBodyActive="eq true" />
+        <ParticleEmitter particle="flarew" particlespersecond="30" />
+        <ParticleEmitter particle="bubbles" particlespersecond="30" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" targettype="This" IsOn="false">
+        <Remove />
+      </StatusEffect>
+      <sound file="Content/Items/Tools/FlareLoop.ogg" type="OnActive" range="800.0" loop="true" />
+      <StatusEffect type="OnContained" target="This,Character" targetlimb="Torso">
+        <Conditional IsOn="eq true" targetitemcomponent="LightComponent" />
+        <Affliction identifier="burn" strength="2" />
+        <ParticleEmitter particle="smoke" particleburstamount="1" particleburstinterval="0.5" particlespersecond="2" scalemin="0.5" scalemax="1" anglemin="0" anglemax="359" velocitymin="-50" velocitymax="50" />
+      </StatusEffect>
+    </LightComponent>
+    <ItemContainer hideitems="true" capacity="1" maxstacksize="1" canbeselected="false">
+      <GuiFrame relativesize="0.2,0.25" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI" />
+      <Containable items="smallitem" />
+    </ItemContainer>
+  </Item>
+  <Item name="Осколочно фугасный снаряд Технической Мортиры" identifier="HFFragGranade" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" maxstacksize="1" tags="largeammo,mortarammo" scale="0.5" impactsoundtag="impact_metal_heavy" description="Это на случай если вдруг элегантной технической мортире Флота придётся прижучить маленьких надоедливых монстров трущихся у корпуса.">
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+      <Item identifier="uex" mincondition="0.9" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="60" />
+      <RequiredItem identifier="iron" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Equipment/weapons_ek.png" sourcerect="293,752,169,47" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Equipment/weapons_ek.png" sourcerect="293,752,169,47" depth="0.55" origin="0.5,0.5" />
+    <Body radius="20" height="10" density="30" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" launchimpulse="0" maxtargetstohit="1" damagedoors="true">
+      <Attack structuredamage="100" itemdamage="100" severlimbsprobability="5" penetration="0.5" targetforce="1000">
+        <Affliction identifier="explosiondamage" strength="250" />
+        <Affliction identifier="bleeding" strength="50" />
+        <Affliction identifier="stun" strength="15" />
+      </Attack>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="30" scalemin="1" scalemax="3" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" allowwhenbroken="true" Condition="-100.0" setvalue="true">
+        <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" selectionmode="Random" range="50000" />
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="50" velocitymin="100" velocitymax="2000" scalemin="1.0" scalemax="1.0" />
+        <Explosion range="600.0" structuredamage="5" itemdamage="500" stun="5" force="10" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
+          <Affliction identifier="bleeding" strength="80" />
+          <Affliction identifier="lacerations" strength="180" />
+        </Explosion>
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item name="Цистерна нанопасты САРБ" identifier="SARBBox" scale="0.34" tags="coilgunequipment,coilgunammo,ammobox" category="Equipment" subcategory="ZHFU Дикая дрисня" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="">
+    <Deconstruct time="10">
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredItem tag="munition_core" amount="2" description="fabricationdescription.munition_core" />
+      <RequiredItem identifier="aluminium" />
+      <RequiredItem identifier="sodium" />
+      <RequiredItem identifier="phosphorus" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="15">
+      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="SARBPaste" />
+      <RequiredItem identifier="SARBPaste" />
+      <RequiredItem tag="ammobox" mincondition="0.0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="coilgunammobox" />
+    </Fabricate>
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/monster.png" sourcerect="330,0,181,129" depth="0.54" origin="0.5,0.5" />
+    <Body width="90" height="72" density="30" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-80" handle1="-40,30" handle2="40,30" aimable="false" msg="ItemMsgPickUpSelect" />
+    <ItemContainer hideitems="true" capacity="2" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <!-- we cheat a bit with ammunition boxes - they don't actually contain hundreds of rounds, 
+      but spawn a new round every time the OnUse effect is triggered. OnUse also reduces the condition
+      of the item, and when the condition is 0, the box is considered empty. -->
+      <!--  -0.5 per usage = 200 shots per box -->
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="SARBPaste" spawnposition="ThisInventory" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" condition="-50.0" disabledeltatime="true">
+        <RequiredItem items="SARBPaste" type="Contained" />
+      </StatusEffect>
+      <Containable items="SARBPaste" />
+    </ItemContainer>
+  </Item>
+  <Item name="Нанопаста САРБ" identifier="SARBPaste" description="Неприятная серая маслянистая субстанция. Используется в качестве заряда для модулей Систем Активного Ремонта Брони. Воняет чаном, в котором варят синтетическую еду. Только безумец будет прикасаться к этому голыми руками. Вызывает сильные химические ожоги. Если распылить эту субстанцию в отсеке с пробоинами то нанопаста заполнит собой все пробоины корабля." category="Equipment" subcategory="ZHFU Дикая дрисня" maxstacksize="8" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" allowasextracargo="true" tags="smallitem,explosive" Scale="0.34" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="engcab" secondary="locker" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="sodium" mincondition="1.0" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="sodium" />
+      <RequiredItem identifier="phosphorus" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/monster.png" sourcerect="0,126,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/monster.png" sourcerect="0,126,64,64" origin="0.5,0.5" depth="0.55" />
+    <Body width="30" height="62" density="30" />
+    <ItemComponent characterusable="false">
+      <!-- statuseffect that explodes the grenade when used by something else than a character (e.g. a detonator) -->
+      <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="Content/Items/Weapons/StunGrenade.ogg" range="2000" />
+        <Explosion range="200" force="0.5" smoke="false" flames="false" underwaterbubble="false" sparks="false" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
+        <Explosion range="1000" force="0.0" camerashake="0" smoke="false" flames="false" flash="false" sparks="false" underwaterbubble="false" structuredamage="-200" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" duration="3.0" soundselectionmode="All">
+        <sound file="Content/Items/Tools/Sprayer.ogg" range="1000" volume="0.5" />
+        <sound file="Content/Items/Tools/FlareLoop.ogg" range="1000" />
+        <ParticleEmitter particle="fixfoam" anglemax="360" velocitymin="4000" velocitymax="4000" particlespersecond="64" />
+        <ParticleEmitter particle="fixfoamgoosplash" anglemax="360" distancemax="10" particlespersecond="60" />
+        <ParticleEmitter particle="fixfoamgoosplash" anglemax="360" distancemax="10" scalemultiplier="2.0,2.0" particlespersecond="20" />
+      </StatusEffect>
+    </ItemComponent>
+    <projectile>
+      <StatusEffect type="OnUse" target="This" Condition="-400.0" disabledeltatime="true" />
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="Content/Items/Weapons/StunGrenade.ogg" range="2000" />
+        <Explosion range="300" force="0.5" smoke="false" flames="false" underwaterbubble="false" sparks="true" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
+        <Explosion range="1000" force="0.0" camerashake="0" smoke="false" flames="false" flash="false" sparks="false" underwaterbubble="false" structuredamage="-200" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" duration="3.0" soundselectionmode="All">
+        <sound file="Content/Items/Tools/Sprayer.ogg" range="1000" volume="0.5" />
+        <sound file="Content/Items/Tools/FlareLoop.ogg" range="1000" />
+        <ParticleEmitter particle="fixfoam" anglemax="360" velocitymin="4000" velocitymax="4000" particlespersecond="64" />
+        <ParticleEmitter particle="fixfoamgoosplash" anglemax="360" distancemax="10" particlespersecond="60" />
+        <ParticleEmitter particle="fixfoamgoosplash" anglemax="360" distancemax="10" scalemultiplier="2.0,2.0" particlespersecond="20" />
+      </StatusEffect>
+    </projectile>
+  </Item>
+</Items>

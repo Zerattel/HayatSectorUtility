@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<prefabs>
+  <Wall_B3 name="Bridge Wall 03" identifier="Bridge_Wall_03" description="Base wall layer. Combine with 'Bridge Wall 03 overlay' to add a set of buttons specific to this wall" allowattachitems="true" width="16" height="16" resizehorizontal="true" resizevertical="true" texturescale="0.41,0.41" category="Decorative">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Content/Map/bridge_walls.png" sourcerect="0,512,512,512" depth="0.981" premultiplyalpha="false" origin="0.5,0.5" />
+  </Wall_B3>
+  <Wall_B4 name="Bridge Wall 04" identifier="Bridge_Wall_04" description="" allowattachitems="true" width="16" height="16" resizehorizontal="true" resizevertical="true" texturescale="0.41,0.41" category="Decorative">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Content/Map/bridge_walls.png" sourcerect="512,512,512,512" depth="0.981" premultiplyalpha="false" origin="0.5,0.5" />
+  </Wall_B4>
+  <Wall_B4 name="Bridge Wall 04 overlay" identifier="Bridge_Wall_04_overlay" description="" allowattachitems="true" width="16" height="16" resizehorizontal="true" resizevertical="true" texturescale="0.41,0.41" category="Decorative">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Content/Map/bridge_walls_overlays.png" sourcerect="512,512,512,512" depth="0.979" premultiplyalpha="false" origin="0.5,0.5" />
+  </Wall_B4>
+  <Wall_ER1 name="Engine Room Wall 01" identifier="Engine_Room_Wall_01" description="Base wall layer. Combine with 'Engine Room Wall 01 overlay' to add pipes specific to this wall" allowattachitems="true" width="16" height="16" resizehorizontal="true" resizevertical="true" texturescale="0.41,0.41" category="Decorative">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Content/Map/engine_room_walls_base.png" sourcerect="0,0,512,512" depth="0.979" premultiplyalpha="false" origin="0.5,0.5" />
+  </Wall_ER1>
+  <Wall_M1 name="Medbay Wall 01 Connector Tile" identifier="Medbay_Wall_01_C" description="" allowattachitems="true" width="16" height="16" resizehorizontal="true" resizevertical="true" texturescale="0.41,0.41" category="Decorative">
+    <sprite texture="%ModDir%/Ripoffs/VisualVariety/Assets/Content/Map/medbay_walls.png" sourcerect="0,0,512,512" depth="0.98" premultiplyalpha="false" origin="0.5,0.5" />
+  </Wall_M1>
+</prefabs>

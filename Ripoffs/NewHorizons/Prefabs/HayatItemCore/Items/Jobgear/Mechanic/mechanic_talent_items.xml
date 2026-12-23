@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Bot Firefighter Helmet" identifier="botfirefighterhelmet" scale="0.3" fireproof="true" description="" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_light" botpriority="1" hideinmenus="true" noninteractable="true">
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="396,16,82,82" origin="0.5,0.5" />
+    <Sprite name="Helmet Item" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="396,16,82,82" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Firefighter Helmet Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="Content/Items/Jobgear/headgears.png" sourcerect="0,0,1,1" depth="0.55" origin="-0.12,-0.13" />
+    <Body radius="45" width="34" density="20" />
+    <ItemComponent canbeselected="false" allowingameediting="false">
+      <StatusEffect type="OnWearing" target="Character" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true" />
+      <StatusEffect type="OnWearing" target="Character" ObstructVision="true" setvalue="true" disabledeltatime="true" />
+      <StatusEffect type="OnWearing" target="Character">
+        <Conditional InWater="false" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="250" volume="1.5" loop="true" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="limb" targetlimb="head" interval="6" duration="0.5">
+        <Conditional InWater="true" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater1.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater2.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater3.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater4.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <ParticleEmitter particle="risingbubbles" velocitymin="10.0" velocitymax="10.0" scalemin="0.6" scalemax="0.6" particlespersecond="20" />
+      </StatusEffect>
+    </ItemComponent>
+    <GreaterComponent canbeselected="false" canbepicked="false" allowingameediting="false" timeframe="0" />
+    <Wearable slots="OuterClothes" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="Firefighter Suit Helmet Wearable" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="Head" inheritlimbdepth="true" depth="0.51" inheritscale="true" ignorelimbscale="true" scale="1.0" hidelimb="true" hideotherwearables="true" inheritsourcerect="false" sourcerect="396,16,82,82" origin="0.5,0.5" spritecolor="255,255,255,255">
+        <LightComponent range="700.0" lightcolor="250,224,165,175" powerconsumption="0" IsOn="true" allowingameediting="false">
+          <Upgrade gameversion="0.1300.0.3" allowingameediting="false" />
+          <LightTexture texture="Content/Lights/divinghelmetlight.png" origin="0.05, 0.5" size="1.0,1.0" />
+        </LightComponent>
+      </sprite>
+      <StatusEffect type="OnWearing" target="Character" tags="hasfirehelmet,sealed,bothelmet" setvalue="true" duration="0.1" />
+      <StatusEffect type="OnNotContained" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This" comparison="Or">
+        <Conditional IsBot="false" targetcontainer="true" />
+        <Conditional HasStatusTag="neq botsuit" targetcontainer="true" />
+        <DropItem />
+      </StatusEffect>
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.05" damagesound="" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,lethalradiation" damagemultiplier="0.80" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,lacerations,bitewounds" damagemultiplier="0.8" />
+    </Wearable>
+    <ItemContainer capacity="0" hideitems="true" spawnwithid="batterycell,suitseal" containedstateindicatorslot="1" allowaccess="false" locked="true">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="mobilebattery" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="CO2 Grenade" identifier="co2grenade" category="Equipment" maxstacksize="8" maxstacksizecharacterinventory="1" MaxStackSizeHoldableOrWearableInventory="2" cargocontaineridentifier="explosivecrate" allowasextracargo="true" tags="smallitem,fireequipment,weapon,explosive,demolitionsexpert,co2grenade" description="An efficient tool to quickly put out small fires and drastically reduce big fires by depleting all the oxygen from the room." Scale="0.5" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="firecab" secondary="engcab" />
+    <Price baseprice="130" sold="false">
+      <Price storeidentifier="merchantoutpost" multiplier="1.1" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.2" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" />
+    </Price>
+    <Deconstruct time="5">
+      <Item identifier="plastic" />
+      <Item identifier="sodium" mincondition="1.0" />
+    </Deconstruct>
+    <GreaterComponent canbeselected="false" allowingameediting="false" timeframe="0" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="sodium" />
+      <RequiredItem identifier="sodium" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="555,446,62,62" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="618,446,28,61" depth="0.55" origin="0.5,0.5" />
+    <Body width="26" height="60" density="15" />
+    <ItemComponent characterusable="false">
+      <StatusEffect type="OnUse" target="This" condition="0" setvalue="true" disabledeltatime="true" delay="2" />
+      <StatusEffect type="OnFire" target="This" condition="0" setvalue="true" disabledeltatime="true">
+        <Conditional timeframe="1" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="Content/Items/Weapons/StunGrenade.ogg" range="2000" />
+        <Explosion range="200" force="0.5" smoke="false" flames="false" underwaterbubble="false" sparks="false" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This,Hull" duration="6.0" oxygen="-100000.0" />
+      <StatusEffect type="OnBroken" target="This" duration="6.0" soundselectionmode="All">
+        <sound file="Content/Items/Tools/Sprayer.ogg" range="1000" volume="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <SpawnItem identifier="co2item" spawnposition="This" impulse="15" count="5" aimspread="120" rotationtype="Collider" rotation="0" />
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnPicked" target="This" timeframe="0" setvalue="true" disabledeltatime="true" />
+      <StatusEffect type="OnSecondaryUse" target="This" timeframe="1" setvalue="true" delay="0.5" disabledeltatime="true" />
+      <StatusEffect type="OnSecondaryUse" target="This" condition="0" setvalue="true" delay="2" disabledeltatime="true" stackable="false" />
+    </Throwable>
+  </Item>
+  <Item name="" identifier="co2item" category="hidden" noninteractable="true" hideinmenus="true" isshootable="true" requireaimtouse="false">
+    <Sprite texture="Content/Items/Tools/tools.png" depth="0.55" sourcerect="0,0,1,1" />
+    <Body radius="30" density="10" />
+    <GreaterComponent canbeselected="false" allowingameediting="false" timeframe="0" />
+    <ItemComponent>
+      <StatusEffect type="Always" target="This">
+        <Use />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" interval="1" timeframe="1" disabledeltatime="true" />
+      <StatusEffect type="Always" target="This" interval="1">
+        <Conditional timeframe="gte 5" />
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+    <RepairTool extinguishamount="60.0" range="500" barrelpos="0,0" repairthroughholes="true" hititems="false" IgnoreCharacters="true">
+      <IsActiveConditional noninteractable="true" />
+      <ParticleEmitter particle="fixfoam" anglemax="360" velocitymin="4000" velocitymax="4000" particlespersecond="16" />
+    </RepairTool>
+  </Item>
+  <Item name="Fire Axe" identifier="fireaxe" category="Equipment" Tags="mediumitem,fireequipment,fireaxe,mountableweapon" description="The perfect tool to quickly break down doors in case of ermegency." cargocontaineridentifier="metalcrate" Scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+    <PreferredContainer primary="firecab" secondary="engcab" />
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab" amount="1" spawnprobability="0.05" minleveldifficulty="20" />
+    <PreferredContainer primary="wreckengcab,abandonedengcab,outpostengcab,beaconengcab" amount="1" spawnprobability="0.01" />
+    <Price baseprice="50" sold="false">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
+      <Price storeidentifier="merchantmine" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="iron" amount="1" />
+      <RequiredItem identifier="steel" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="564,346,90,90" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="392,447,162,60" depth="0.55" origin="0.5,0.5" />
+    <Body width="160" height="20" density="30" />
+    <MeleeWeapon slots="RightHand+LeftHand" controlpose="true" aimpos="45,10" handle1="-10,0" handle2="0,5" holdangle="60" reload="1" range="100" combatpriority="50" msg="ItemMsgPickUpSelect">
+      <Attack structuredamage="8" itemdamage="8" targetimpulse="10">
+        <Affliction identifier="lacerations" strength="10" />
+        <Affliction identifier="lacerations" strength="10" probability="0.25" />
+        <Affliction identifier="bleeding" strength="10" probability="0.25" />
+        <Affliction identifier="stun" strength="0.5" />
+        <StatusEffect type="OnUse" target="UseTarget">
+          <Conditional entitytype="eq Character" />
+          <Sound file="Content/Items/Weapons/Smack1.ogg" selectionmode="random" range="500" />
+          <Sound file="Content/Items/Weapons/Smack2.ogg" range="500" />
+        </StatusEffect>
+      </Attack>
+      <StatusEffect type="OnSuccess" target="UseTarget" targets="weldable" condition="-50" disabledeltatime="true" />
+    </MeleeWeapon>
+    <aitarget sightrange="1000" soundrange="500" fadeouttime="1" />
+    <Quality>
+      <QualityStat stattype="StrikingPowerMultiplier" value="0.1" />
+    </Quality>
+  </Item>
+  <Item name="Firefighter Helmet" identifier="firefighterhelmet" category="Equipment" tags="mediumitem,fireequipment,firefighterhelmet,provocative" scale="0.5" fireproof="false" description="A must-wear for all firefighters. It fully protects your head from fires, but it requires regular repairs to do so." allowdroppingonswapwith="diving" impactsoundtag="impact_metal_light" botpriority="1" hideinmenus="false">
+    <Sprite name="Helmet Item" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="396,16,82,82" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Helmet Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="Content/Items/Jobgear/headgears.png" sourcerect="0,0,1,1" depth="0.55" origin="-0.12,-0.13" />
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="396,16,82,82" origin="0.5,0.5" />
+    <Price baseprice="120" sold="false">
+      <Price storeidentifier="merchantoutpost" multiplier="0.9" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="0.85" minavailable="1" />
+      <Price storeidentifier="merchantresearch" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="1.25" minavailable="1" />
+    </Price>
+    <PreferredContainer primary="firecab" secondary="engcab" />
+    <PreferredContainer primary="wreckengcab" spawnprobability="0.01" minleveldifficulty="25" />
+    <Body radius="35" width="34" density="20" />
+    <Deconstruct time="30">
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="30" requiresrecipe="true">
+      <RequiredSkill identifier="mechanical" level="40" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="plastic" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator,repairtable" displayname="recycleitem" requiredtime="20" requiresrecipe="true">
+      <Item identifier="plastic" amount="1" />
+      <RequiredItem identifier="firefighterhelmet" mincondition="0.1" usecondition="false" />
+    </Fabricate>
+    <ItemComponent canbeselected="false" allowingameediting="false">
+      <StatusEffect type="OnWearing" target="Character" tags="hasfirehelmet" setvalue="true" interval="0.1" duration="0.2" />
+      <StatusEffect type="OnWearing" target="Contained" targetslot="1" condition="-0.05">
+        <RequiredItem items="seal" type="Contained" />
+        <Conditional InWater="true" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true" />
+      <StatusEffect type="OnWearing" target="Character" ObstructVision="true" setvalue="true" disabledeltatime="true" />
+      <StatusEffect type="OnWearing" target="Character" comparison="And">
+        <Conditional InWater="false" />
+        <Conditional IsDead="false" />
+        <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="250" volume="1.5" loop="true" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="limb" targetlimb="head" interval="6" duration="0.5" comparison="And">
+        <Conditional InWater="true" />
+        <Conditional IsDead="false" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater1.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater2.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater3.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/DivingSuitBreathUnderwater4.ogg" range="400" volume="1.5" selectionmode="Random" />
+        <ParticleEmitter particle="risingbubbles" velocitymin="10.0" velocitymax="10.0" scalemin="0.6" scalemax="0.6" particlespersecond="20" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character,Contained" targetslot="1" condition="-0.5">
+        <Conditional HasStatusTag="eq sealed" />
+      </StatusEffect>
+    </ItemComponent>
+    <GreaterComponent canbeselected="false" canbepicked="false" allowingameediting="false" timeframe="0">
+      <StatusEffect type="OnWearing" target="This,Character" tags="sealed" interval="0.1" duration="0.2" comparison="And">
+        <Conditional timeframe="eq 1" />
+        <Conditional HasStatusTag="eq hasfiresuit" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This,Character" tags="releasepressure" interval="0.1" duration="0.2" comparison="And">
+        <Conditional timeframe="eq 0" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This,Character" timeframe="0" setvalue="true" interval="0.1" comparison="And">
+        <Conditional timeframe="eq 1" />
+        <Conditional InWater="false" />
+        <Conditional vitality="lte 0" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/OpenValve.ogg" volume="3.5" range="150" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This,Character" timeframe="0" setvalue="true" interval="0.1" comparison="And">
+        <Conditional timeframe="eq 1" />
+        <Conditional InWater="false" />
+        <Conditional sym_unconsciousness="gt 0" />
+        <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/OpenValve.ogg" volume="3.5" range="150" />
+      </StatusEffect>
+    </GreaterComponent>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="false">
+      <GuiFrame style="ItemUI" absoluteoffset="200,-100" anchor="BottomCenter" relativesize="0.1,0.08" />
+      <TickBox text="interaction.togglesuitlight">
+        <StatusEffect type="OnUse" target="This" targetitemcomponent="LightComponent" IsOn="true" setvalue="true" />
+        <StatusEffect type="OnSecondaryUse" target="This" targetitemcomponent="LightComponent" IsOn="false" setvalue="true" />
+      </TickBox>
+    </CustomInterface>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="false">
+      <GuiFrame style="ItemUI" absoluteoffset="-50,-100" anchor="BottomCenter" relativesize="0.14,0.12" />
+      <Button text="interaction.switchtohulloxygen">
+        <StatusEffect type="OnUse" target="This" timeframe="0" setvalue="true">
+          <Conditional timeframe="eq 1" />
+          <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/OpenValve.ogg" volume="3.5" range="150" />
+        </StatusEffect>
+      </Button>
+      <Button text="interaction.switchtosuitoxygen">
+        <StatusEffect type="OnUse" target="This" timeframe="1" setvalue="true">
+          <Conditional timeframe="eq 0" />
+          <Sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Diving/CloseValve.ogg" volume="3.5" range="150" />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
+    <Throwable slots="RightHand,LeftHand" controlpose="true" holdpos="0,-30" handle1="0,-10" aimable="true" aimpos="0,-30" msg="ItemMsgPickUpUse" throwforce="3.0" canbeselected="false" canbepicked="true" pickkey="Use">
+      <StatusEffect type="OnSecondaryUse" target="This" delay="0.08">
+        <Use />
+      </StatusEffect>
+    </Throwable>
+    <Projectile characterusable="false" launchimpulse="0.0" impulsespread="0.0" sticktocharacters="false" sticktoitems="false" sticktostructures="false" sticktodoors="false">
+      <Attack targetimpulse="3" severlimbsprobability="0.1" itemdamage="0" structuredamage="0" structuresoundtype="StructureSlash">
+        <Affliction identifier="blunttrauma" strength="5" />
+        <Affliction identifier="blunttrauma" strength="5" probability="0.5" />
+        <Affliction identifier="blunttrauma" strength="5" probability="0.25" />
+        <Affliction identifier="blunttrauma" strength="5" probability="0.1" />
+        <Affliction identifier="stun" strength="0.9" />
+        <Affliction identifier="stun" strength="0.9" probability="0.25" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget" disabledeltatime="true">
+        <Conditional entitytype="Character" />
+        <Sound file="Content/Items/Weapons/Smack1.ogg" selectionmode="random" range="1000" />
+        <Sound file="Content/Items/Weapons/Smack2.ogg" range="1000" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="LastLimb" disabledeltatime="true">
+        <Conditional limb="Head" />
+        <Affliction identifier="stun" strength="2.5" />
+        <Affliction identifier="concussion" strength="100.0" probability="0.4" />
+      </StatusEffect>
+    </Projectile>
+    <Wearable slots="OuterClothes" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="Firefighter Suit Helmet Wearable" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="Head" inheritlimbdepth="true" depth="0.51" inheritscale="true" ignorelimbscale="true" scale="1.0" hidelimb="true" hideotherwearables="true" inheritsourcerect="false" sourcerect="396,16,82,82" origin="0.5,0.5" spritecolor="255,255,255,255">
+        <LightComponent range="700.0" lightcolor="250,224,165,175" powerconsumption="10" IsOn="false" allowingameediting="false">
+          <Upgrade gameversion="0.1300.0.3" allowingameediting="false" />
+          <StatusEffect type="OnWearing" target="This" Voltage="1.0" targetslot="0" setvalue="true">
+            <RequiredItem Items="mobilebattery" type="Contained" />
+          </StatusEffect>
+          <StatusEffect type="OnActive" target="Contained" targetslot="0" condition="-0.125">
+            <RequiredItem Items="mobilebattery" type="Contained" />
+          </StatusEffect>
+          <LightTexture texture="Content/Lights/divinghelmetlight.png" origin="0.05, 0.5" size="1.0,1.0" />
+        </LightComponent>
+      </sprite>
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.00" damagesound="" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,lethalradiation" damagemultiplier="0.80" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,lacerations,bitewounds" damagemultiplier="0.8" />
+      <StatusEffect type="OnFire" target="This" Condition="-1.5" tags="onfire" duration="1" stackable="false" />
+      <StatusEffect type="OnWearing" target="This" allowwhenbroken="true">
+        <Conditional condition="eq 0.0" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak1.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak2.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak3.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak4.ogg" range="200" selectionmode="Random" />
+        <DropItem />
+      </StatusEffect>
+    </Wearable>
+    <ItemContainer capacity="0" hideitems="true" containedstateindicatorslot="1">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="mobilebattery" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget maxsightrange="1500" />
+  </Item>
+  <Item name="Firefighter Suit" identifier="firefightersuit" category="Equipment" tags="mediumitem,fireequipment,firefightersuit,provocative" description="A must-wear for all firefighters. It fully protects you from fires, but it requires regular repairs to do so." scale="0.5" fireproof="false" allowdroppingonswapwith="clothing" impactsoundtag="impact_metal_heavy">
+    <Sprite name="Firefighter Suit" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="613,168,155,88" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite name="Firefighter Suit Behind Window" allowedcontainertags="gearcontainerwindow" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="522,30,78,209" depth="0.55" origin="-0.12,-0.14" />
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" sourcerect="620,22,108,113" origin="0.5,0.5" />
+    <Body radius="45" width="34" density="15" />
+    <Price baseprice="350" sold="false">
+      <Price storeidentifier="merchantoutpost" multiplier="0.9" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="0.85" minavailable="1" />
+      <Price storeidentifier="merchantresearch" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="1.25" minavailable="1" />
+    </Price>
+    <PreferredContainer primary="firecab" secondary="engcab" />
+    <PreferredContainer primary="wreckengcab" spawnprobability="0.01" minleveldifficulty="25" />
+    <Deconstruct time="30">
+      <Item identifier="ballisticfiber" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="30" requiresrecipe="true">
+      <RequiredSkill identifier="mechanical" level="40" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="plastic" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator,repairtable" displayname="recycleitem" requiredtime="20" requiresrecipe="true">
+      <Item identifier="organicfiber" amount="2" />
+      <RequiredItem identifier="firefightersuit" mincondition="0.1" usecondition="false" />
+    </Fabricate>
+    <ItemComponent canbeselected="false" allowingameediting="false">
+      <StatusEffect type="OnWearing" target="Character" tags="hasfiresuit" interval="0.1" duration="0.2">
+        <Conditional HasStatusTag="eq hasfirehelmet" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This" setvalue="true" interval="0.9" comparison="And">
+        <Conditional IsBot="true" targetcontainer="true" />
+        <Conditional HasStatusTag="neq hasfirehelmet" targetcontainer="true" />
+        <SpawnItem identifier="botfirefighterhelmet" spawnposition="SameInventory" spawnifinventoryfull="false" spawnifcantbecontained="false" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0">
+        <Conditional IsBot="true" />
+        <RequiredItem items="oxygensource" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" tags="botsuit" interval="0.2" duration="0.3" setvalue="true">
+        <Conditional IsBot="true" />
+        <RequiredItem items="oxygensource" type="Contained" />
+      </StatusEffect>
+    </ItemComponent>
+    <GreaterComponent canbeselected="false" canbepicked="false" allowingameediting="false" timeframe="0">
+      <StatusEffect type="OnWearing" target="This,Character" interval="0.2" duration="0.2" OxygenAvailable="-100.0" UseHullOxygen="false" comparison="And">
+        <Conditional HasStatusTag="eq sealed" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.8" setvalue="true" interval="0.2" duration="0.2" disabledeltatime="true" />
+      <StatusEffect type="OnContained" target="Contained" targetslot="0" Condition="1.0" interval="1" disabledeltatime="true">
+        <Conditional Voltage="gt 0.01" targetcontainer="true" targetgrandparent="true" targetitemcomponent="Powered" />
+        <RequiredItem items="refillableoxygensource" type="Contained" excludebroken="false" excludefullcondition="true" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" targetslot="0" OxygenAvailable="1000.0" Condition="-0.3" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HasStatusTag="eq sealed" />
+        <RequiredItem items="oxygensource" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" targetslot="0" Oxygen="-10.0" Condition="-0.5" interval="1" disabledeltatime="true" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HasStatusTag="eq sealed" />
+        <RequiredItem items="weldingfueltank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" targetlimbs="Torso" targetslot="0" Oxygen="-10.0" Condition="-0.5" interval="1" disabledeltatime="true" comparison="And">
+        <Conditional IsDead="false" />
+        <Conditional HasStatusTag="eq sealed" />
+        <RequiredItem items="incendiumfueltank" type="Contained" />
+        <Affliction identifier="burn" amount="3.0" />
+      </StatusEffect>
+    </GreaterComponent>
+    <Wearable slots="InnerClothes" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="Firefighter Suit Torso" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="Torso" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" origin="0.6,0.5" sourcerect="154,20,104,160" />
+      <sprite name="Firefighter Suit Right Hand" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightHand" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="288,164,30,34" />
+      <sprite name="Firefighter Suit Left Hand" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="352,164,30,34" />
+      <sprite name="Firefighter Suit Right Lower Arm" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightArm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="284,8,40,80" />
+      <sprite name="Firefighter Suit Left Lower Arm" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritsourcerect="false" sourcerect="345,8,40,80" spritecolor="255,255,255,255" />
+      <sprite name="Firefighter Suit Right Upper Arm" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="284,94,38,70" />
+      <sprite name="Firefighter Suit Left Upper Arm" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="346,94,38,70" />
+      <sprite name="Firefighter Suit Waist" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="Waist" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" spritecolor="255,255,255,255" />
+      <sprite name="Firefighter Suit Right Thigh" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="10,4,64,114" />
+      <sprite name="Firefighter Suit Left Thigh" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" hideotherwearables="true" rinheritorigin="false" inheritsourcerect="false" sourcerect="88,4,64,114" />
+      <sprite name="Firefighter Suit Right Leg" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" rinheritorigin="false" inheritsourcerect="false" sourcerect="16,138,48,112" />
+      <sprite name="Firefighter Suit Left Leg" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" rinheritorigin="false" inheritsourcerect="false" sourcerect="92,138,48,112" />
+      <sprite name="Firefighter Suit Left Shoe" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="LeftFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" rinheritorigin="false" inheritsourcerect="false" sourcerect="274,220,60,32" />
+      <sprite name="Firefighter Suit Right Shoe" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Jobgear/Mechanic/firefightersuit.png" limb="RightFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" rinheritorigin="false" inheritsourcerect="false" sourcerect="340,220,60,32" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,lethalradiation" damagemultiplier="0.80" damagesound="LimbArmor" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,lacerations,bitewounds" damagemultiplier="0.8" />
+      <StatusEffect type="OnFire" target="This" Condition="-1.5" tags="onfire" duration="1" stackable="false" />
+      <StatusEffect type="OnWearing" target="Contained" targetslot="0" Condition="10.0" duration="1" stackable="false">
+        <Conditional HasStatusTag="onfire" targetcontainer="true" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This" allowwhenbroken="true">
+        <Conditional condition="eq 0.0" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak1.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak2.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak3.ogg" range="200" selectionmode="Random" />
+        <Sound file="Content/Sounds/Damage/ArmorBreak4.ogg" range="200" selectionmode="Random" />
+        <DropItem />
+      </StatusEffect>
+      <StatValue stattype="SwimmingSpeed" value="-0.6" />
+    </Wearable>
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
+      <Upgrade gameversion="0.1401.0.0" msg="ItemMsgPickUpUse" />
+    </Holdable>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="765,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="913,0,111,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="913,0,111,118" origin="0.5,0.5" />
+      <Containable items="weldingtoolfuel" excludeditems="oxygenitetank" />
+      <Containable items="oxygensource" excludeditems="oxygenitetank">
+        <StatusEffect type="OnWearing" target="Contained">
+          <RequiredItem items="oxygensource" type="Contained" />
+          <Conditional condition="lt 5.0" />
+          <Sound file="Content/Items/WarningBeepSlow.ogg" range="250" loop="true" />
+        </StatusEffect>
+      </Containable>
+      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true">
+        <RequiredItem items="oxygensource,weldingtoolfuel" type="Contained" matchonempty="true" />
+        <Conditional condition="lte 0.0" />
+        <Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true" />
+      </StatusEffect>
+      <SubContainer capacity="1" maxstacksize="2">
+        <Containable items="co2grenade" />
+      </SubContainer>
+      <SubContainer capacity="2">
+        <Containable items="crowbar,fireequipment" excludeditems="firefighterhelmet,firefightersuit,co2grenade" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget maxsightrange="1500" />
+  </Item>
+</Items>

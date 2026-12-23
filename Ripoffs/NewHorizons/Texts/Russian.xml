@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <entityname.industrialflashlight>Промышленный фонарь</entityname.industrialflashlight>
+  <entitydescription.industrialflashlight>Лучший вариант, когда нужно осветить окружающее пространство. Имеет 3 различных режима освещения: направленный, радиальный и многолучевой.</entitydescription.industrialflashlight>
+  <entityname.engineoil>Моторное масло</entityname.engineoil>
+  <entitydescription.engineoil>Обеспечивает бесперебойную работу двигателя.</entitydescription.engineoil>
+  <entityname.fireaxe>Пожарный топор</entityname.fireaxe>
+  <entitydescription.fireaxe>Отличный инструмент для быстрого выламывания дверей в случае непредвиденных обстоятельств.</entitydescription.fireaxe>
+  <entityname.co2grenade>Граната CO2</entityname.co2grenade>
+  <entitydescription.co2grenade>Эффективное средство для быстрого тушения небольших пожаров и резкого уменьшения крупных возгораний за счет полного отсутствия кислорода в помещении.</entitydescription.co2grenade>
+  <entityname.firefightersuit>Костюм пожарного</entityname.firefightersuit>
+  <entitydescription.firefightersuit>Обязательная одежда для всех пожарных. Она полностью защищает тело от огня, но для этого требуется регулярный ремонт.</entitydescription.firefightersuit>
+  <entityname.firefighterhelmet>Шлем пожарного</entityname.firefighterhelmet>
+  <entitydescription.firefighterhelmet>Обязательная одежда для всех пожарных. Она полностью защищает голову от огня, но для этого требуется регулярный ремонт.</entitydescription.firefighterhelmet>
+  <entityname.firefightercabinet>Шкаф пожарного</entityname.firefightercabinet>
+  <entitydescription.firefightercabinet>Шкаф, предназначенный исключительно для пожарного оборудования, позволяет хранить вещи в порядке.</entitydescription.firefightercabinet>
+</infotexts>

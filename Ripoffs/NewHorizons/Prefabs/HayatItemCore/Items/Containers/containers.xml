@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Шкаф пожарного" identifier="firefightercabinet" tags="firecab" description="Шкаф, предназначенный исключительно для пожарного снаряжения, чтобы поддерживать порядок в вещах." scale="0.5" fireproof="true" impactsoundtag="impact_metal_heavy" isshootable="true">
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="0,556,205,375" origin="0.5,0.5" depth="0.79" />
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="219,352,65,133" depth="0.788" origin="1.52,0.01" comparison="And">
+      <IsActiveConditional HasTag="fireextinguisher" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="166,352,46,199" depth="0.788" origin="1.35,0.92" comparison="And">
+      <IsActiveConditional HasTag="halligantool" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="77,348,89,192" depth="0.789" origin="1.148,0.92" comparison="And">
+      <IsActiveConditional HasTag="fireaxe" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="185,287,85,65" depth="0.789" origin="1.15,-1.79" comparison="And">
+      <IsActiveConditional HasTag="industrialflashlight" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="300,1,64,25" depth="0.789" origin="-0.0,-3.8" comparison="And">
+      <IsActiveConditional HasTag="oxygensource" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="0,348,77,207" depth="0.789" origin="0,0.69" comparison="And">
+      <IsActiveConditional HasTag="firefightersuit" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="300,27,44,77" depth="0.789" origin="1.32,-0.63" comparison="And">
+      <IsActiveConditional HasTag="co2grenade" targetcontaineditem="true" />
+    </DecorativeSprite>
+    <Body width="205" height="375" density="30" />
+    <Deconstruct time="15">
+      <Item identifier="steel" amount="2" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="30">
+      <RequiredSkill identifier="mechanical" level="40" />
+      <Item identifier="steel" amount="4" />
+    </Fabricate>
+    <Powered powerconsumption="10" currpowerconsumption="10" isactive="true">
+      <GuiFrame relativesize="0.18,0.15" minsize="350,160" maxsize="420,192" anchor="Center" relativeoffset="0,-0.1" style="ItemUI" msg="ItemMsgInteractSelect" />
+      <StatusEffect type="OnActive" targettype="Contained" targets="loadable,refillableoxygensource" Condition="2.0" comparison="and">
+        <Conditional voltage="gt 0.01" targetcontainer="true" targetitemcomponent="Powered" />
+      </StatusEffect>
+    </Powered>
+    <Holdable slots="RightHand+LeftHand" canbeselected="true" selectkey="Select" canbepicked="true" pickkey="Action" PickingTime="5" attachable="true" attachedbydefault="false" holdpos="70,-10" handle1="-60,0" handle2="-50,-40">
+      <RequiredItem items="wrench" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.6" setvalue="true" duration="0.1" />
+      <StatusEffect type="OnContained" target="This">
+        <DropContainedItems />
+      </StatusEffect>
+    </Holdable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredSkill identifier="electrical" level="25" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" stun="0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <ParticleEmitter particle="spark" particleamount="5" emitinterval="1.05" anglemax="360" distancemax="20" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <input name="power_in" displayname="connection.powerin" />
+    </ConnectionPanel>
+    <ItemContainer capacity="1" maxstacksize="1" slotsperrow="3" hideitems="true" canbeselected="true">
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <SlotIcon slotindex="0" texture="Content/Map/LabelIcons.png" sourcerect="512,0,256,179" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/Map/LabelIcons.png" sourcerect="512,0,256,256" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="765,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="913,0,111,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="4" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="913,0,111,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="5" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="913,0,111,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="6" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="595,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="7" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="8" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="9" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="680,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="10" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="680,0,85,85" origin="0.5,0.5" />
+      <SlotIcon slotindex="11" texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatAssetsCore/UIAssets/IR-IconsAtlas.png" sourcerect="680,0,85,85" origin="0.5,0.5" />
+      <Containable items="firefighterhelmet" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="firefightersuit" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="4">
+        <Containable items="co2grenade" />
+      </SubContainer>
+      <SubContainer capacity="3" maxstacksize="1">
+        <Containable items="fireequipment" excludeditems="firefighterhelmet,firefightersuit,co2grenade" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable identifier="industrialflashlight" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="mobilebattery" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="oxygensource" excludeditems="oxygenitetank" />
+      </SubContainer>
+      <SubContainer capacity="3" maxstacksize="4">
+        <Containable items="chem,medical" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+</Items>

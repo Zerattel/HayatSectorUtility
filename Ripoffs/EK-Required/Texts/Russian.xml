@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <entityname.ek_chaingunammoexplosive>Ящик разрывных боеприпасов для цепной пушки</entityname.ek_chaingunammoexplosive>
+  <entitydescription.ek_chaingunammoexplosive />
+  <entityname.ek_chaingunboltexplosive>Разрывной снаряд цепной пушки</entityname.ek_chaingunboltexplosive>
+  <entitydescription.ek_chaingunboltexplosive />
+  <entityname.ekgunnery_periscopesonar_style1>Система управления огнем по сонару</entityname.ekgunnery_periscopesonar_style1>
+  <entitydescription.ekgunnery_periscopesonar_style1>Система управления огнем, связанная с сонарным комплексом подлодки. Предназначена для поражения целей на больших дистанциях с помощью сонарных приборов.</entitydescription.ekgunnery_periscopesonar_style1>
+  <entityname.ekgunnery_heavyrailgunshellrack2>Полка для тяжёлых снарядов рельсотрона</entityname.ekgunnery_heavyrailgunshellrack2>
+  <entitydescription.ekgunnery_heavyrailgunshellrack2 />
+  <entityname.ekgunnery_meleespikessmall7b>Корпусной шип (маленький)</entityname.ekgunnery_meleespikessmall7b>
+  <entitydescription.ekgunnery_meleespikessmall7b>Прочный металлический шип, прикрепленный к подводной лодке. Грубая, но эффективная защитная мера.</entitydescription.ekgunnery_meleespikessmall7b>
+  <entityname.ekgunnery_modularmissile_pump1>Насос ракеты</entityname.ekgunnery_modularmissile_pump1>
+  <entitydescription.ekgunnery_modularmissile_pump1>Компонент модульного снаряда на базе челнока. Контроль плавучести.</entitydescription.ekgunnery_modularmissile_pump1>
+  <entityname.ekgunnery_modularmissile_transducer1>Ракетный преобразователь 1</entityname.ekgunnery_modularmissile_transducer1>
+  <entitydescription.ekgunnery_modularmissile_transducer1>Компонент модульного снаряда на базе челнока. Удаленная передача данных с камеры и гидролокатора.</entitydescription.ekgunnery_modularmissile_transducer1>
+  <entityname.ekutility_craterack_freezer>Стеллаж для ящиков с климат-контролем</entityname.ekutility_craterack_freezer>
+  <entitydescription.ekutility_craterack_freezer>Закрытая полка для ящиков с регуляторами для чувствительных к температуре или влажности грузов. Требуется электричество. (Чтобы поместить, прицельтесь и нажмите E)</entitydescription.ekutility_craterack_freezer>
+  <entityname.ekutility_handtruck_reactorfuel>Тележка для транспортировки топливных стержней</entityname.ekutility_handtruck_reactorfuel>
+  <entitydescription.ekutility_handtruck_reactorfuel>Ручная тележка с экранированным корпусом для перемещения топливных стержней из реактора.</entitydescription.ekutility_handtruck_reactorfuel>
+  <entityname.ekutility_placeableterminal>Терминал</entityname.ekutility_placeableterminal>
+  <entitydescription.ekutility_placeableterminal>Выводит отправленную пользователем строку.</entitydescription.ekutility_placeableterminal>
+  <entityname.ekutility_placeablefabricator>Фабрикатор</entityname.ekutility_placeablefabricator>
+  <entitydescription.ekutility_placeablefabricator>Машина, способная производить широкий ассортимент изделий из основного сырья. (Чтобы поместить, прицельтесь и нажмите E)</entitydescription.ekutility_placeablefabricator>
+  <entityname.ekutility_placeablefabricator_adaptive>Фабрикатор (Адаптивный)</entityname.ekutility_placeablefabricator_adaptive>
+  <entitydescription.ekutility_placeablefabricator_adaptive>Усовершенствованный производственный блок с адаптивным управляющим компьютером и улучшенными производственными допусками. Более низкие требования к навыкам калибровки. (Чтобы поместить, прицельтесь и нажмите E)</entitydescription.ekutility_placeablefabricator_adaptive>
+  <entityname.ekutility_arcwelder>Дуговой сварщик</entityname.ekutility_arcwelder>
+  <entitydescription.ekutility_arcwelder>Сварочный инструмент с электрическим приводом, который использует тяжелый электрод для создания плазменных дуг, использующеся для починки корпуса.</entitydescription.ekutility_arcwelder>
+</infotexts>

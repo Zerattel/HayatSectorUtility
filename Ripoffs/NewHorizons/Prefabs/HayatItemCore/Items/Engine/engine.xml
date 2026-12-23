@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Масло для двигателей" identifier="engineoil" tags="engineoil,oil,smallitem" maxstacksize="8" category="Machine" subcategory="HSNH-EngineParts" scale="0.5" health="100" canflipx="false">
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/IR-ItemsAtlas.png" sourcerect="206,752,85,120" depth="0.55" origin="0.5,0.5" />
+    <Price baseprice="450" minleveldifficulty="1">
+      <Price storeidentifier="merchantoutpost" minavailable="2" maxavailable="4" />
+      <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="6" maxavailable="10" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.5" minavailable="2" maxavailable="6" />
+      <Price storeidentifier="merchantmine" multiplier="0.75" minavailable="3" maxavailable="8" />
+      <Price storeidentifier="merchantclown" minavailable="0" maxavailable="2" />
+    </Price>
+    <PreferredContainer primary="engcab" />
+    <PreferredContainer primary="wreckstoragecab,abandonedstoragecab,wreckcrewcab,abandonedcrewcab,outpostcrewcabinet" amount="1" spawnprobability="0.2" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="45">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem tag="seed" amount="16" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15" displayname="recycleitem">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="engineoil" maxcondition="0.0" />
+      <RequiredItem tag="plantitem" amount="16" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Body width="85" height="122" density="25" />
+    <Throwable canBeCombined="true" removeOnCombined="false" slots="Any,RightHand,LeftHand" holdangle="95" handle1="-5,30" throwforce="4.0" aimpos="45,-50" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" delay="0.08">
+        <Use />
+      </StatusEffect>
+    </Throwable>
+    <Projectile characterusable="false" launchimpulse="0.0" impulsespread="0.0" sticktocharacters="false" sticktoitems="false" sticktostructures="false" sticktodoors="false">
+      <Attack targetimpulse="3" severlimbsprobability="0.1" itemdamage="0" structuredamage="0" structuresoundtype="StructureSlash">
+        <Affliction identifier="oily" strength="180" />
+        <Affliction identifier="blunttrauma" strength="2" />
+        <Affliction identifier="blunttrauma" strength="3" probability="0.25" />
+        <Affliction identifier="stun" strength="0.3" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This,UseTarget" condition="-10">
+        <Conditional entitytype="Character" />
+        <Sound file="Content/Items/Weapons/Smack1.ogg" selectionmode="random" range="1000" />
+        <Sound file="Content/Items/Weapons/Smack2.ogg" range="1000" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+</Items>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Russian">
+  <jobname.Drone>Дрон Телохранитель</jobname.Drone>
+  <jobdescription.Drone>Дрон Телохранитель это механизированная единица, ФУНКЦИЕЙ которого является защита назначенного члена экипажа.</jobdescription.Drone>
+  <jobname.HFAdmiral>Адмирал Святого Флота</jobname.HFAdmiral>
+  <jobdescription.HFAdmiral>Адмирал это высший ранг в святом флоту. Выполняет те-же обязанности что и капитан, но является представителем Святого Флота</jobdescription.HFAdmiral>
+  <jobname.HFEngineer>Верховный Инженер Святого Флота</jobname.HFEngineer>
+  <jobdescription.HFEngineer>Верховный инженер HF корректирует выполнение всех ремонтных задач на кораблях HF, а сам умеет обращаться с электроникой в полтора раза лучше остальных. Имеет безлимит в баре.</jobdescription.HFEngineer>
+  <jobname.xenogenetic>Ксенолог-Генетик</jobname.xenogenetic>
+  <jobdescription.xenogenetic>Обладает медицинскими навыками, а ещё способен извлекать и внедрять гены различным организмам. Некоторые от всей серьёзности и ужастных последствий в случае неудач теряют рассудок и начинают бегать по субмарине и агрессивно кричать на своих товарищей под предлогом некой "евки". Крайне ответственная профессия. (Совмещены навыки медика и механика из веток связанных с исследованиями)</jobdescription.xenogenetic>
+  <jobname.supplychief>Начальник Снабжения</jobname.supplychief>
+  <jobdescription.supplychief>Начальник снабжения следит за любой производственной деятельностью в месте где он назначен. Присекает несанкционированное производство и контроллирует производственный процесс.</jobdescription.supplychief>
+  <faction.noblefleet>Noble Fleet</faction.noblefleet>
+  <faction.noblefleet.description>ЧВК Noble Fleet, Нобелевской Коалиции хоть и напрямую не воюют с Клемантийскими силами на этой луне, однако регулярно проводит диверсии и оснащает высокотехнологичными кораблями капперов для противодействия коммунистическому режиму Клемантиса и освобождения его коллоний в Дун-аре</faction.noblefleet.description>
+  <faction.noblefleet.shortdescription>ЧВК Noble Fleet, Нобелевской Коалиции. Проводит диверсии и вооружает капперов для противостояния Клемантийскому коммунистическому режиму.</faction.noblefleet.shortdescription>
+  <faction.dunar>Дун-ар</faction.dunar>
+  <faction.dunar.description>Дун-ар, коллония коммунистической сверхдержавы Клемантис. Вместе строят путь к светлому коммунистическому будущему трупами погибших в психоцитовых шахтах.</faction.dunar.description>
+  <faction.dunar.shortdescription>Дун-ар, коллония коммунистической сверхдержавы Клемантис. Вместе строят путь к светлому коммунистическому будущему трупами погибших в психоцитовых шахтах.</faction.dunar.shortdescription>
+  <npctitle.hireableadmiral>Адмирал флота NF</npctitle.hireableadmiral>
+  <npctitle.hireablehfengineer>Верховный инженер NF</npctitle.hireablehfengineer>
+  <npctitle.hireablexenogenetic>Ксеногенетик NF</npctitle.hireablexenogenetic>
+  <npctitle.hireabledunarminer>Дун-арский чернорабочий</npctitle.hireabledunarminer>
+  <npctitle.hireablesupplychief>Дун-арский начальник</npctitle.hireablesupplychief>
+  <npctitle.outpostmanagernoblefleet>Управляющий аванпоста</npctitle.outpostmanagernoblefleet>
+  <npctitle.outpostmanagerdunar>Управляющий аванпоста</npctitle.outpostmanagerdunar>
+  <talentname.zhsu-steel-doctor>Стальной Доктор</talentname.zhsu-steel-doctor>
+  <talentdescription.zhsu-steel-doctor>Вы получаете возможность смастерить на фабрикаторе [itemname], с интегрированными дефибрилляторами</talentdescription.zhsu-steel-doctor>
+  <override>
+    <faction.coalition>Хельская Коалиция</faction.coalition>
+    <faction.coalition.description>Хельская Коалиция является оккупационной администрацией, борящейся за идею независимого Хеля. Рождение Хельской Коалиции стало возможным из-за вклада Нобелевских ЧВК в снижение влияния Клемантиса на Дун-Ар </faction.coalition.description>
+    <faction.coalition.shortdescription>Хельская Коалиция является оккупационной администрацией, борящейся за идею независимого Хеля.</faction.coalition.shortdescription>
+    <faction.separatists>Клан Кирма</faction.separatists>
+    <faction.separatists.description>Целью пиратов из Клана не выступают религиозные или политические интересы. Каждым движет лишь романтика жизни настоящего пирата и жажда наживы. Единственным неоспоримым законом их общества является культ силы. </faction.separatists.description>
+    <faction.separatists.shortdescription>Целью пиратов из Клана не выступают религиозные или политические интересы. Каждым движет лишь романтика жизни настоящего пирата и жажда наживы.</faction.separatists.shortdescription>
+  </override>
+  <interaction.hsu_refill>Заправка / стоп</interaction.hsu_refill>
+</infotexts>

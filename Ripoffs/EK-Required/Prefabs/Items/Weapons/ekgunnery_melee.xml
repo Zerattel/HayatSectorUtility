@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="ekgunnery_meleespikessmall7b" subcategory="subweapons" category="Machine,Weapon" tags="" Scale="0.5" spritecolor="150,150,150,255">
+    <InventoryIcon texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_hullspikes1.png" sourcerect="64,544,56,288" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_hullspikes1.png" depth="0.7" sourcerect="320,0,96,96" canflipy="false" />
+    <DecorativeSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_hullspikes1.png" depth="0.7" sourcerect="64,544,56,288" origin="0.5,0.5" offset="0,-112" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_hullspikes1.png" depth="0.7" sourcerect="64,64,64,64" origin="0.5,0.5" maxcondition="95" />
+    <ItemComponent>
+      <StatusEffect type="Always" interval="1" target="This" Condition="-10.0" disabledeltatime="true">
+        <Conditional Condition="gt 90" />
+      </StatusEffect>
+    </ItemComponent>
+    <TriggerComponent triggeredby="Human, Creature" force="0" radius="75">
+      <Attack>
+        <Affliction identifier="lacerations" strength="15" />
+        <Affliction identifier="bleeding" strength="7.5" />
+      </Attack>
+    </TriggerComponent>
+  </Item>
+</Items>

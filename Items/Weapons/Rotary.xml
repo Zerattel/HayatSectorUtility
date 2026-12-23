@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="«Пулеплюй»" identifier="GAU8" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" description="Автопушка по схеме гатлинга. Скромненькая и элегантная автопушка, правда попытки поднять её приведут к тому, что ты сорвёшь спину. На самом деле относительно автопушек обладает действительно скромными характеристиками, правда автопушками обычно не оснащают пехоту. Такая ноша не подвласна человеку, а о огневой мощи я промолчу." cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,alien,aliengun" Scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0025" />
+    <Price baseprice="2000" sold="false" />
+    <InventoryIcon name="microguninv" texture="%ModDir%/Assets/Items/Weapons/Atlases/hightierweapons.png" sourcerect="401,273,68,68" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Atlases/hightierweapons.png" sourcerect="489,268,303,91" depth="0.55" origin="0.5,0.5" />
+    <Body width="303" height="91" density="50" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="65,-50" aimpos="65,-36" handle1="-145,20" handle2="-12,28" holdangle="-13" msg="ItemMsgPickUpSelect" />
+    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="microgun Worn" texture="%ModDir%/Assets/Items/Weapons/Atlases/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="489,268,303,91" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.9" />
+    </Wearable>
+    <RangedWeapon reload="0.05" reloadnoskill="0.075" reloadskillrequirement="85" barrelpos="190,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="255,220,115,255" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="22.0" />
+      </StatusEffect>
+      <RequiredItems items="GAUmag" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="40" />
+      <StatusEffect type="OnUse" target="Contained">
+        <Use />
+      </StatusEffect>
+    </RangedWeapon>
+    <RepairTool firedamage="0.0" structurefixamount="0.0" range="0" barrelpos="100,35" combatpriority="10" spread="0" unskilledspread="0">
+      <sound file="%ModDir%/Assets/Audio/microgun.ogg" type="OnUse" range="3500.0" loop="true" volume="1.65" />
+      <RequiredItems items="GAUmag" type="Contained" msg="ItemMsgAmmoRequired" />
+    </RepairTool>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-35,-37" containedstateindicatorstyle="bullet">
+      <Containable items="GAUmag" />
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="titaniumaluminiumalloy" amount="3" />
+      <Item identifier="rubber" />
+      <Item identifier="carbon" />
+      <Item identifier="steel" />
+    </Fabricate>
+  </Item>
+  <Item name="Коробка с нихуёвыми такими патронами" identifier="GAUmag" description="Коробка в двесте реально увесистых боеприпасов." tags="smallitem" maxstacksize="1" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" impactsoundtag="impact_metal_light" scale="0.5">
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" />
+    <Fabricate requiredtime="60" suitablefabricators="fabricator" requiresrecipe="false">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="flashpowder" amount="6" />
+      <RequiredItem identifier="lead" amount="6" />
+    </Fabricate>
+    <Fabricate requiredtime="60" suitablefabricators="fabricator" requiresrecipe="false">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="GAUmag" amount="1" />
+      <RequiredItem identifier="flashpowder" amount="6" />
+      <RequiredItem identifier="lead" amount="6" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="plastic" />
+      <Item identifier="lead" copycondition="true" />
+      <Item identifier="lead" copycondition="true" />
+    </Deconstruct>
+    <InventoryIcon name="microgunboxinv" texture="%ModDir%/Assets/Items/Weapons/Atlases/hightierweapons.png" sourcerect="391,419,91,91" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Atlases/hightierweapons.png" depth="0.54" sourcerect="402,341,67,76" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="GAUprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="GAUprojectile" />
+      <StatusEffect type="OnUse" target="This" condition="-0.5" disabledeltatime="true">
+        <SpawnItem identifier="GAUprojectile" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+  </Item>
+  <Item name="microgun Projectile" identifier="GAUprojectile" tags="smallitem,microgunammo" Scale="0.3" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Atlases/GAUproj.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Atlases/GAUproj.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Body width="40" height="15" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,255" scalemultiplier="1,0.5" />
+      <Attack structuredamage="6" targetforce="6" itemdamage="20" severlimbsprobability="0.15" penetration="0.3">
+        <Affliction identifier="bleeding" strength="5" />
+        <Affliction identifier="gunshotwound" strength="14" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+</Items>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npcsets>
+  <npcset identifier="noblecoalitionoutpost">
+    <npc identifier="outpostmanagernoblefleet" job="captain" tags="outpostmanager" spawnpointtags="admin" behavior="StayInHull" preferredoutpostmoduletypes="admin,adminmodule">
+      <ItemSet commonness="1">
+        <Item identifier="captainsuniform_holy" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="revolver" equip="false">
+          <Item identifier="revolverround" amount="6" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="hireableadmiral" job="HFAdmiral" skillmultiplier="1.5" experiencepoints="6000">
+      <ItemSet>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="HFSV" equip="true" />
+        <Item identifier="captainsuniform_holy" equip="true" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="hornet_round" />
+        <Item identifier="headset" equip="true" />
+        <Item identifier="hornet" equip="false">
+          <Item identifier="hornet_round" />
+          <Item identifier="hornet_round" />
+          <Item identifier="hornet_round" />
+          <Item identifier="hornet_round" />
+          <Item identifier="hornet_round" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="hireablehfengineer" job="HFEngineer" skillmultiplier="1.5" experiencepoints="6000">
+      <ItemSet>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="daviduniform" equip="true" />
+        <Item identifier="headset" equip="true" />
+        <Item identifier="toolbelt" equip="true" />
+        <Item identifier="wrenchhardened" />
+        <Item identifier="screwdriverhardened" />
+      </ItemSet>
+    </npc>
+    <npc identifier="hireablexenogenetic" job="xenogenetic" skillmultiplier="1.5" experiencepoints="6000">
+      <ItemSet>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="doctorsuniform2" equip="true" />
+        <Item identifier="healthscanner" />
+        <Item identifier="headset" equip="true" />
+        <Item identifier="genesplicer" />
+      </ItemSet>
+    </npc>
+  </npcset>
+  <npcset identifier="klemantisoutpost">
+    <npc identifier="outpostmanagerdunar" job="captain" tags="outpostmanager" spawnpointtags="admin" behavior="StayInHull" preferredoutpostmoduletypes="admin,adminmodule">
+      <ItemSet commonness="1">
+        <Item identifier="administratorclothes" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="revolver" equip="false">
+          <Item identifier="revolverround" amount="6" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="hireabledunarminer" job="assistant" skillmultiplier="1.5" experiencepoints="1000">
+      <ItemSet commonness="1">
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="commonerclothes1" equip="true" />
+        <Item identifier="divingknife" equip="false" />
+        <Item identifier="headset" equip="true" />
+        <Item identifier="wrench" />
+        <Item identifier="screwdriver" />
+      </ItemSet>
+    </npc>
+    <npc identifier="hireablesupplychief" job="supplychief" skillmultiplier="1.5" experiencepoints="2000">
+      <ItemSet>
+        <Item identifier="quartermasterclothes" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" />
+        <Item identifier="rum" equip="false" />
+        <Item identifier="handheldterminal" />
+        <Item identifier="revolver" equip="false">
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+        </Item>
+        <Item identifier="wrench" />
+        <Item identifier="screwdriver" />
+      </ItemSet>
+      <npc identifier="merchantHF" job="watchman" spawnpointtags="hfnoble" healthmultiplier="3" campaigninteractiontype="Store" behavior="StayInHull">
+        <ItemSet commonness="1">
+          <Item identifier="captainsuniform_holy" equip="true" />
+          <Item identifier="idcard" equip="true" />
+          <Item identifier="divingmask">
+            <Item identifier="oxygentank" />
+          </Item>
+          <Item identifier="revolver" equip="false">
+            <Item identifier="revolverround" amount="6" />
+          </Item>
+        </ItemSet>
+      </npc>
+    </npc>
+  </npcset>
+  <npcset identifier="drekavac">
+    <npc identifier="Zirnitra" job="drone" moduleflags="none" behavior="Passive">
+      <Character name="Зирнитра" speciesname="Zirnitra_creature_speciesjob">
+      </Character>
+      <ItemSet>
+        <Item identifier="securityuniform2" equip="true" outfit="true" accessiblewhenalive="False" accessiblebyowner="True" commonness="1" />
+        <Item identifier="idcard" equip="true" showpreview="false" />
+        <Item identifier="stunbaton">
+          <Item identifier="batterycell" showpreview="false" />
+        </Item>
+        <Item identifier="handcuffs" />
+        <Item identifier="headset" equip="true" showpreview="false" />
+        <PreviewSprites dims="120,109">
+          <sprite texture="Content/Items/Jobgear/Engineer/engineer_torso_[GENDER]_2.png" sourcerect="2,38,120,109" offset="0,0" />
+          <sprite texture="Content/Items/Jobgear/Engineer/engineer_torso_[GENDER]_2.png" sourcerect="121,0,76,80" offset="-20,15" />
+        </PreviewSprites>
+      </ItemSet>
+    </npc>
+    <HAMD32_Placeholder identifier="HAMD32_Placeholder" job="drone">
+      <ItemSet>
+        <Item identifier="securityuniform2" equip="true" outfit="true" accessiblewhenalive="False" accessiblebyowner="True" commonness="1" />
+        <Item identifier="idcard" equip="true" showpreview="false" tags="sec,med" />
+        <Item identifier="stunbaton">
+          <Item identifier="batterycell" showpreview="false" />
+        </Item>
+        <Item identifier="handcuffs" />
+        <Item identifier="headset" equip="true" showpreview="false" />
+        <PreviewSprites dims="120,109">
+          <sprite texture="Content/UI/CommandUIAtlas.png" sourcerect="612,669,28,28" origin="0.5,0.5" offset="0,0" />
+        </PreviewSprites>
+      </ItemSet>
+    </HAMD32_Placeholder>
+  </npcset>
+</npcsets>

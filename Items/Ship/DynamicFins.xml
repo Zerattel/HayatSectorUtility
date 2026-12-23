@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Динамическое оперение 1A" identifier="zhsu_dynamicfinvanilla1" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="0,0,160,576" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <MoveSound file="%ModDir%/Assets/Items/Misc/finsound.ogg" />
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="160,0,160,576" origin="0.7,0.92" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 1B" identifier="zhsu_dynamicfinvanilla1mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="160,0,160,576" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="160,0,160,576" origin="0.7,0.92" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 2A" identifier="zhsu_dynamicfinvanilla2" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="320,0,128,336" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="192,0,128,128" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="64,64" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="320,0,128,336" origin="0.43,0.88" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 2B" identifier="zhsu_dynamicfinvanilla2mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="448,0,128,336" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="192,0,128,128" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="64,64" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="448,0,128,336" origin="0.57,0.88" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 3A" identifier="zhsu_dynamicfinvanilla3" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="0,576,64,224" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="0,576,64,224" origin="0.51,0.86" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 3B" identifier="zhsu_dynamicfinvanilla3mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="64,576,64,224" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="64,576,64,224" origin="0.49,0.86" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 4A" identifier="zhsu_dynamicfinvanilla4" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="608,0,128,448" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="608,0,128,448" origin="0.62,0.9" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 4B" identifier="zhsu_dynamicfinvanilla4mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="736,0,128,448" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="736,0,128,448" origin="0.38,0.9" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 5A" identifier="zhsu_dynamicfinvanilla5" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="160,576,64,224" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="160,576,64,224" origin="0.75,0.93" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 5B" identifier="zhsu_dynamicfinvanilla5mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="224,576,64,224" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="224,576,64,224" origin="0.25,0.93" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 6A" identifier="zhsu_dynamicfinvanilla6" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="320,352,64,192" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="320,352,64,192" origin="0.5,0.85" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 6B" identifier="zhsu_dynamicfinvanilla6mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="384,352,64,192" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="384,352,64,192" origin="0.5,0.85" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 7A" identifier="zhsu_dynamicfinvanilla7" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="896,0,224,736" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="896,0,224,736" origin="0.58,0.96" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 7B" identifier="zhsu_dynamicfinvanilla7mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="1120,0,224,736" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="1120,0,224,736" origin="0.42,0.96" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 8A" identifier="zhsu_dynamicfinvanilla8" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="464,448,192,736" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="464,448,192,736" origin="0.62,0.99" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 8B" identifier="zhsu_dynamicfinvanilla8mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="656,448,192,736" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,192,192" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="96,96" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="656,448,192,736" origin="0.38,0.99" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 9A" identifier="zhsu_dynamicfinvanilla9" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="0,800,160,400" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="192,0,128,128" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="64,64" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="0,800,160,400" origin="0.57,0.99" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 9B" identifier="zhsu_dynamicfinvanilla9mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="160,800,160,400" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="192,0,128,128" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="64,64" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="160,800,160,400" origin="0.43,0.99" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 10A" identifier="zhsu_dynamicfinvanilla10" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="320,544,64,512" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="320,544,64,512" origin="0.50819457,0.9316223" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+  <Item name="Динамическое оперение 10B" identifier="zhsu_dynamicfinvanilla10mirror" category="Electrical" subcategory="ZHFU Да будет свет!" tags="smallitem" focusonselected="false" linkable="false" Scale="0.5" nonplayerteaminteractable="True" spritecolor="135,135,135,255">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" sourcerect="384,544,64,512" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,192,96,96" canflipy="false" />
+    <BrokenSprite texture="%ModDir%/Assets/Items/Misc/dynamicfin_rotationhelper.png" depth="0.8" sourcerect="0,0,1,1" origin="0.5,0.5" maxcondition="90" />
+    <Turret canbeselected="false" characterusable="false" linkable="false" barrelpos="48,48" reload="999999999" rotationlimits="135,225" powerconsumption="0.0" showchargeindicator="false" showprojectileindicator="false" springstiffnesslowskill="25" springstiffnesshighskill="25" springdampinglowskill="10" springdampinghighskill="10" rotationspeedlowskill="90" rotationspeedhighskill="90">
+      <BarrelSprite texture="%ModDir%/Assets/Items/Misc/dynamic_fins1.png" depth="0.805" sourcerect="384,544,64,512" origin="0.49551225,0.9294571" />
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="position_in" displayname="sp.item.rotation.name" />
+      <input name="signal_in1" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="0,0,0,0" />
+      </input>
+      <input name="signal_in2" displayname="connection.signalinx~[num]=1">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" stackable="false" spritecolor="135,135,135,255" />
+      </input>
+    </ConnectionPanel>
+  </Item>
+</Items>

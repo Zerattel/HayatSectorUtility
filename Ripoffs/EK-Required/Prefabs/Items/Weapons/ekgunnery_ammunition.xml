@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="ek_chaingunammoexplosive" aliases="Chaingun Explosive Ammunition" description="A heavy box of 400 explosive Chaingun rounds." scale="0.5" tags="chaingunequipment,chaingunammo,ammobox" subcategory="Ek_Definitive_Edition" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="chaingunammosource,ammoboxcontainer" mincondition="1" />
+    <PreferredContainer secondary="ekgunnery_loadingelevatormedium,ekgunnery_magazinestoragesmall,ekgunnery_magazinestoragemedium" />
+    <Deconstruct time="10">
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/containers_chaingunammo_ek.png" depth="0.54" sourcerect="232,82,95,78" origin="0.5,0.5" />
+    <Body width="170" height="10" density="15" />
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer autofill="False" hideitems="true" capacity="1" maxstacksize="1" removecontaineditemsondeconstruct="true" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-0.4" disabledeltatime="true">
+        <RequiredItem items="ek_chaingunboltexplosive" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="ek_chaingunboltexplosive" spawnposition="ThisInventory" />
+        <Conditional condition="gt 0" />
+      </StatusEffect>
+      <Containable identifiers="ek_chaingunboltexplosive" />
+    </ItemContainer>
+  </Item>
+  <Item name="" hideinmenus="true" identifier="ek_chaingunboltexplosive" subcategory="Ek_Definitive_Edition" category="Weapon" scale="0.5" sonarsize="2">
+    <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="144,436,112,9" depth="0.55" />
+    <Body width="160" height="10" density="20" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" />
+    <Projectile characterusable="false" launchimpulse="100" spread="11.5" removeonhit="true">
+      <Attack structuredamage="12.5" itemdamage="12" severlimbsprobability="0.1" penetration="0.35">
+        <Affliction identifier="gunshotwound" strength="12" />
+        <Affliction identifier="bleeding" strength="1.5" />
+        <Affliction identifier="stun" strength="0.025" />
+        <Affliction identifier="stun" strength="0.025" probability="0.5" />
+      </Attack>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="chainguntrail" copyentityangle="true" particlespersecond="50" initialdelay="0.05" colormultiplier="225,255,180,175" />
+      </StatusEffect>
+      <StatusEffect type="OnNotContained" target="This" stackable="false" delay="2">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" copyentityangle="true" particleamount="1" velocitymin="0" velocitymax="0" scalemin="2.0" scalemax="3.0" />
+        <ParticleEmitter particle="weldspark" copyentityangle="true" anglemin="-40" anglemax="40" particleamount="8" velocitymin="-300" velocitymax="-800" scalemin="1" scalemax="2" />
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="5" velocitymin="100" velocitymax="500" scalemin="0.4" scalemax="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This">
+        <Explosion range="150.0" structuredamage="5" force="10.0" itemdamage="10" severlimbsprobability="0.5" underwaterbubble="false" decal="explosion" decalsize="0.25">
+          <Affliction identifier="burn" strength="20" />
+          <Affliction identifier="explosiondamage" strength="5" />
+        </Explosion>
+        <ParticleEmitter particle="ek_underwaterexplosionfix" particleamount="1" scalemin="1.5" scalemax="2.0" />
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5" />
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item name="" identifier="ek_heavyrailgunshell" aliases="ekgunnery_heavyrailgunshell" tags="heavyrailgunequipment,heavyrailgunammo" showcontentsintooltip="true" subcategory="Ek_Definitive_Edition" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="heavyrailgunammocontainer,heavyrailgunammosource" />
+    <PreferredContainer secondary="ekgunnery_loadingelevatormedium,ekgunnery_magazinestoragesmall,ekgunnery_magazinestoragemedium" />
+    <Deconstruct time="10">
+      <Item identifier="titaniumaluminiumalloy" amount="2" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_heavyrailgunammo.png" sourcerect="416,0,32,32" />
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_heavyrailgunammo.png" sourcerect="0,0,320,64" depth="0.55" origin="0.5,0.5" />
+    <ContainedSprite allowedcontainertags="heavyrailguncontainer_compact" texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_heavyrailgunammo.png" sourcerect="352,0,64,64" depth="0.54" origin="0.5,0.5" />
+    <ContainedSprite allowedcontainertags="ammocontainer,cargocontainer,coilgunammocontainer,crateshelf,ammoboxcontainer" allowedcontaineridentifiers="crateshelf,coilgunammoshelf" texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_heavyrailgunammo.png" sourcerect="352,0,64,64" depth="0.54" origin="0.5,0.35" />
+    <Body width="308" height="50" density="30" />
+    <Holdable slots="RightHand+LeftHand" holdpos="15,-40" handle1="-25,-10" handle2="25,-5" holdangle="15" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.35" setvalue="true" />
+    </Holdable>
+    <Projectile characterusable="false" launchimpulse="80.0" maxtargetstohit="30">
+      <Attack structuredamage="250" itemdamage="250" severlimbsprobability="0.8" penetration="0.8">
+        <Affliction identifier="explosiondamage" strength="500" />
+        <Affliction identifier="bleeding" strength="100" />
+        <Affliction identifier="stun" strength="10" />
+      </Attack>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="3" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" delay="0.2">
+        <ParticleEmitter particle="ekgunneryheavyrailgunshellshockwave" copyentityangle="true" anglemin="0" anglemax="0" particlespersecond="30" velocitymin="500" velocitymax="500" scalemin="1" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="Contained">
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_distant1.ogg" selectionmode="Random" range="25000" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_distant2.ogg" selectionmode="Random" range="25000" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_distant3.ogg" selectionmode="Random" range="25000" />
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="30" velocitymin="100" velocitymax="2000" scalemin="1.5" scalemax="2.0" />
+        <Use />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_ap1.ogg" selectionmode="Random" range="5000" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_ap2.ogg" selectionmode="Random" range="5000" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_ap3.ogg" selectionmode="Random" range="5000" />
+        <Sound file="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Sounds/heavyshell_ap4.ogg" selectionmode="Random" range="5000" />
+        <ParticleEmitter particle="ekgunnery_hdimpactmedium" particleamount="1" velocitymin="0" velocitymax="0" scalemin="2" scalemax="3" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-25" anglemax="25" particleamount="8" velocitymin="-100" velocitymax="-1000" scalemin="2" scalemax="4" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-30" anglemax="30" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="2" scalemax="4" />
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="-20" anglemax="20" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="2" scalemax="4" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" Condition="-30.0" disabledeltatime="true">
+        <Explosion range="500.0" structuredamage="75" itemdamage="75" force="50.0" severlimbsprobability="0.3" decal="explosion">
+          <Affliction identifier="explosiondamage" strength="500" />
+          <Affliction identifier="stun" strength="2" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" stackable="false" delay="10.0">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+    <ItemContainer hideitems="true" capacity="2" maxstacksize="1" canbeselected="false">
+      <GuiFrame relativesize="0.2,0.25" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI" />
+      <Containable items="smallitem,ekshared_largeshellexplosive" />
+    </ItemContainer>
+  </Item>
+  <Item name="" identifier="ek_light_chaingunammo" aliases="ekgunnery_chaingunammo,Light Chaingun Ammo Box" scale="0.5" tags="lightchaingunequipment,lightchaingunammo,ammobox" subcategory="Ek_Definitive_Edition" category="Weapon" linkable="false" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="light_chaingunammosource,ammoboxcontainer" mincondition="1" />
+    <PreferredContainer secondary="ekgunnery_loadingelevatormedium,ekgunnery_magazinestoragesmall,ekgunnery_magazinestoragemedium" />
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="0,208,80,160" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="80,208,80,160" maxcondition="75" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="160,208,80,160" maxcondition="60" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="240,208,80,160" maxcondition="45" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="320,208,80,160" maxcondition="30" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="400,208,80,160" maxcondition="15" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="480,208,80,160" maxcondition="0" origin="0.5,0.5" />
+    <ContainedSprite allowedcontainertags="ammoboxcontainer" allowedcontaineridentifiers="coilgunammoshelf" texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" depth="0.54" sourcerect="560,208,112,80" origin="0.5,0.5">
+      <StatusEffect type="Always" target="This" targetitemcomponent="ContainedSprite" setvalue="true" sourcerect="560,288,112,80">
+        <Conditional condition="eq 0" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" targetitemcomponent="ContainedSprite" setvalue="true" sourcerect="560,288,112,80" />
+    </ContainedSprite>
+    <Body width="75" height="155" density="50" />
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer autofill="False" hideitems="true" capacity="1" removecontaineditemsondeconstruct="true" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-0.166" disabledeltatime="true">
+        <RequiredItem items="ek_light_chaingunround" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <Conditional condition="gt 0" />
+        <SpawnItem identifiers="ek_light_chaingunround" spawnposition="ThisInventory" />
+      </StatusEffect>
+      <Containable identifiers="ek_light_chaingunround" />
+    </ItemContainer>
+  </Item>
+  <Item name="" hideinmenus="true" identifier="ek_light_chaingunround" aliases="ekgunnery_chaingunround" subcategory="Ek_Definitive_Edition" category="Weapon" scale="0.5">
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Containers/ekgunnery_containers.png" sourcerect="928,0,48,16" depth="0.55" />
+    <Body width="160" height="10" density="15" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true" spread="4">
+      <ParticleEmitter particle="ekgunnery_tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,50,175" scalemultiplier="1,0.5" />
+      <Attack structuredamage="2.5" severlimbsprobability="0" targetforce="7">
+        <Affliction identifier="gunshotwound" strength="9" />
+        <Affliction identifier="bleeding" strength="1.5" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This">
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-25" anglemax="25" particleamount="4" velocitymin="-10" velocitymax="-300" scalemin="0.5" scalemax="1" />
+        <ParticleEmitter particle="ekgunnery_impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnNotContained" target="This" stackable="false" delay="1">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+</Items>

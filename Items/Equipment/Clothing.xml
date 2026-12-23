@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Мундир Адмирала HF" identifier="captainsuniform_holy" category="Equipment" subcategory="ZHFU Модный шмот" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="crewcab" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="organicfiber" />
+      <Item identifier="ballisticfiber" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="Captain's Uniform 2 Icon" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" sourcerect="415,0,97,97" origin="0.5,0.5" />
+    <Sprite name="Captain's Uniform 2" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="375,225,124,61" depth="0.6" origin="0.5,0.5" />
+    <Body width="100" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <StatusEffect tags="zenithar" type="OnWearing" target="Character" HideFace="false" duration="0.1" stackable="false" />
+      <sprite name="Captain's Uniform 2 Torso" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="false" inheritsourcerect="false" sourcerect="155,0,105,190" origin="0.575,0.52" />
+      <sprite name="Captain's Uniform 2 Right Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Left Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Right Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Left Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Right Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Captain's Uniform 2 Left Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Captain's Uniform 2 Waist" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="Waist" depthlimb="Legs" hidelimb="true" inherittexturescale="true" inheritorigin="false" inheritsourcerect="false" sourcerect="155,192,105,60" origin="0.56,0.4 " />
+      <sprite name="Captain's Uniform 2 Right Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Left Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Right Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Left Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Left Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <sprite name="Captain's Uniform 2 Right Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/captain_male_2.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,512,256" origin="0.5,0.5" />
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.85" />
+      <SkillModifier skillidentifier="weapons" skillvalue="5" />
+      <SkillModifier skillidentifier="Helm" skillvalue="10" />
+    </Wearable>
+    <ItemContainer capacity="2" slotsperrow="2" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem" excludeditems="toolbelt,bandolier,toolbox,metalcrate,mobilecontainer,rucksack,backpack,waistbelt" />
+    </ItemContainer>
+  </Item>
+  <Item name="Броня джаггернаута ARES" identifier="ARESArmor" description="Тяжёлая броня джаггернаута ЧВК ARES, Noble Coalition. Вызывает желание пойти на абордаж." category="Equipment" subcategory="ZHFU Модный шмот" cargocontaineridentifier="metalcrate" tags="smallitem,clothing,diving,deepdiving,divinggear_wearableindoors,provocative" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="crewcab" />
+    <InventoryIcon name="ARESArmor Icon" texture="%ModDir%/Assets/Items/Equipment/Jobgear/jobgear_sprites.png" sourcerect="0,272,182,112" origin="0.5,0.5" />
+    <Sprite name="ARESArmor" texture="%ModDir%/Assets/Items/Equipment/Jobgear/jobgear_sprites.png" sourcerect="267,0,134,64" depth="0.6" origin="0.5,0.5" />
+    <Body width="100" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
+      <StatusEffect tags="exoskeleton_ebat" type="OnWearing" target="Character" HideFace="false" duration="0.1" stackable="false" />
+      <sprite name="ARESArmor Torso" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Waist" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Left Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ARESArmor Right Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/marine_2.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.45" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.65" />
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.75" />
+      <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.45" />
+      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.65" />
+      <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.9" />
+      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.9" OxygenAvailable="1500.0" />
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="100.0" UseHullOxygen="false" PressureProtection="4000.0" setvalue="true" />
+      <StatusEffect type="OnWearing" target="Character" setvalue="true">
+        <Affliction identifier="huskinfection" amount="-150" />
+      </StatusEffect>
+    </Wearable>
+  </Item>
+  <Item name="Шлем" identifier="dronehead" description="Шлем ЧВК ARES" aliases="unschelmet" category="Equipment" subcategory="ZHFU Модный шмот" tags="smallitem,clothing,diving,deepdiving,divinggear_wearableindoors,provocative" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_heavy" scale="0.3">
+    <PreferredContainer secondary="armcab" />
+    <Sprite name="UNSC Medical Marine Helmet" texture="%ModDir%/Assets/Items/Equipment/Jobgear/helmets.png" sourcerect="735,898,144,126" depth="0.6" origin="0.5,0.5" />
+    <Body radius="30" density="50" />
+    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnWearing" target="Character" HideFace="false" />
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.55" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.65" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="burn" armorsector="0.0,360.0" damagemultiplier="0.8" />
+      <sprite name="UNSC Medical Marine Wearable" texture="%ModDir%/Assets/Items/Equipment/Jobgear/helmets.png" limb="Head" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.55" hidewearablesoftype="Hair" sourcerect="735,898,144,126" origin="0.53,0.59" />
+      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="100.0" UseHullOxygen="false" PressureProtection="4000.0" setvalue="true" />
+      <StatusEffect type="OnWearing" target="Character" huskinfection="0.0" setvalue="true" />
+    </Wearable>
+  </Item>
+  <Item name="Инженерный Комбинезон HF" identifier="daviduniform" category="Equipment" subcategory="ZHFU Модный шмот" tags="smallitem,uniform,toolbelt,toolbox,cargoscooter,mobilecontainer" fireproof="true" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" sourcerect="595,2,76,61" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" sourcerect="571,75,132,74" depth="0.6" origin="0.5,0.5" />
+    <Body width="100" height="60" density="30" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <StatusEffect tags="david" type="OnWearing" target="Character" HideFace="false" duration="0.1" stackable="false" />
+      <sprite name="Spec Ops Uniform Torso" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Hand" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Lower Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Upper Arm" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Waist" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Thigh" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Leg" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Shoe" texture="%ModDir%/Assets/Items/Equipment/Jobgear/David.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma,lacerations,gunshotwound,bitewounds,burn" damagemultiplier="0.65" bleedingmultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="burn" damagemultiplier="0.30" bleedingmultiplier="0.5" damagesound="LimbArmor" />
+      <SkillModifier skillidentifier="weapons" skillvalue="5 " />
+      <SkillModifier skillidentifier="mechanical" skillvalue="10" />
+      <SkillModifier skillidentifier="electrical" skillvalue="12" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.88" />
+    </Wearable>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="ballisticfiber" />
+      <Item identifier="ballisticfiber" />
+      <Item identifier="rubber" />
+    </Fabricate>
+    <ItemContainer capacity="8" slotsperrow="4" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem" excludeditems="toolbelt,bandolier,toolbox,metalcrate,mobilecontainer,rucksack,backpack,waistbelt" />
+    </ItemContainer>
+  </Item>
+  <Item name="Визор «Сокол» Святого Флота" identifier="HFSV" scale="0.5" category="Equipment" subcategory="ZHFU Модный шмот" tags="smallitem,clothing" allowasextracargo="true" cargocontaineridentifier="metalcrate" description="Одна из последних разработок Святого Флота, хотя по факту это продукт очередной коллаборации. Визор синхронизируется с серверами кораблей HF и ближайшими дронами-ретрансляторами для обработки информации. Указывает путь, помечает опасности и врагов, а так-же расчитывает упреждение. Помогает при стрельбе как из штатных орудий кораблей HF так и с обычного ручного оружия." impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="engcab" />
+    <InventoryIcon texture="%ModDir%/Assets/Items/Equipment/Jobgear/HFSV.png" sourcerect="0,11,75,53" origin="0.5,0.5" />
+    <Sprite name="HFSV" texture="%ModDir%/Assets/Items/Equipment/Jobgear/HFSV.png" sourcerect="0,11,75,53" depth="0.6" origin="0.5,0.5" />
+    <Body width="70" height="24" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect">
+      <SkillModifier skillidentifier="weapons" skillvalue="20" />
+      <sprite name="HFSV Wearable" texture="%ModDir%/Assets/Items/Equipment/Jobgear/HFSV.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.75" sourcerect="0,11,75,53" origin="0.5,0.5" />
+    </Wearable>
+    <StatusHUD drawhudwhenequipped="true" overlaycolor="176,0,0,120" range="3000" thermalgoggles="true" showdeadcharacters="false" showtexts="true" />
+  </Item>
+  <Item name="Мундштук" identifier="zhsu_mundshtuk" category="Equipment" subcategory="ZHFU Модный шмот" tags="smallitem" cargocontaineridentifier="metalcrate" description="Мундштук для курения сигарет без рук. Это необходимо самым прокуренным механикам для того, чтобы варить корпус лодки не прекращая священный процесс перекура." scale="0.4">
+    <PreferredContainer primary="crewcab" spawnprobability="0.1" notcampaign="true" />
+    <PreferredContainer primary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="wreckcrewcab" spawnprobability="0.02" />
+    <Fabricate time="10" suitablefabricators="fabricator">
+      <RequiredSkill identifier="mechanical" level="10" />
+      <RequiredItem identifier="plastic" mincondition="0.5" usecondition="true" />
+    </Fabricate>
+    <Deconstruct time="5" />
+    <Sprite name="zhsu_mundshtuk" texture="%ModDir%/Assets/Items/Equipment/Jobgear/helmets.png" depth="0.6" sourcerect="926,232,64,64" origin="0.5,0.5" />
+    <Body width="80" height="45" density="15" waterdragcoefficient="10" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect">
+      <sprite name="zhsu_mundshtuk Wearable" texture="%ModDir%/Assets/Items/Equipment/Jobgear/helmets.png" limb="Head" hidewearablesoftype="Hair" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.7" hidelimb="false" sourcerect="20,333,88,51" origin="0.3,0.3" />
+      <StatusEffect type="OnWearing" target="This">
+        <RequiredItem items="loas_ritem" type="Contained" />
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" Condition="-1.0">
+        <RequiredItem items="loas_ritem" type="Contained" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnWearing" target="Character">
+        <RequiredItem items="loas_ritem" type="Contained" />
+        <Affliction identifier="psychosisresistance" amount="4" />
+      </StatusEffect>
+      <SkillModifier skillidentifier="mechanical" skillvalue="10" />
+    </Wearable>
+    <ItemContainer capacity="1" maxstacksize="1" itempos="0,0" containedspritedepth="0.56" hideitems="false">
+      <Containable items="loas_ritem" />
+    </ItemContainer>
+  </Item>
+</Items>

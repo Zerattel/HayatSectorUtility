@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <entityname.ekdockyard_navterminal_eva>Навигационный терминал (ЕВА)</entityname.ekdockyard_navterminal_eva>
+  <entitydescription.ekdockyard_navterminal_eva>Боевой корабль / Навигационное кресло СДВ для пилотирования "на жопе ровно".</entitydescription.ekdockyard_navterminal_eva>
+  <entityname.ekdockyard_lazynavterminal_switchboard>Навигационный терминал (Коммутатор)</entityname.ekdockyard_lazynavterminal_switchboard>
+  <entitydescription.ekdockyard_lazynavterminal_switchboard />
+  <entityname.ekdockyard_lazynavterminal_terminals>Навигационный терминал (Консоль)</entityname.ekdockyard_lazynavterminal_terminals>
+  <entitydescription.ekdockyard_lazynavterminal_terminals />
+  <entityname.ekdockyard_divingsuitlocker2>Большой шкаф для водолазных костюмов</entityname.ekdockyard_divingsuitlocker2>
+  <entitydescription.ekdockyard_divingsuitlocker2>Аккуратное хранилище водолазных костюмов.</entitydescription.ekdockyard_divingsuitlocker2>
+  <entityname.ekdockyard_divingsuitlocker_secure>Защищенный шкафчик для Водолазных Костюмов</entityname.ekdockyard_divingsuitlocker_secure>
+  <entitydescription.ekdockyard_divingsuitlocker_secure>Хранилище с закрытым доступом для одного скафандра, готового к погружению.</entitydescription.ekdockyard_divingsuitlocker_secure>
+  <entityname.ekdockyard_divingsuitlocker_respawn>Шкафчик для одноразовых водолазных костюмов</entityname.ekdockyard_divingsuitlocker_respawn>
+  <entitydescription.ekdockyard_divingsuitlocker_respawn>Место для хранения одного аварийного скафандра. Восстанавливает кислород скафандра при подключенном питании.</entitydescription.ekdockyard_divingsuitlocker_respawn>
+  <entityname.ekdockyard_cargocompartment_style1>Грузовой Отсек</entityname.ekdockyard_cargocompartment_style1>
+  <entitydescription.ekdockyard_cargocompartment_style1 />
+  <entityname.ekdockyard_cargocompartment_style2>Грузовой Отсек</entityname.ekdockyard_cargocompartment_style2>
+  <entitydescription.ekdockyard_cargocompartment_style2 />
+  <entityname.ekdockyard_cargocompartment_style3>Грузовой Отсек</entityname.ekdockyard_cargocompartment_style3>
+  <entitydescription.ekdockyard_cargocompartment_style3 />
+  <entityname.ekdockyard_cargocompartment_style4>Грузовой Отсек</entityname.ekdockyard_cargocompartment_style4>
+  <entitydescription.ekdockyard_cargocompartment_style4 />
+  <entityname.ekdockyard_cargocompartment_style5>Грузовой Отсек</entityname.ekdockyard_cargocompartment_style5>
+  <entitydescription.ekdockyard_cargocompartment_style5 />
+  <entityname.ekdockyard_cargocompartment_freezer1>Морозильный грузовой отсек</entityname.ekdockyard_cargocompartment_freezer1>
+  <entitydescription.ekdockyard_cargocompartment_freezer1>Грузовой отсек для транспортировки предметов, требующих охлаждения, таких как скоропортящиеся товары и биологически опасные образцы материалов.</entitydescription.ekdockyard_cargocompartment_freezer1>
+  <entityname.ekdockyard_weaponholder_secure>Защищенная стойка для оружия</entityname.ekdockyard_weaponholder_secure>
+  <entitydescription.ekdockyard_weaponholder_secure>Место для хранения вашего оружия с ограниченным доступом.</entitydescription.ekdockyard_weaponholder_secure>
+  <entityname.ekdockyard_dockingportsilent>Стыковочный аппарат(Бесшумный)</entityname.ekdockyard_dockingportsilent>
+  <entitydescription.ekdockyard_dockingportsilent>Вертикально выровненный стыковочный интерфейс и улучшенный подводный механизм обеспечивают практически бесшумную работу.</entitydescription.ekdockyard_dockingportsilent>
+  <entityname.ekdockyard_dockinghatchsilent>Стыковочный люк (Бесшумный)</entityname.ekdockyard_dockinghatchsilent>
+  <entitydescription.ekdockyard_dockinghatchsilent>Вертикально выровненный стыковочный интерфейс и улучшенный подводный механизм обеспечивают практически бесшумную работу.</entitydescription.ekdockyard_dockinghatchsilent>
+  <entityname.ekdockyard_dockingrailvertical>Вертикальный стыковочный рельс</entityname.ekdockyard_dockingrailvertical>
+  <entitydescription.ekdockyard_dockingrailvertical>Стыковочный интерфейс, выровненный по вертикальной рельсе.</entitydescription.ekdockyard_dockingrailvertical>
+  <entityname.ekdockyard_dockingrailhorizontal>Горизонтальный стыковочный рельс</entityname.ekdockyard_dockingrailhorizontal>
+  <entitydescription.ekdockyard_dockingrailhorizontal>Стыковочный интерфейс, выровненный по горизонтальной направляющей.</entitydescription.ekdockyard_dockingrailhorizontal>
+  <entityname.ekdockyard_dockingportsmall>Небольшая док-станция</entityname.ekdockyard_dockingportsmall>
+  <entitydescription.ekdockyard_dockingportsmall>Вертикально выровненный стыковочный интерфейс в тонком форм-факторе.</entitydescription.ekdockyard_dockingportsmall>
+  <entityname.ekdockyard_dockinghatchsmall>Небольшой стыковочный люк</entityname.ekdockyard_dockinghatchsmall>
+  <entitydescription.ekdockyard_dockinghatchsmall>Горизонтально выровненный стыковочный интерфейс в тонком форм-факторе.</entitydescription.ekdockyard_dockinghatchsmall>
+  <entityname.ekdockyard_dockingportsmallsilent>Небольшая док-станция(Бесшумная)</entityname.ekdockyard_dockingportsmallsilent>
+  <entitydescription.ekdockyard_dockingportsmallsilent>Вертикально выровненный стыковочный интерфейс в тонком форм-факторе. Усовершенствованный подводный механизм и системы демпфирования обеспечивают практически бесшумную работу.</entitydescription.ekdockyard_dockingportsmallsilent>
+  <entityname.ekdockyard_dockinghatchsmallsilent>Небольшая док-станция(Бесшумная)</entityname.ekdockyard_dockinghatchsmallsilent>
+  <entitydescription.ekdockyard_dockinghatchsmallsilent>Вертикально выровненный стыковочный интерфейс в тонком форм-факторе. Усовершенствованный подводный механизм и системы демпфирования обеспечивают практически бесшумную работу.</entitydescription.ekdockyard_dockinghatchsmallsilent>
+  <entityname.ekdockyard_dockingportmicro>Микро док-порт</entityname.ekdockyard_dockingportmicro>
+  <entitydescription.ekdockyard_dockingportmicro>Вертикально выровненный стыковочный интерфейс в очень маленьком форм-факторе.</entitydescription.ekdockyard_dockingportmicro>
+  <entityname.ekdockyard_dockinghatchmicro>Микро стыковочный люк </entityname.ekdockyard_dockinghatchmicro>
+  <entitydescription.ekdockyard_dockinghatchmicro>Горизонтально выровненный стыковочный интерфейс в очень маленьком форм-факторе.</entitydescription.ekdockyard_dockinghatchmicro>
+  <entityname.ekdockyard_dockingportlarge>Большаядок-станция</entityname.ekdockyard_dockingportlarge>
+  <entitydescription.ekdockyard_dockingportlarge>Вертикально выровненный стыковочный интерфейс с увеличенным диаметром.</entitydescription.ekdockyard_dockingportlarge>
+  <entityname.ekdockyard_dockinghatchlarge>Большой стыковочный люк</entityname.ekdockyard_dockinghatchlarge>
+  <entitydescription.ekdockyard_dockinghatchlarge>Горизонтально выровненный стыковочный интерфейс с увеличенным диаметром.</entitydescription.ekdockyard_dockinghatchlarge>
+  <entityname.ekdockyard_glassdoor>Стеклянная Дверь</entityname.ekdockyard_glassdoor>
+  <entitydescription.ekdockyard_glassdoor>Раздвижная дверь с огромным окном. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_glassdoor>
+  <entityname.ekdockyard_glassdoorwbuttons>Стеклянная дверь с кнопками</entityname.ekdockyard_glassdoorwbuttons>
+  <entitydescription.ekdockyard_glassdoorwbuttons>Раздвижная дверь с огромным окном и двумя встроенными кнопками.</entitydescription.ekdockyard_glassdoorwbuttons>
+  <entityname.ekdockyard_glasshatch>Люк с окном</entityname.ekdockyard_glasshatch>
+  <entitydescription.ekdockyard_glasshatch>Люк с окном, но на горизонтальной оси. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_glasshatch>
+  <entityname.ekdockyard_glasshatchwbuttons>Оконный люк с кнопками</entityname.ekdockyard_glasshatchwbuttons>
+  <entitydescription.ekdockyard_glasshatchwbuttons>Дверь с окном, но на горизонтальной оси. Две встроенные кнопки.</entitydescription.ekdockyard_glasshatchwbuttons>
+  <entityname.ekdockyard_shortdoor>Короткая дверь</entityname.ekdockyard_shortdoor>
+  <entitydescription.ekdockyard_shortdoor>Дверь того же размера, что и люк. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_shortdoor>
+  <entityname.ekdockyard_shortdoorwbuttons>Короткая дверь с кнопками</entityname.ekdockyard_shortdoorwbuttons>
+  <entitydescription.ekdockyard_shortdoorwbuttons>Дверь того же размера, что и люк, с двумя встроенными кнопками.</entitydescription.ekdockyard_shortdoorwbuttons>
+  <entityname.ekdockyard_heavydoorvanilla>Тяжелая Дверь</entityname.ekdockyard_heavydoorvanilla>
+  <entitydescription.ekdockyard_heavydoorvanilla>Тяжелая дверь в стене. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_heavydoorvanilla>
+  <entityname.ekdockyard_heavydoorvanillawbuttons>Тяжелая дверь с кнопками</entityname.ekdockyard_heavydoorvanillawbuttons>
+  <entitydescription.ekdockyard_heavydoorvanillawbuttons>Тяжелая дверь в переборке с двумя встроенными кнопками.</entitydescription.ekdockyard_heavydoorvanillawbuttons>
+  <entityname.ekdockyard_blastdoor>Бронированная дверь</entityname.ekdockyard_blastdoor>
+  <entitydescription.ekdockyard_blastdoor>Сильно бронированная дверь. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_blastdoor>
+  <entityname.ekdockyard_blastdoorwbuttons>Бронированная дверь с кнопками</entityname.ekdockyard_blastdoorwbuttons>
+  <entitydescription.ekdockyard_blastdoorwbuttons>Сильно бронированная дверь с двумя встроенными кнопками.</entitydescription.ekdockyard_blastdoorwbuttons>
+  <entityname.ekdockyard_blasthatch>Бронированный люк</entityname.ekdockyard_blasthatch>
+  <entitydescription.ekdockyard_blasthatch>Сильно бронированный люк, но на горизонтальной оси. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_blasthatch>
+  <entityname.ekdockyard_blasthatchwbuttons>Бронированный люк с кнопками</entityname.ekdockyard_blasthatchwbuttons>
+  <entitydescription.ekdockyard_blasthatchwbuttons>Сильно бронированный люк, но на горизонтальной оси с двумя встроенными кнопками.</entitydescription.ekdockyard_blasthatchwbuttons>
+  <entityname.ekdockyard_doormaintenance1_vertical416>Вертикальная панель технического обслуживания 416</entityname.ekdockyard_doormaintenance1_vertical416>
+  <entitydescription.ekdockyard_doormaintenance1_vertical416>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная стенка корпуса.</entitydescription.ekdockyard_doormaintenance1_vertical416>
+  <entityname.ekdockyard_doormaintenance1_vertical256>Вертикальная панель обслуживания 256</entityname.ekdockyard_doormaintenance1_vertical256>
+  <entitydescription.ekdockyard_doormaintenance1_vertical256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная стенка корпуса.</entitydescription.ekdockyard_doormaintenance1_vertical256>
+  <entityname.ekdockyard_doormaintenance1_horizontal384>Горизонтальная панель обслуживания 384</entityname.ekdockyard_doormaintenance1_horizontal384>
+  <entitydescription.ekdockyard_doormaintenance1_horizontal384>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки.Горизонтальная стенка корпуса.</entitydescription.ekdockyard_doormaintenance1_horizontal384>
+  <entityname.ekdockyard_doormaintenance1_horizontal256>Горизонтальная панель обслуживания 256</entityname.ekdockyard_doormaintenance1_horizontal256>
+  <entitydescription.ekdockyard_doormaintenance1_horizontal256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки.Горизонтальная стенка корпуса.</entitydescription.ekdockyard_doormaintenance1_horizontal256>
+  <entityname.ekdockyard_doormaintenance2_vertical416>Вертикальная панель технического обслуживания B 416</entityname.ekdockyard_doormaintenance2_vertical416>
+  <entitydescription.ekdockyard_doormaintenance2_vertical416>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная толстая стенка корпуса.</entitydescription.ekdockyard_doormaintenance2_vertical416>
+  <entityname.ekdockyard_doormaintenance2_vertical256>Вертикальная панель технического обслуживания B 256</entityname.ekdockyard_doormaintenance2_vertical256>
+  <entitydescription.ekdockyard_doormaintenance2_vertical256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная толстая стенка корпуса.</entitydescription.ekdockyard_doormaintenance2_vertical256>
+  <entityname.ekdockyard_doormaintenance2_horizontal384>Горизонтальная панель технического обслуживания B 384</entityname.ekdockyard_doormaintenance2_horizontal384>
+  <entitydescription.ekdockyard_doormaintenance2_horizontal384>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная толстая стенка корпуса.</entitydescription.ekdockyard_doormaintenance2_horizontal384>
+  <entityname.ekdockyard_doormaintenance2_horizontal256>Горизонтальная панель технического обслуживания B 256</entityname.ekdockyard_doormaintenance2_horizontal256>
+  <entitydescription.ekdockyard_doormaintenance2_horizontal256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная толстая стенка корпуса.</entitydescription.ekdockyard_doormaintenance2_horizontal256>
+  <entityname.ekdockyard_doormaintenance3_vertical416>Вертикальная панель технического обслуживания C 416</entityname.ekdockyard_doormaintenance3_vertical416>
+  <entitydescription.ekdockyard_doormaintenance3_vertical416>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная стена.</entitydescription.ekdockyard_doormaintenance3_vertical416>
+  <entityname.ekdockyard_doormaintenance3_vertical256>Вертикальная панель технического обслуживания C 256</entityname.ekdockyard_doormaintenance3_vertical256>
+  <entitydescription.ekdockyard_doormaintenance3_vertical256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная стена.</entitydescription.ekdockyard_doormaintenance3_vertical256>
+  <entityname.ekdockyard_doormaintenance3_horizontal384>Горизонтальная панель технического обслуживания C 384</entityname.ekdockyard_doormaintenance3_horizontal384>
+  <entitydescription.ekdockyard_doormaintenance3_horizontal384>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная стена.</entitydescription.ekdockyard_doormaintenance3_horizontal384>
+  <entityname.ekdockyard_doormaintenance3_horizontal256>Горизонтальная панель технического обслуживания C 256</entityname.ekdockyard_doormaintenance3_horizontal256>
+  <entitydescription.ekdockyard_doormaintenance3_horizontal256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная стена.</entitydescription.ekdockyard_doormaintenance3_horizontal256>
+  <entityname.ekdockyard_doormaintenance4_vertical416>Вертикальная панель технического обслуживания D 416</entityname.ekdockyard_doormaintenance4_vertical416>
+  <entitydescription.ekdockyard_doormaintenance4_vertical416>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная броневая стена.</entitydescription.ekdockyard_doormaintenance4_vertical416>
+  <entityname.ekdockyard_doormaintenance4_vertical256>Вертикальная панель технического обслуживания D 256</entityname.ekdockyard_doormaintenance4_vertical256>
+  <entitydescription.ekdockyard_doormaintenance4_vertical256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Вертикальная броневая стена.</entitydescription.ekdockyard_doormaintenance4_vertical256>
+  <entityname.ekdockyard_doormaintenance4_horizontal384>Горизонтальная панель технического обслуживания D 384</entityname.ekdockyard_doormaintenance4_horizontal384>
+  <entitydescription.ekdockyard_doormaintenance4_horizontal384>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная броневая стена.</entitydescription.ekdockyard_doormaintenance4_horizontal384>
+  <entityname.ekdockyard_doormaintenance4_horizontal256>Горизонтальная панель технического обслуживания D 256</entityname.ekdockyard_doormaintenance4_horizontal256>
+  <entitydescription.ekdockyard_doormaintenance4_horizontal256>Раздвижная панель технического обслуживания, используемая для доступа к внутренним пространствам подводной лодки. Горизонтальная броневая стена.</entitydescription.ekdockyard_doormaintenance4_horizontal256>
+  <entityname.ekdockyard_shuttleshellhatch>Корпусный люк челнока</entityname.ekdockyard_shuttleshellhatch>
+  <entitydescription.ekdockyard_shuttleshellhatch>Люк шаттла с окном. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_shuttleshellhatch>
+  <entityname.ekdockyard_shuttleshellhatchwbuttons>Корпусный люк челнока с кнопкой</entityname.ekdockyard_shuttleshellhatchwbuttons>
+  <entitydescription.ekdockyard_shuttleshellhatchwbuttons>Люк шаттла с окном и двумя встроенными кнопками.</entitydescription.ekdockyard_shuttleshellhatchwbuttons>
+  <entityname.ekdockyard_windowedshuttleshellhatch>Люк Челнока с окном</entityname.ekdockyard_windowedshuttleshellhatch>
+  <entitydescription.ekdockyard_windowedshuttleshellhatch>Люк шаттла с окном. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_windowedshuttleshellhatch>
+  <entityname.ekdockyard_windowedshuttleshellhatchwbuttons>Люк челнока с окном и кнопками</entityname.ekdockyard_windowedshuttleshellhatchwbuttons>
+  <entitydescription.ekdockyard_windowedshuttleshellhatchwbuttons>Люк шаттла с окном и двумя встроенными кнопками.</entitydescription.ekdockyard_windowedshuttleshellhatchwbuttons>
+  <entityname.ekdockyard_shuttleshellhatch_mirrored>Зеркальный люк шаттла</entityname.ekdockyard_shuttleshellhatch_mirrored>
+  <entitydescription.ekdockyard_shuttleshellhatch_mirrored>Люк шаттла с окном. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_shuttleshellhatch_mirrored>
+  <entityname.ekdockyard_shuttleshellhatchwbuttons_mirrored>Зеркальный люк шаттла </entityname.ekdockyard_shuttleshellhatchwbuttons_mirrored>
+  <entitydescription.ekdockyard_shuttleshellhatchwbuttons_mirrored>Люк шаттла с окном и двумя встроенными кнопками.</entitydescription.ekdockyard_shuttleshellhatchwbuttons_mirrored>
+  <entityname.ekdockyard_windowedshuttleshellhatch_mirrored>Зеркальный люк шаттла с окном</entityname.ekdockyard_windowedshuttleshellhatch_mirrored>
+  <entitydescription.ekdockyard_windowedshuttleshellhatch_mirrored>Люк шаттла с окном. Нет встроенных кнопок - необходимо подключать вручную.</entitydescription.ekdockyard_windowedshuttleshellhatch_mirrored>
+  <entityname.ekdockyard_windowedshuttleshellhatchwbuttons_mirrored>Зеркальный люк шаттла с окном и кнопками</entityname.ekdockyard_windowedshuttleshellhatchwbuttons_mirrored>
+  <entitydescription.ekdockyard_windowedshuttleshellhatchwbuttons_mirrored>Люк шаттла с окном и двумя встроенными кнопками.</entitydescription.ekdockyard_windowedshuttleshellhatchwbuttons_mirrored>
+  <entityname.ekdockyard_shelldoor1_horizontal256>Горизонтальная дверь корпуса A 256</entityname.ekdockyard_shelldoor1_horizontal256>
+  <entitydescription.ekdockyard_shelldoor1_horizontal256>Раздвижная внешняя дверь корпуса. Горизонтальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal256>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal256>Зеркальная Горизонтальная дверь корпуса A 256</entityname.ekdockyard_shelldoor1windowed_horizontal256>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal256>Раздвижная внешняя дверь корпуса. Горизонтальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal256>
+  <entityname.ekdockyard_shelldoor1_horizontal512>Горизонтальная дверь корпуса A 512</entityname.ekdockyard_shelldoor1_horizontal512>
+  <entitydescription.ekdockyard_shelldoor1_horizontal512>Раздвижная внешняя дверь корпуса. Горизонтальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal512>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal512>Зеркальная Горизонтальная дверь корпуса A 512</entityname.ekdockyard_shelldoor1windowed_horizontal512>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal512>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal512>
+  <entityname.ekdockyard_shelldoor1_horizontal768>Горизонтальная дверь корпуса A 768</entityname.ekdockyard_shelldoor1_horizontal768>
+  <entitydescription.ekdockyard_shelldoor1_horizontal768>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal768>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal768>Зеркальная Горизонтальная дверь корпуса A 768</entityname.ekdockyard_shelldoor1windowed_horizontal768>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal768>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal768>
+  <entityname.ekdockyard_shelldoor1_horizontal1024>Горизонтальная дверь корпуса A 1024</entityname.ekdockyard_shelldoor1_horizontal1024>
+  <entitydescription.ekdockyard_shelldoor1_horizontal1024>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal1024>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal1024>Зеркальная Горизонтальная дверь корпуса A 1024</entityname.ekdockyard_shelldoor1windowed_horizontal1024>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal1024>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal1024>
+  <entityname.ekdockyard_shelldoor1_horizontal1536>Горизонтальная дверь корпуса A 1536</entityname.ekdockyard_shelldoor1_horizontal1536>
+  <entitydescription.ekdockyard_shelldoor1_horizontal1536>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal1536>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal1536>Зеркальная Горизонтальная дверь корпуса A 1536</entityname.ekdockyard_shelldoor1windowed_horizontal1536>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal1536>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal1536>
+  <entityname.ekdockyard_shelldoor1_vertical256>Вертикальная дверь корпуса A 256</entityname.ekdockyard_shelldoor1_vertical256>
+  <entitydescription.ekdockyard_shelldoor1_vertical256>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_vertical256>
+  <entityname.ekdockyard_shelldoor1windowed_vertical256>Зеркальная Вертикальная дверь корпуса A 256</entityname.ekdockyard_shelldoor1windowed_vertical256>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical256>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_vertical256>
+  <entityname.ekdockyard_shelldoor1_vertical512>Вертикальная дверь корпуса A 512</entityname.ekdockyard_shelldoor1_vertical512>
+  <entitydescription.ekdockyard_shelldoor1_vertical512>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_vertical512>
+  <entityname.ekdockyard_shelldoor1windowed_vertical512>Зеркальная Вертикальная дверь корпуса A 512</entityname.ekdockyard_shelldoor1windowed_vertical512>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical512>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_vertical512>
+  <entityname.ekdockyard_shelldoor1_vertical768>Вертикальная дверь корпуса A 768</entityname.ekdockyard_shelldoor1_vertical768>
+  <entitydescription.ekdockyard_shelldoor1_vertical768>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_vertical768>
+  <entityname.ekdockyard_shelldoor1windowed_vertical768>Зеркальная Вертикальная дверь корпуса A 768</entityname.ekdockyard_shelldoor1windowed_vertical768>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical768>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_vertical768>
+  <entityname.ekdockyard_shelldoor1_vertical1024>Вертикальная дверь корпуса A 1024</entityname.ekdockyard_shelldoor1_vertical1024>
+  <entitydescription.ekdockyard_shelldoor1_vertical1024>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_vertical1024>
+  <entityname.ekdockyard_shelldoor1windowed_vertical1024>Зеркальная Вертикальная дверь корпуса A 1024</entityname.ekdockyard_shelldoor1windowed_vertical1024>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical1024>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_vertical1024>
+  <entityname.ekdockyard_shelldoor1_horizontal256mirrored>Горизонтальная дверь корпуса A 256 Зеркальный</entityname.ekdockyard_shelldoor1_horizontal256mirrored>
+  <entitydescription.ekdockyard_shelldoor1_horizontal256mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal256mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal256mirrored>Зеркальная Горизонтальная дверь корпуса A 256 Зеркальный</entityname.ekdockyard_shelldoor1windowed_horizontal256mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal256mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal256mirrored>
+  <entityname.ekdockyard_shelldoor1_horizontal512mirrored>Горизонтальная дверь корпуса A 512 Зеркальный</entityname.ekdockyard_shelldoor1_horizontal512mirrored>
+  <entitydescription.ekdockyard_shelldoor1_horizontal512mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal512mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal512mirrored>Зеркальная Горизонтальная дверь корпуса A 512 Зеркальный</entityname.ekdockyard_shelldoor1windowed_horizontal512mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal512mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal512mirrored>
+  <entityname.ekdockyard_shelldoor1_horizontal768mirrored>Горизонтальная дверь корпуса A 768 Зеркальный</entityname.ekdockyard_shelldoor1_horizontal768mirrored>
+  <entitydescription.ekdockyard_shelldoor1_horizontal768mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal768mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal768mirrored>Зеркальная Горизонтальная дверь корпуса A 768 Зеркальный</entityname.ekdockyard_shelldoor1windowed_horizontal768mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal768mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal768mirrored>
+  <entityname.ekdockyard_shelldoor1_horizontal1024mirrored>Горизонтальная дверь корпуса A 1024 Зеркальный</entityname.ekdockyard_shelldoor1_horizontal1024mirrored>
+  <entitydescription.ekdockyard_shelldoor1_horizontal1024mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal1024mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal1024mirrored>Зеркальная Горизонтальная дверь корпуса A 1024 Зеркальный</entityname.ekdockyard_shelldoor1windowed_horizontal1024mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal1024mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal1024mirrored>
+  <entityname.ekdockyard_shelldoor1_horizontal1536mirrored>Горизонтальная дверь корпуса A 1536 Зеркальный</entityname.ekdockyard_shelldoor1_horizontal1536mirrored>
+  <entitydescription.ekdockyard_shelldoor1_horizontal1536mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_horizontal1536mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_horizontal1536mirrored>Зеркальная Горизонтальная дверь корпуса A 1536 Зеркальный</entityname.ekdockyard_shelldoor1windowed_horizontal1536mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_horizontal1536mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_horizontal1536mirrored>
+  <entityname.ekdockyard_shelldoor1_vertical256mirrored>Вертикальная дверь корпуса A 256 Зеркальный</entityname.ekdockyard_shelldoor1_vertical256mirrored>
+  <entitydescription.ekdockyard_shelldoor1_vertical256mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1_vertical256mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_vertical256mirrored>Зеркальная Вертикальная дверь корпуса A 256 Зеркальный</entityname.ekdockyard_shelldoor1windowed_vertical256mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical256mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка.</entitydescription.ekdockyard_shelldoor1windowed_vertical256mirrored>
+  <entityname.ekdockyard_shelldoor1_vertical512mirrored>Вертикальная дверь корпуса A 512 Зеркальный</entityname.ekdockyard_shelldoor1_vertical512mirrored>
+  <entitydescription.ekdockyard_shelldoor1_vertical512mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка .</entitydescription.ekdockyard_shelldoor1_vertical512mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_vertical512mirrored>Зеркальная Вертикальная дверь корпуса A 512 Зеркальный</entityname.ekdockyard_shelldoor1windowed_vertical512mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical512mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка оболочки.</entitydescription.ekdockyard_shelldoor1windowed_vertical512mirrored>
+  <entityname.ekdockyard_shelldoor1_vertical768mirrored>Вертикальная отзеркаленная оболочная дверь с окном A 768</entityname.ekdockyard_shelldoor1_vertical768mirrored>
+  <entitydescription.ekdockyard_shelldoor1_vertical768mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка оболочки.</entitydescription.ekdockyard_shelldoor1_vertical768mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_vertical768mirrored>Вертикальная отзеркаленная оболочная дверь с окном A 768</entityname.ekdockyard_shelldoor1windowed_vertical768mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical768mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка корпуса.</entitydescription.ekdockyard_shelldoor1windowed_vertical768mirrored>
+  <entityname.ekdockyard_shelldoor1_vertical1024mirrored>Вертикальная отзеркаленная оболочная дверь с окном A 1024</entityname.ekdockyard_shelldoor1_vertical1024mirrored>
+  <entitydescription.ekdockyard_shelldoor1_vertical1024mirrored>Раздвижная наружная дверь корпуса. Вертикальная стенка корпуса.</entitydescription.ekdockyard_shelldoor1_vertical1024mirrored>
+  <entityname.ekdockyard_shelldoor1windowed_vertical1024mirrored>Вертикальная отзеркаленная оболочная дверь с окном A 1024</entityname.ekdockyard_shelldoor1windowed_vertical1024mirrored>
+  <entitydescription.ekdockyard_shelldoor1windowed_vertical1024mirrored>Раздвижная внешняя дверь корпуса. Вертикальная стенка корпуса.</entitydescription.ekdockyard_shelldoor1windowed_vertical1024mirrored>
+  <entityname.ekdockyard_mediumduct1>Слив A</entityname.ekdockyard_mediumduct1>
+  <entitydescription.ekdockyard_mediumduct1>Вентиляционное отверстие с механическим приводом, которое может открываться или закрываться для того, чтобы пропустить воду.</entitydescription.ekdockyard_mediumduct1>
+  <entityname.ekdockyard_mediumduct2>Слив B</entityname.ekdockyard_mediumduct2>
+  <entitydescription.ekdockyard_mediumduct2>Вентиляционное отверстие с механическим приводом, которое может открываться или закрываться для того, чтобы пропустить воду.</entitydescription.ekdockyard_mediumduct2>
+  <entityname.ekdockyard_mediumduct3>Слив C</entityname.ekdockyard_mediumduct3>
+  <entitydescription.ekdockyard_mediumduct3>Вентиляционное отверстие с механическим приводом, которое может открываться или закрываться для того, чтобы пропустить воду.</entitydescription.ekdockyard_mediumduct3>
+  <entityname.ekdockyard_shellduct1_horizontal>Оболочечный горизонтальный водовод.</entityname.ekdockyard_shellduct1_horizontal>
+  <entitydescription.ekdockyard_shellduct1_horizontal>Вентиляционное отверстие с механическим приводом, которое может открываться или закрываться для того, чтобы пропустить воду.</entitydescription.ekdockyard_shellduct1_horizontal>
+  <entityname.ekdockyard_shellduct1_horizontalmirrored>Горизонтальный зеркальный оболочечный водовод</entityname.ekdockyard_shellduct1_horizontalmirrored>
+  <entitydescription.ekdockyard_shellduct1_horizontalmirrored>Вентиляционное отверстие с механическим приводом, которое может открываться или закрываться для того, чтобы пропустить воду.</entitydescription.ekdockyard_shellduct1_horizontalmirrored>
+  <entityname.ekdockyard_camerasmall1>Камера</entityname.ekdockyard_camerasmall1>
+  <entitydescription.ekdockyard_camerasmall1>Камера высокого разрешения на прочном карданном подвесе обеспечивает широкий диапазон движения.</entitydescription.ekdockyard_camerasmall1>
+  <entityname.ekdockyard_cameradeco_sensor1>Датчик "Мачта"</entityname.ekdockyard_cameradeco_sensor1>
+  <entitydescription.ekdockyard_cameradeco_sensor1>Специализированное мультисенсорное оборудование для наблюдения за окружением подводных лодок на большом расстоянии.</entitydescription.ekdockyard_cameradeco_sensor1>
+  <entityname.ekdockyard_cameradeco_sensor2>Датчик "Мачта"</entityname.ekdockyard_cameradeco_sensor2>
+  <entitydescription.ekdockyard_cameradeco_sensor2>Специализированное мультисенсорное оборудование для наблюдения за окружением подводной лодкой на большом расстоянии.</entitydescription.ekdockyard_cameradeco_sensor2>
+  <entityname.ekdockyard_cameradeco_sensor3>Датчик "Мачта"</entityname.ekdockyard_cameradeco_sensor3>
+  <entitydescription.ekdockyard_cameradeco_sensor3>Специализированное мультисенсорное оборудование для наблюдения за окружением подводной лодки на большом расстоянии.</entitydescription.ekdockyard_cameradeco_sensor3>
+  <entityname.ekdockyard_transducer_sonardome1>Гидроакустический преобразователь</entityname.ekdockyard_transducer_sonardome1>
+  <entitydescription.ekdockyard_transducer_sonardome1>Генератор сигналов гидролокатора. Традиционная конфигурация массива "Гидроакустический купол".</entitydescription.ekdockyard_transducer_sonardome1>
+  <entityname.ekdockyard_transducer_sonardome2>Гидроакустический преобразователь</entityname.ekdockyard_transducer_sonardome2>
+  <entitydescription.ekdockyard_transducer_sonardome2>Генератор сигналов гидролокатора. Традиционная конфигурация массива "Гидроакустический купол".</entitydescription.ekdockyard_transducer_sonardome2>
+  <entityname.ekdockyard_customwire_pipe1>Проволочный канал</entityname.ekdockyard_customwire_pipe1>
+  <entitydescription.ekdockyard_customwire_pipe1>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1>
+  <entityname.ekdockyard_customwire_pipe1red>Красный проволочный канал</entityname.ekdockyard_customwire_pipe1red>
+  <entitydescription.ekdockyard_customwire_pipe1red>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1red>
+  <entityname.ekdockyard_customwire_pipe1blue>Синий Проволочный канал</entityname.ekdockyard_customwire_pipe1blue>
+  <entitydescription.ekdockyard_customwire_pipe1blue>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1blue>
+  <entityname.ekdockyard_customwire_pipe1orange>Оранжевый Проволочный канал</entityname.ekdockyard_customwire_pipe1orange>
+  <entitydescription.ekdockyard_customwire_pipe1orange>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1orange>
+  <entityname.ekdockyard_customwire_pipe1green>Зеленый Проволочный канал</entityname.ekdockyard_customwire_pipe1green>
+  <entitydescription.ekdockyard_customwire_pipe1green>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1green>
+  <entityname.ekdockyard_customwire_pipe1black>Черный Проволочный канал</entityname.ekdockyard_customwire_pipe1black>
+  <entitydescription.ekdockyard_customwire_pipe1black>Промышленные трубопроводы, используемые для прокладки проводных соединений вокруг судна.</entitydescription.ekdockyard_customwire_pipe1black>
+  <entityname.ekdockyard_customwire_pipe1bracket>Проволочный канал "Скобка"</entityname.ekdockyard_customwire_pipe1bracket>
+  <entitydescription.ekdockyard_customwire_pipe1bracket />
+  <entityname.ekdockyard_portablesprinkler>Разбрызгиватель</entityname.ekdockyard_portablesprinkler>
+  <entitydescription.ekdockyard_portablesprinkler>Встроенная спринклерная система для пожаротушения и гидропоники.</entitydescription.ekdockyard_portablesprinkler>
+  <entityname.ekdockyard_vacuumpumpsmall>Небольшой Вакуумный Насос</entityname.ekdockyard_vacuumpumpsmall>
+  <entitydescription.ekdockyard_vacuumpumpsmall>Легкий вакуумный насос, который может быть использован для удаления атмосферы из очагов возгорания.</entitydescription.ekdockyard_vacuumpumpsmall>
+  <entityname.ekdockyard_vacuumpumplarge>Большой Вакуумный Насос</entityname.ekdockyard_vacuumpumplarge>
+  <entitydescription.ekdockyard_vacuumpumplarge>Тяжелый вакуумный насос, который может быстро удалить большую часть атмосферы из помещения.</entitydescription.ekdockyard_vacuumpumplarge>
+  <entityname.ekdockyard_firejet>Огнемет</entityname.ekdockyard_firejet>
+  <entitydescription.ekdockyard_firejet>Стреляет горящей струей огня.</entitydescription.ekdockyard_firejet>
+  <entityname.ekdockyard_firejet_radial>Огнемет (радиальный)</entityname.ekdockyard_firejet_radial>
+  <entitydescription.ekdockyard_firejet_radial>Стреляет горящей струей огня.</entitydescription.ekdockyard_firejet_radial>
+  <entityname.ekdockyard_steamjet>Парогенератор</entityname.ekdockyard_steamjet>
+  <entitydescription.ekdockyard_steamjet>Выпускает перегретый пар при активации, обычно используется в медицинских и промышленных целях.</entitydescription.ekdockyard_steamjet>
+  <entityname.ekdockyard_steamjet_radial>Парогенератор (Радиальный)</entityname.ekdockyard_steamjet_radial>
+  <entitydescription.ekdockyard_steamjet_radial>Выпускает перегретый пар при активации, обычно используется в медицинских и промышленных целях.</entitydescription.ekdockyard_steamjet_radial>
+  <entityname.ekdockyard_advancedvent>Расширенная вентиляция</entityname.ekdockyard_advancedvent>
+  <entitydescription.ekdockyard_advancedvent>Точка выхода кислорода. Должен быть подключен к генератору кислорода для работы.</entitydescription.ekdockyard_advancedvent>
+  <entityname.ekdockyard_looseadvancedvent>Приоткрытая расширенная вентиляция</entityname.ekdockyard_looseadvancedvent>
+  <entitydescription.ekdockyard_looseadvancedvent>Место для хранения вещей сомнительного характера.</entitydescription.ekdockyard_looseadvancedvent>
+  <entityname.ekdockyard_switchboard>Коммутатор</entityname.ekdockyard_switchboard>
+  <entitydescription.ekdockyard_switchboard>Проводная панель управления для взаимодействия с несколькими системами.</entitydescription.ekdockyard_switchboard>
+  <entityname.ekdockyard_switchboard2>Коммутатор</entityname.ekdockyard_switchboard2>
+  <entitydescription.ekdockyard_switchboard2>Проводная панель управления для взаимодействия с несколькими системами.</entitydescription.ekdockyard_switchboard2>
+  <entityname.ekdockyard_keypad>Клавиатура</entityname.ekdockyard_keypad>
+  <entitydescription.ekdockyard_keypad>Устройство для ввода цифр. Может использоваться для различных приложений, таких как ввод данных терминала или кодовый замок безопасности.</entitydescription.ekdockyard_keypad>
+  <entityname.ekdockyard_textdisplaylong>Текстовый дисплей (Длинный)</entityname.ekdockyard_textdisplaylong>
+  <entitydescription.ekdockyard_textdisplaylong />
+  <entityname.ekdockyard_emergencysiren_legacy1>Аварийная Сирена (Legacy 1)</entityname.ekdockyard_emergencysiren_legacy1>
+  <entitydescription.ekdockyard_emergencysiren_legacy1 />
+  <entityname.ekdockyard_emergencysiren_legacy2>Аварийная Сирена (Legacy 2)</entityname.ekdockyard_emergencysiren_legacy2>
+  <entitydescription.ekdockyard_emergencysiren_legacy2 />
+  <entityname.ekdockyard_emergencysiren_legacy3>Аварийная Сирена (Legacy 3)</entityname.ekdockyard_emergencysiren_legacy3>
+  <entitydescription.ekdockyard_emergencysiren_legacy3 />
+  <entityname.ekdockyard_emergencysiren_ek1>Аварийная Сирена (EK 1)</entityname.ekdockyard_emergencysiren_ek1>
+  <entitydescription.ekdockyard_emergencysiren_ek1>Бункерная сигнализация.</entitydescription.ekdockyard_emergencysiren_ek1>
+  <entityname.ekdockyard_emergencysiren_ek2>Аварийная Сирена (EK 2)</entityname.ekdockyard_emergencysiren_ek2>
+  <entitydescription.ekdockyard_emergencysiren_ek2>Пещерная сигнализация</entitydescription.ekdockyard_emergencysiren_ek2>
+  <entityname.ekdockyard_alarmbuzzer_ek1>Звуковой сигнал Тревоги (EK 1)</entityname.ekdockyard_alarmbuzzer_ek1>
+  <entitydescription.ekdockyard_alarmbuzzer_ek1>Внезапное предупреждение.</entitydescription.ekdockyard_alarmbuzzer_ek1>
+  <entityname.ekdockyard_emergencywarning_ek1>Аварийное предупреждение (EK 1)</entityname.ekdockyard_emergencywarning_ek1>
+  <entitydescription.ekdockyard_emergencywarning_ek1>Длинный гудок.</entitydescription.ekdockyard_emergencywarning_ek1>
+  <entityname.ekdockyard_emergencywarning_ek2>Аварийное предупреждение (EK 2)</entityname.ekdockyard_emergencywarning_ek2>
+  <entitydescription.ekdockyard_emergencywarning_ek2>Цифровой гудок.</entitydescription.ekdockyard_emergencywarning_ek2>
+  <entityname.ekdockyard_emergencywarning_ek3>Аварийное предупреждение (EK 3)</entityname.ekdockyard_emergencywarning_ek3>
+  <entitydescription.ekdockyard_emergencywarning_ek3>Звуковой сигнал внутренней связи.</entitydescription.ekdockyard_emergencywarning_ek3>
+  <entityname.ekdockyard_emergencywarning_ek4>Аварийное предупреждение (EK 4)</entityname.ekdockyard_emergencywarning_ek4>
+  <entitydescription.ekdockyard_emergencywarning_ek4>Предупреждение о запуске.</entitydescription.ekdockyard_emergencywarning_ek4>
+  <entityname.ekdockyard_emergencywarning_ek5>Аварийное предупреждение (EK 5)</entityname.ekdockyard_emergencywarning_ek5>
+  <entitydescription.ekdockyard_emergencywarning_ek5>Классический гудок.</entitydescription.ekdockyard_emergencywarning_ek5>
+  <entityname.ekdockyard_emergencywarning_ek6>Аварийное предупреждение (EK 6)</entityname.ekdockyard_emergencywarning_ek6>
+  <entitydescription.ekdockyard_emergencywarning_ek6>Пьезоэлектрический звуковой сигнал.</entitydescription.ekdockyard_emergencywarning_ek6>
+  <entityname.ekdockyard_beepwarning_ek1>Предупреждающий Звуковой Сигнал (EK 1)</entityname.ekdockyard_beepwarning_ek1>
+  <entitydescription.ekdockyard_beepwarning_ek1>Звуковой сигнал уведомления.</entitydescription.ekdockyard_beepwarning_ek1>
+  <entityname.ekdockyard_beepwarning_ek2>Предупреждающий Звуковой Сигнал (EK 2)</entityname.ekdockyard_beepwarning_ek2>
+  <entitydescription.ekdockyard_beepwarning_ek2>Сигнализация оборудования 1.</entitydescription.ekdockyard_beepwarning_ek2>
+  <entityname.ekdockyard_beepwarning_ek3>Предупреждающий Звуковой Сигнал (EK 3)</entityname.ekdockyard_beepwarning_ek3>
+  <entitydescription.ekdockyard_beepwarning_ek3>Сигнализация оборудования 2.</entitydescription.ekdockyard_beepwarning_ek3>
+  <entityname.ekdockyard_beepwarning_ek4>Предупреждающий Звуковой Сигнал (EK 4)</entityname.ekdockyard_beepwarning_ek4>
+  <entitydescription.ekdockyard_beepwarning_ek4>Сигнализация оборудования 3.</entitydescription.ekdockyard_beepwarning_ek4>
+  <entityname.ekdockyard_beepwarning_ek5>Предупреждающий Звуковой Сигнал (EK 5)</entityname.ekdockyard_beepwarning_ek5>
+  <entitydescription.ekdockyard_beepwarning_ek5>Сигнализация оборудования 4.</entitydescription.ekdockyard_beepwarning_ek5>
+  <entityname.ekdockyard_integraldetonator>Встроенный детонатор</entityname.ekdockyard_integraldetonator>
+  <entitydescription.ekdockyard_integraldetonator>Система детонации с несколькими триггерами, которую нельзя снять с подводной лодки.</entitydescription.ekdockyard_integraldetonator>
+  <entityname.ekdockyard_ioterminal_reactor>Терминал реактора</entityname.ekdockyard_ioterminal_reactor>
+  <entitydescription.ekdockyard_ioterminal_reactor>Командный интерфейс и порт доступа, используемые для дистанционного управления реактором подводной лодкиy.</entitydescription.ekdockyard_ioterminal_reactor>
+  <entityname.ekdockyard_ioterminal_fabricator>Терминал фабрикатор</entityname.ekdockyard_ioterminal_fabricator>
+  <entitydescription.ekdockyard_ioterminal_fabricator>Производственный терминал и логистическая система, которая позволяет производить и доставлять товары удаленно.</entitydescription.ekdockyard_ioterminal_fabricator>
+  <entityname.ekdockyard_ioterminal_deconstructor>Терминал Деконструктора</entityname.ekdockyard_ioterminal_deconstructor>
+  <entitydescription.ekdockyard_ioterminal_deconstructor>Терминал и система обработки, которая позволяет отправлять предметы на демонтаж.</entitydescription.ekdockyard_ioterminal_deconstructor>
+  <entityname.ekdockyard_ioterminal_chair1>Кресло оператора</entityname.ekdockyard_ioterminal_chair1>
+  <entitydescription.ekdockyard_ioterminal_chair1>Позволяет управлять машинами и терминалами сидя. Для работы требуется подключенный дисплей.</entitydescription.ekdockyard_ioterminal_chair1>
+  <entityname.ekdockyard_navcomputer1>Компьютер наведения</entityname.ekdockyard_navcomputer1>
+  <entitydescription.ekdockyard_navcomputer1>Автономный процессор, способный выполнять все те же операции, что и навигационный терминал. Полезен в качестве вторичной резервной командной системы или усовершенствованной навигационной системы дрона.</entitydescription.ekdockyard_navcomputer1>
+  <entityname.ekdockyard_junctiondata1>Соединитель данных</entityname.ekdockyard_junctiondata1>
+  <entitydescription.ekdockyard_junctiondata1>Мощная машина обработки данных, которая соединяет сигнальные линии, а не электрические линии.</entitydescription.ekdockyard_junctiondata1>
+  <entityname.ekdockyard_shockcoil1>Парализующая катушка</entityname.ekdockyard_shockcoil1>
+  <entitydescription.ekdockyard_shockcoil1>Небольшая электроразрядная катушка, предназначенная для использования в помещении.</entitydescription.ekdockyard_shockcoil1>
+  <entityname.ekdockyard_customgauge1a>Измерительный прибор</entityname.ekdockyard_customgauge1a>
+  <entitydescription.ekdockyard_customgauge1a />
+  <entityname.ekdockyard_customgauge1b>Измерительный прибор</entityname.ekdockyard_customgauge1b>
+  <entitydescription.ekdockyard_customgauge1b />
+  <entityname.ekdockyard_customgaugesector1a>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector1a>
+  <entitydescription.ekdockyard_customgaugesector1a />
+  <entityname.ekdockyard_customgaugesector1b>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector1b>
+  <entitydescription.ekdockyard_customgaugesector1b />
+  <entityname.ekdockyard_customgaugesector1c>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector1c>
+  <entitydescription.ekdockyard_customgaugesector1c />
+  <entityname.ekdockyard_customgauge2a>Измерительный прибор</entityname.ekdockyard_customgauge2a>
+  <entitydescription.ekdockyard_customgauge2a />
+  <entityname.ekdockyard_customgauge2b>Измерительный прибор</entityname.ekdockyard_customgauge2b>
+  <entitydescription.ekdockyard_customgauge2b />
+  <entityname.ekdockyard_customgaugesector2a>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector2a>
+  <entitydescription.ekdockyard_customgaugesector2a />
+  <entityname.ekdockyard_customgaugesector2b>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector2b>
+  <entitydescription.ekdockyard_customgaugesector2b />
+  <entityname.ekdockyard_customgaugesector2c>Сектор измерительного прибора</entityname.ekdockyard_customgaugesector2c>
+  <entitydescription.ekdockyard_customgaugesector2c />
+  <entityname.ekdockyard_customgauge_engine1a>Измерительный прибор двигателя</entityname.ekdockyard_customgauge_engine1a>
+  <entitydescription.ekdockyard_customgauge_engine1a />
+  <entityname.ekdockyard_customgauge_engine1b>Измерительный прибор двигателя</entityname.ekdockyard_customgauge_engine1b>
+  <entitydescription.ekdockyard_customgauge_engine1b />
+  <entityname.ekdockyard_customgaugemarkings_engine1a>Маркировка измерительного прибора двигателя</entityname.ekdockyard_customgaugemarkings_engine1a>
+  <entitydescription.ekdockyard_customgaugemarkings_engine1a />
+  <entityname.ekdockyard_customgaugemarkings_engine1b>Маркировка измерительного прибора двигателя</entityname.ekdockyard_customgaugemarkings_engine1b>
+  <entitydescription.ekdockyard_customgaugemarkings_engine1b />
+  <entityname.ekdockyard_customgaugesector_engine1a>Сектор измерительного прибора двигателя</entityname.ekdockyard_customgaugesector_engine1a>
+  <entitydescription.ekdockyard_customgaugesector_engine1a />
+  <entityname.ekdockyard_customgauge_turret1a>Измерительный прибор турели</entityname.ekdockyard_customgauge_turret1a>
+  <entitydescription.ekdockyard_customgauge_turret1a />
+  <entityname.ekdockyard_customgaugemarkings_turret1a>Маркировка измерительного прибора турели</entityname.ekdockyard_customgaugemarkings_turret1a>
+  <entitydescription.ekdockyard_customgaugemarkings_turret1a />
+  <entityname.ekdockyard_customgaugemarkings_turret1b>Маркировка измерительного прибора турели</entityname.ekdockyard_customgaugemarkings_turret1b>
+  <entitydescription.ekdockyard_customgaugemarkings_turret1b />
+  <entityname.ekdockyard_emergencylightadvanced>Усовершенствованное Аварийное Освещение</entityname.ekdockyard_emergencylightadvanced>
+  <entitydescription.ekdockyard_emergencylightadvanced />
+  <entityname.ekdockyard_vanillalightadvanced01>Усовершенствованная лампа</entityname.ekdockyard_vanillalightadvanced01>
+  <entitydescription.ekdockyard_vanillalightadvanced01 />
+  <entityname.ekdockyard_vanillalightadvanced02>Усовершенствованная лампа</entityname.ekdockyard_vanillalightadvanced02>
+  <entitydescription.ekdockyard_vanillalightadvanced02 />
+  <entityname.ekdockyard_vanillalightadvanced03>Усовершенствованная лампа</entityname.ekdockyard_vanillalightadvanced03>
+  <entitydescription.ekdockyard_vanillalightadvanced03 />
+  <entityname.ekdockyard_vanillalightadvanced04>Усовершенствованная лампа</entityname.ekdockyard_vanillalightadvanced04>
+  <entitydescription.ekdockyard_vanillalightadvanced04 />
+  <entityname.ekdockyard_vanillalightadvanced05>Усовершенствованная лампа</entityname.ekdockyard_vanillalightadvanced05>
+  <entitydescription.ekdockyard_vanillalightadvanced05 />
+  <entityname.ekdockyard_lightadvanced01>Усовершенствованная лампа</entityname.ekdockyard_lightadvanced01>
+  <entitydescription.ekdockyard_lightadvanced01 />
+  <entityname.ekdockyard_lightadvanced02>Усовершенствованная лампа</entityname.ekdockyard_lightadvanced02>
+  <entitydescription.ekdockyard_lightadvanced02 />
+  <entityname.ekdockyard_lightadvanced03>Усовершенствованная лампа</entityname.ekdockyard_lightadvanced03>
+  <entitydescription.ekdockyard_lightadvanced03 />
+  <entityname.ekdockyard_lightadvanced04>Усовершенствованная лампа</entityname.ekdockyard_lightadvanced04>
+  <entitydescription.ekdockyard_lightadvanced04 />
+  <entityname.ekdockyard_lightadvanced05>Усовершенствованная лампа</entityname.ekdockyard_lightadvanced05>
+  <entitydescription.ekdockyard_lightadvanced05 />
+  <entityname.ekdockyard_lightspinner1>Вращающаяся Сигнальная Лампа</entityname.ekdockyard_lightspinner1>
+  <entitydescription.ekdockyard_lightspinner1 />
+  <entityname.ekdockyard_lightindicator1>Индикаторная лампа</entityname.ekdockyard_lightindicator1>
+  <entitydescription.ekdockyard_lightindicator1 />
+  <entityname.ekdockyard_lightindicator2>Индикаторная лампа</entityname.ekdockyard_lightindicator2>
+  <entitydescription.ekdockyard_lightindicator2 />
+  <entityname.ekdockyard_lightindicator3>Индикаторная лампа</entityname.ekdockyard_lightindicator3>
+  <entitydescription.ekdockyard_lightindicator3 />
+  <entityname.ekdockyard_function_icebreaker1>Корпус ледокола (Малый))</entityname.ekdockyard_function_icebreaker1>
+  <entitydescription.ekdockyard_function_icebreaker1>Повреждает ледяные стены и шпили.</entitydescription.ekdockyard_function_icebreaker1>
+  <entityname.ekdockyard_function_icebreaker2>Корпус ледокола (Средний)</entityname.ekdockyard_function_icebreaker2>
+  <entitydescription.ekdockyard_function_icebreaker2>Повреждает ледяные стены и шпили.</entitydescription.ekdockyard_function_icebreaker2>
+  <entityname.ekdockyard_function_icebreaker3>Корпус ледокола (Большой)</entityname.ekdockyard_function_icebreaker3>
+  <entitydescription.ekdockyard_function_icebreaker3>Повреждает ледяные стены и шпили.</entitydescription.ekdockyard_function_icebreaker3>
+  <entityname.ekdockyard_junctiondistributor>Распределительный щиток</entityname.ekdockyard_junctiondistributor>
+  <entitydescription.ekdockyard_junctiondistributor>Щиток распределения большой мощности для подключения ко многим системам большой мощности по всей подводной лодке.</entitydescription.ekdockyard_junctiondistributor>
+  <entityname.ekdockyard_junctiondistributor_style2>Распределительный щиток</entityname.ekdockyard_junctiondistributor_style2>
+  <entitydescription.ekdockyard_junctiondistributor_style2>Мощный распределительный щиток для подключения ко многим мощным системам по всей подводной лодке.</entitydescription.ekdockyard_junctiondistributor_style2>
+  <entityname.ekdockyard_junctiondistributor_style3>Распределительный щиток</entityname.ekdockyard_junctiondistributor_style3>
+  <entitydescription.ekdockyard_junctiondistributor_style3>Щиток распределения большой мощности для подключения ко многим системам большой мощности по всей подводной лодке.</entitydescription.ekdockyard_junctiondistributor_style3>
+  <entityname.ekdockyard_junctionbox_style2>Распределительный щиток</entityname.ekdockyard_junctionbox_style2>
+  <entitydescription.ekdockyard_junctionbox_style2>Служит центром для распределения мощности и передачи сигналов между устройствами.</entitydescription.ekdockyard_junctionbox_style2>
+  <entityname.ekdockyard_junctionbox_style3>Распределительный щиток</entityname.ekdockyard_junctionbox_style3>
+  <entitydescription.ekdockyard_junctionbox_style3>Служит центром для распределения мощности и передачи сигналов между устройствами.</entitydescription.ekdockyard_junctionbox_style3>
+  <entityname.ekdockyard_battery_style1>Батарея</entityname.ekdockyard_battery_style1>
+  <entitydescription.ekdockyard_battery_style1 />
+  <entityname.ekdockyard_battery_style2>Батарея</entityname.ekdockyard_battery_style2>
+  <entitydescription.ekdockyard_battery_style2 />
+  <entityname.ekdockyard_battery_style3>Батарея</entityname.ekdockyard_battery_style3>
+  <entitydescription.ekdockyard_battery_style3 />
+  <entityname.ekdockyard_battery_style4>Батарея</entityname.ekdockyard_battery_style4>
+  <entitydescription.ekdockyard_battery_style4 />
+  <entityname.ekdockyard_battery_style5>Батарея</entityname.ekdockyard_battery_style5>
+  <entitydescription.ekdockyard_battery_style5 />
+  <entityname.ekdockyard_kineticcapacitor1>Кинетический конденсатор</entityname.ekdockyard_kineticcapacitor1>
+  <entitydescription.ekdockyard_kineticcapacitor1>Большой маховик и трансмиссионная система. Накопленная энергия может быть использована для приведения в действие мощных систем, таких как двигатели.</entitydescription.ekdockyard_kineticcapacitor1>
+  <entityname.ekdockyard_kineticcapacitor2>Кинетический конденсатор</entityname.ekdockyard_kineticcapacitor2>
+  <entitydescription.ekdockyard_kineticcapacitor2>Большой маховик и трансмиссионная система. Накопленная энергия может быть использована для приведения в действие мощных систем, таких как двигатели.</entitydescription.ekdockyard_kineticcapacitor2>
+  <entityname.ekdockyard_capacitor1>Конденсатор</entityname.ekdockyard_capacitor1>
+  <entitydescription.ekdockyard_capacitor1>Аккумулятор высокой выходной мощности, способный к быстрым циклам зарядки. Может использоваться в качестве альтернативы суперконденсатору за счет более низкой максимальной скорости зарядки.</entitydescription.ekdockyard_capacitor1>
+  <entityname.ekdockyard_fabricator_adaptive>Фабрикатор (Адаптивный)</entityname.ekdockyard_fabricator_adaptive>
+  <entitydescription.ekdockyard_fabricator_adaptive>Усовершенствованный фабрикатор с адаптивным управляющим компьютером и улучшенными производственными допусками. Более низкие требования к навыкам.</entitydescription.ekdockyard_fabricator_adaptive>
+  <entityname.ekdockyard_newthrusterengine_fixedtiny050>Стационарный подруливающий двигатель B 00-5</entityname.ekdockyard_newthrusterengine_fixedtiny050>
+  <entitydescription.ekdockyard_newthrusterengine_fixedtiny050>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 50 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedtiny050>
+  <entityname.ekdockyard_newthrusterforcer_tiny_050>ekdockyard_newthrusterforcer_tiny_050</entityname.ekdockyard_newthrusterforcer_tiny_050>
+  <entitydescription.ekdockyard_newthrusterforcer_tiny_050 />
+  <entityname.ekdockyard_newthrusterengine_fixedtiny100>Стационарный подруливающий двигатель B 01</entityname.ekdockyard_newthrusterengine_fixedtiny100>
+  <entitydescription.ekdockyard_newthrusterengine_fixedtiny100>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 100 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedtiny100>
+  <entityname.ekdockyard_newthrusterforcer_tiny_100>ekdockyard_newthrusterforcer_tiny_100</entityname.ekdockyard_newthrusterforcer_tiny_100>
+  <entitydescription.ekdockyard_newthrusterforcer_tiny_100 />
+  <entityname.ekdockyard_newthrusterengine_fixedsmall300>Стационарный подруливающий двигатель C 03</entityname.ekdockyard_newthrusterengine_fixedsmall300>
+  <entitydescription.ekdockyard_newthrusterengine_fixedsmall300>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 300 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedsmall300>
+  <entityname.ekdockyard_newthrusterforcer_small_300>ekdockyard_newthrusterforcer_small_300</entityname.ekdockyard_newthrusterforcer_small_300>
+  <entitydescription.ekdockyard_newthrusterforcer_small_300 />
+  <entityname.ekdockyard_newthrusterengine_fixedsmall500>Стационарный подруливающий двигатель C 05</entityname.ekdockyard_newthrusterengine_fixedsmall500>
+  <entitydescription.ekdockyard_newthrusterengine_fixedsmall500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedsmall500>
+  <entityname.ekdockyard_newthrusterforcer_small_500>ekdockyard_newthrusterforcer_small_500</entityname.ekdockyard_newthrusterforcer_small_500>
+  <entitydescription.ekdockyard_newthrusterforcer_small_500 />
+  <entityname.ekdockyard_newthrusterengine_fixedmedium500>Стационарный подруливающий двигатель D 05</entityname.ekdockyard_newthrusterengine_fixedmedium500>
+  <entitydescription.ekdockyard_newthrusterengine_fixedmedium500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedmedium500>
+  <entityname.ekdockyard_newthrusterforcer_medium_500>ekdockyard_newthrusterforcer_medium_500</entityname.ekdockyard_newthrusterforcer_medium_500>
+  <entitydescription.ekdockyard_newthrusterforcer_medium_500 />
+  <entityname.ekdockyard_newthrusterengine_fixedmedium1000>Стационарный подруливающий двигатель D 10</entityname.ekdockyard_newthrusterengine_fixedmedium1000>
+  <entitydescription.ekdockyard_newthrusterengine_fixedmedium1000>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 1000 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedmedium1000>
+  <entityname.ekdockyard_newthrusterforcer_medium_1000>ekdockyard_newthrusterforcer_medium_1000</entityname.ekdockyard_newthrusterforcer_medium_1000>
+  <entitydescription.ekdockyard_newthrusterforcer_medium_1000 />
+  <entityname.ekdockyard_newthrusterengine_fixedmedium2000>Стационарный подруливающий двигатель D 20</entityname.ekdockyard_newthrusterengine_fixedmedium2000>
+  <entitydescription.ekdockyard_newthrusterengine_fixedmedium2000>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 2000 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedmedium2000>
+  <entityname.ekdockyard_newthrusterforcer_medium_2000>ekdockyard_newthrusterforcer_medium_2000</entityname.ekdockyard_newthrusterforcer_medium_2000>
+  <entitydescription.ekdockyard_newthrusterforcer_medium_2000 />
+  <entityname.ekdockyard_newthrusterengine_fixedmediumalt300>Стационарный подруливающий двигатель E 03</entityname.ekdockyard_newthrusterengine_fixedmediumalt300>
+  <entitydescription.ekdockyard_newthrusterengine_fixedmediumalt300>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 300 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedmediumalt300>
+  <entityname.ekdockyard_newthrusterforcer_mediumalt_300>ekdockyard_newthrusterforcer_mediumalt_300</entityname.ekdockyard_newthrusterforcer_mediumalt_300>
+  <entitydescription.ekdockyard_newthrusterforcer_mediumalt_300 />
+  <entityname.ekdockyard_newthrusterengine_fixedmediumalt500>Стационарный подруливающий двигатель E 05</entityname.ekdockyard_newthrusterengine_fixedmediumalt500>
+  <entitydescription.ekdockyard_newthrusterengine_fixedmediumalt500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подводной лодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_newthrusterengine_fixedmediumalt500>
+  <entityname.ekdockyard_newthrusterforcer_mediumalt_500>ekdockyard_newthrusterforcer_mediumalt_500</entityname.ekdockyard_newthrusterforcer_mediumalt_500>
+  <entitydescription.ekdockyard_newthrusterforcer_mediumalt_500 />
+  <entityname.ekdockyard_thrusterengine_fixedtiny050>Стационарный подруливающий двигатель B 00-5</entityname.ekdockyard_thrusterengine_fixedtiny050>
+  <entitydescription.ekdockyard_thrusterengine_fixedtiny050>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 50 кВт.</entitydescription.ekdockyard_thrusterengine_fixedtiny050>
+  <entityname.ekdockyard_thrusterforcer_tiny_050>ekdockyard_thrusterforcer_tiny_050</entityname.ekdockyard_thrusterforcer_tiny_050>
+  <entitydescription.ekdockyard_thrusterforcer_tiny_050 />
+  <entityname.ekdockyard_thrusterengine_fixedtiny100>Стационарный подруливающий двигатель B 01</entityname.ekdockyard_thrusterengine_fixedtiny100>
+  <entitydescription.ekdockyard_thrusterengine_fixedtiny100>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 100 кВт.</entitydescription.ekdockyard_thrusterengine_fixedtiny100>
+  <entityname.ekdockyard_thrusterforcer_tiny_100>ekdockyard_thrusterforcer_tiny_100</entityname.ekdockyard_thrusterforcer_tiny_100>
+  <entitydescription.ekdockyard_thrusterforcer_tiny_100 />
+  <entityname.ekdockyard_thrusterengine_fixedsmall300>Стационарный подруливающий двигатель C 03</entityname.ekdockyard_thrusterengine_fixedsmall300>
+  <entitydescription.ekdockyard_thrusterengine_fixedsmall300>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 300 кВт.</entitydescription.ekdockyard_thrusterengine_fixedsmall300>
+  <entityname.ekdockyard_thrusterforcer_small_300>ekdockyard_thrusterforcer_small_300</entityname.ekdockyard_thrusterforcer_small_300>
+  <entitydescription.ekdockyard_thrusterforcer_small_300 />
+  <entityname.ekdockyard_thrusterengine_fixedsmall500>Стационарный подруливающий двигатель C 05</entityname.ekdockyard_thrusterengine_fixedsmall500>
+  <entitydescription.ekdockyard_thrusterengine_fixedsmall500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_thrusterengine_fixedsmall500>
+  <entityname.ekdockyard_thrusterforcer_small_500>ekdockyard_thrusterforcer_small_500</entityname.ekdockyard_thrusterforcer_small_500>
+  <entitydescription.ekdockyard_thrusterforcer_small_500 />
+  <entityname.ekdockyard_thrusterengine_fixedmedium500>Стационарный подруливающий двигатель D 05</entityname.ekdockyard_thrusterengine_fixedmedium500>
+  <entitydescription.ekdockyard_thrusterengine_fixedmedium500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_thrusterengine_fixedmedium500>
+  <entityname.ekdockyard_thrusterforcer_medium_500>ekdockyard_thrusterforcer_medium_500</entityname.ekdockyard_thrusterforcer_medium_500>
+  <entitydescription.ekdockyard_thrusterforcer_medium_500 />
+  <entityname.ekdockyard_thrusterengine_fixedmedium1000>Стационарный подруливающий двигатель D 10</entityname.ekdockyard_thrusterengine_fixedmedium1000>
+  <entitydescription.ekdockyard_thrusterengine_fixedmedium1000>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 1000 кВт.</entitydescription.ekdockyard_thrusterengine_fixedmedium1000>
+  <entityname.ekdockyard_thrusterforcer_medium_1000>ekdockyard_thrusterforcer_medium_1000</entityname.ekdockyard_thrusterforcer_medium_1000>
+  <entitydescription.ekdockyard_thrusterforcer_medium_1000 />
+  <entityname.ekdockyard_thrusterengine_fixedmedium2000>Стационарный подруливающий двигатель D 20</entityname.ekdockyard_thrusterengine_fixedmedium2000>
+  <entitydescription.ekdockyard_thrusterengine_fixedmedium2000>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 2000 кВт.</entitydescription.ekdockyard_thrusterengine_fixedmedium2000>
+  <entityname.ekdockyard_thrusterforcer_medium_2000>ekdockyard_thrusterforcer_medium_2000</entityname.ekdockyard_thrusterforcer_medium_2000>
+  <entitydescription.ekdockyard_thrusterforcer_medium_2000 />
+  <entityname.ekdockyard_thrusterengine_fixedmediumalt300>Стационарный подруливающий двигатель E 03</entityname.ekdockyard_thrusterengine_fixedmediumalt300>
+  <entitydescription.ekdockyard_thrusterengine_fixedmediumalt300>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 300 кВт.</entitydescription.ekdockyard_thrusterengine_fixedmediumalt300>
+  <entityname.ekdockyard_thrusterforcer_mediumalt_300>ekdockyard_thrusterforcer_mediumalt_300</entityname.ekdockyard_thrusterforcer_mediumalt_300>
+  <entitydescription.ekdockyard_thrusterforcer_mediumalt_300 />
+  <entityname.ekdockyard_thrusterengine_fixedmediumalt500>Стационарный подруливающий двигатель E 05</entityname.ekdockyard_thrusterengine_fixedmediumalt500>
+  <entitydescription.ekdockyard_thrusterengine_fixedmediumalt500>Стационарные подруливающие устройства с электрическим приводом для бокового управления подлодкой. Выходная тяга примерно эквивалентна тяге двигателя мощностью 500 кВт.</entitydescription.ekdockyard_thrusterengine_fixedmediumalt500>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter1>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter1>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter1>Излучатель радиации (1.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter1>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter2>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter2>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter2>Излучатель радиации (3м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter2>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter3>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter3>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter3>Излучатель радиации (5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter3>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter4>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter4>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter4>Излучатель радиации (7.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter4>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter5>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter5>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter5>Излучатель радиации (10м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter5>
+  <entityname.ekdockyard_customenvironmenthazard_radiationemitter6>Окружение - Источник радиации</entityname.ekdockyard_customenvironmenthazard_radiationemitter6>
+  <entitydescription.ekdockyard_customenvironmenthazard_radiationemitter6>Излучатель радиации (20м дальность).</entitydescription.ekdockyard_customenvironmenthazard_radiationemitter6>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter1>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter1>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter1>Излучатель психоза (1.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter1>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter2>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter2>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter2>Излучатель психоза (3м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter2>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter3>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter3>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter3>Излучатель психоза (5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter3>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter4>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter4>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter4>Излучатель психоза (7.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter4>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter5>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter5>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter5>Излучатель психоза (10м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter5>
+  <entityname.ekdockyard_customenvironmenthazard_psychosisemitter6>Окружение - Источник психоза</entityname.ekdockyard_customenvironmenthazard_psychosisemitter6>
+  <entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter6>Излучатель психоза (20м дальность).</entitydescription.ekdockyard_customenvironmenthazard_psychosisemitter6>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter1>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter1>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter1>Излучатель горения (1.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter1>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter2>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter2>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter2>Излучатель горения (3м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter2>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter3>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter3>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter3>Излучатель горения (5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter3>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter4>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter4>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter4>Излучатель горения (7.5м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter4>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter5>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter5>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter5>Излучатель горения (10м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter5>
+  <entityname.ekdockyard_customenvironmenthazard_burnemitter6>Окружение - Источник горения</entityname.ekdockyard_customenvironmenthazard_burnemitter6>
+  <entitydescription.ekdockyard_customenvironmenthazard_burnemitter6>Излучатель горения (20м дальность).</entitydescription.ekdockyard_customenvironmenthazard_burnemitter6>
+  <entityname.ekdockyard_customenvironmenthazard_oxygenemitter1>Окружение - Источник кислорода</entityname.ekdockyard_customenvironmenthazard_oxygenemitter1>
+  <entitydescription.ekdockyard_customenvironmenthazard_oxygenemitter1>Излучатель кислорода в окружающую среду.</entitydescription.ekdockyard_customenvironmenthazard_oxygenemitter1>
+  <entityname.ekdockyard_customenvironmenthazard_oxygenremover1>Окружение - Устройство для удаления кислорода</entityname.ekdockyard_customenvironmenthazard_oxygenremover1>
+  <entitydescription.ekdockyard_customenvironmenthazard_oxygenremover1>Удалитель кислорода из окружающей среды.</entitydescription.ekdockyard_customenvironmenthazard_oxygenremover1>
+  <entityname.ekdockyard_customenvironmenthazard_pump1>Окружение - Вода</entityname.ekdockyard_customenvironmenthazard_pump1>
+  <entitydescription.ekdockyard_customenvironmenthazard_pump1>Источник воды/средство для удаления воды из окружающей среды.</entitydescription.ekdockyard_customenvironmenthazard_pump1>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow1small>Окружение - Частицы снега 1</entityname.ekdockyard_customenvironmentparticles_precipitationsnow1small>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1small>Небольшой снегопад (Малый).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1small>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow1medium>Окружение - Частицы снега 1</entityname.ekdockyard_customenvironmentparticles_precipitationsnow1medium>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1medium>Небольшой снегопад (Средний).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1medium>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow1large>Окружение - Частицы снега 1</entityname.ekdockyard_customenvironmentparticles_precipitationsnow1large>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1large>Небольшой снегопад (Большой).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow1large>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow2small>Окружение - Частицы снега 2</entityname.ekdockyard_customenvironmentparticles_precipitationsnow2small>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2small>Сильный снегопад (Малый).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2small>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow2medium>Окружение - Частицы снега 2</entityname.ekdockyard_customenvironmentparticles_precipitationsnow2medium>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2medium>Сильный снегопад (Средний).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2medium>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationsnow2large>Окружение - Частицы снега 2</entityname.ekdockyard_customenvironmentparticles_precipitationsnow2large>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2large>Сильный снегопад (Большой).</entitydescription.ekdockyard_customenvironmentparticles_precipitationsnow2large>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationrain1small>Окружение - Частицы дождя 1</entityname.ekdockyard_customenvironmentparticles_precipitationrain1small>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1small>Небольшой дождь (Малый).</entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1small>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationrain1medium>Окружение - Частицы дождя 1</entityname.ekdockyard_customenvironmentparticles_precipitationrain1medium>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1medium>Небольшой дождь (Средний).</entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1medium>
+  <entityname.ekdockyard_customenvironmentparticles_precipitationrain1large>Окружение - Частицы дождя 1</entityname.ekdockyard_customenvironmentparticles_precipitationrain1large>
+  <entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1large>Небольшой дождь (Большой).</entitydescription.ekdockyard_customenvironmentparticles_precipitationrain1large>
+  <entityname.ekdockyard_customenvironment_lightning1>Окружение - Молния 1</entityname.ekdockyard_customenvironment_lightning1>
+  <entitydescription.ekdockyard_customenvironment_lightning1>Рядом молния и гром.</entitydescription.ekdockyard_customenvironment_lightning1>
+  <entityname.ekdockyard_customenvironment_lightning2>Окружение - Молния 2</entityname.ekdockyard_customenvironment_lightning2>
+  <entitydescription.ekdockyard_customenvironment_lightning2>Далекие молнии и раскаты грома.</entitydescription.ekdockyard_customenvironment_lightning2>
+  <entityname.ekdockyard_customenvironmentsounds_rain1small>Окружение - Шум дождя 1</entityname.ekdockyard_customenvironmentsounds_rain1small>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain1small>Небольшой дождь (Малый).</entitydescription.ekdockyard_customenvironmentsounds_rain1small>
+  <entityname.ekdockyard_customenvironmentsounds_rain1medium>Окружение - Шум дождя 1</entityname.ekdockyard_customenvironmentsounds_rain1medium>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain1medium>Небольшой дождь (Средний).</entitydescription.ekdockyard_customenvironmentsounds_rain1medium>
+  <entityname.ekdockyard_customenvironmentsounds_rain2small>Окружение - Шум дождя 2</entityname.ekdockyard_customenvironmentsounds_rain2small>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain2small>Дождь (Малый).</entitydescription.ekdockyard_customenvironmentsounds_rain2small>
+  <entityname.ekdockyard_customenvironmentsounds_rain2medium>Окружение - Шум дождя 2</entityname.ekdockyard_customenvironmentsounds_rain2medium>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain2medium>Дождь (Средний).</entitydescription.ekdockyard_customenvironmentsounds_rain2medium>
+  <entityname.ekdockyard_customenvironmentsounds_rain3small>Окружение - Шум дождя 3</entityname.ekdockyard_customenvironmentsounds_rain3small>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain3small>Ливень (Малый).</entitydescription.ekdockyard_customenvironmentsounds_rain3small>
+  <entityname.ekdockyard_customenvironmentsounds_rain3medium>Окружение - Шум дождя 3</entityname.ekdockyard_customenvironmentsounds_rain3medium>
+  <entitydescription.ekdockyard_customenvironmentsounds_rain3medium>Ливень (Средний).</entitydescription.ekdockyard_customenvironmentsounds_rain3medium>
+  <entityname.ekdockyard_customenvironmentsounds_thunder2medium>Окружение - Звук Грома 1</entityname.ekdockyard_customenvironmentsounds_thunder2medium>
+  <entitydescription.ekdockyard_customenvironmentsounds_thunder2medium>Далекий гром (Средний).</entitydescription.ekdockyard_customenvironmentsounds_thunder2medium>
+  <entityname.ekdockyard_customenvironmentsounds_thunder2large>Окружение - Звук Грома</entityname.ekdockyard_customenvironmentsounds_thunder2large>
+  <entitydescription.ekdockyard_customenvironmentsounds_thunder2large>Далекий гром (Большой).</entitydescription.ekdockyard_customenvironmentsounds_thunder2large>
+  <entityname.ekdockyard_reactor_mini>Ядерный реактор (Мини)</entityname.ekdockyard_reactor_mini>
+  <entitydescription.ekdockyard_reactor_mini>Полезное устройство для выработки электроэнергии. Успешная миниатюризация архитектуры малых модульных реакторов, достаточно компактная для использования на некоторых шаттлах для увеличения дальности полета.</entitydescription.ekdockyard_reactor_mini>
+  <entityname.ekdockyard_reactor_small>Ядерный реактор (Малый)</entityname.ekdockyard_reactor_small>
+  <entitydescription.ekdockyard_reactor_small>Полезное устройство для выработки электроэнергии. Реакторная установка небольшого размера для судов с меньшими требованиями к мощности.</entitydescription.ekdockyard_reactor_small>
+  <entityname.ekdockyard_reactorslow_small>Медленный ядерный реактор (Малый)</entityname.ekdockyard_reactorslow_small>
+  <entitydescription.ekdockyard_reactorslow_small>Конструкция ядерной энергетики, оптимизированная для высокомассовой реакции и эффективного использования топлива на около критических уровнях.</entitydescription.ekdockyard_reactorslow_small>
+  <entityname.ekdockyard_generatorfuel>Дизельное биотопливо</entityname.ekdockyard_generatorfuel>
+  <displayname.ekdockyard_generatorfuel_empty>Дизельное биотопливо (Пустой)</displayname.ekdockyard_generatorfuel_empty>
+  <entitydescription.ekdockyard_generatorfuel>Топливо на основе углеводородов, используемое в дизельных генераторах.</entitydescription.ekdockyard_generatorfuel>
+  <entityname.ekdockyard_generatordiesel_large>Дизельный генератор (Большой)</entityname.ekdockyard_generatordiesel_large>
+  <entitydescription.ekdockyard_generatordiesel_large>Генерирует электроэнергию из движения, получаемого в результате химического сгорания.</entitydescription.ekdockyard_generatordiesel_large>
+  <entityname.ekdockyard_generatordiesel_medium>Дизельный генератор (Средний)</entityname.ekdockyard_generatordiesel_medium>
+  <entitydescription.ekdockyard_generatordiesel_medium>Генерирует электроэнергию из движения, получаемого в результате химического сгорания.</entitydescription.ekdockyard_generatordiesel_medium>
+  <entityname.ekdockyard_generatordiesel_small>Дизельный генератор (Малый)</entityname.ekdockyard_generatordiesel_small>
+  <entitydescription.ekdockyard_generatordiesel_small>Генерирует электроэнергию из движения, получаемого в результате химического сгорания.</entitydescription.ekdockyard_generatordiesel_small>
+  <entityname.ekdockyard_fusionfuel_tritiumdeuterium>Термоядерное топливо (Тритий Дейтерий)</entityname.ekdockyard_fusionfuel_tritiumdeuterium>
+  <entitydescription.ekdockyard_fusionfuel_tritiumdeuterium>Обычный легковоспламеняющийся материал, который появился раньше колоний. Однако, из-за огромных потребностей колоний в ресурсах, производство жизнеспособного тритий-дейтериевого топлива в промышленных масштабах все еще очень дорого.</entitydescription.ekdockyard_fusionfuel_tritiumdeuterium>
+  <entityname.ekdockyard_fusionfuel_oxygenite>Термоядерное топливо (Кислородит)</entityname.ekdockyard_fusionfuel_oxygenite>
+  <entitydescription.ekdockyard_fusionfuel_oxygenite>Смесь паров кислородита и литиевой пыли под давлением. Процесс использует уникальные метафизические свойства кислородита, позволяя получить легкоплавкое топливо, но с относительно низкой эффективной производительностью.</entitydescription.ekdockyard_fusionfuel_oxygenite>
+  <entityname.ekdockyard_fusionfuel_helium3>Термоядерное топливо (Гелий-3)</entityname.ekdockyard_fusionfuel_helium3>
+  <entitydescription.ekdockyard_fusionfuel_helium3>Естественно встречающийся, но тонко рассеянный легкоплавкий материал. Иногда встречается в крупных жилах с другими радиоактивными минералами или внутри ледяных астероидов, что делало его относительно легкодоступным источником топлива - до недавнего времени.</entitydescription.ekdockyard_fusionfuel_helium3>
+  <entityname.ekdockyard_fusionfuel_aliencell>Термоядерное топливо (Инопланетная ячейка)</entityname.ekdockyard_fusionfuel_aliencell>
+  <entitydescription.ekdockyard_fusionfuel_aliencell>Экспериментальный источник плавкого вещества, работающий от инопланетной ячейки. Способен вызывать очень энергичную реакцию, однако его точная функция до конца не изучена.</entitydescription.ekdockyard_fusionfuel_aliencell>
+  <entityname.ekdockyard_reactorfusion_small>Термоядерный реактор (Малый)</entityname.ekdockyard_reactorfusion_small>
+  <entitydescription.ekdockyard_reactorfusion_small>Миниатюрный термоядерный реактор с магнитным удержанием, использующий сферическую конфигурацию Токамака. Способен использовать самые разнообразные топливные смеси.</entitydescription.ekdockyard_reactorfusion_small>
+  <entityname.ekdockyard_reactorfusion_medium>Термоядерный реактор (Средний)</entityname.ekdockyard_reactorfusion_medium>
+  <entitydescription.ekdockyard_reactorfusion_medium>Компактный термоядерный реактор Stellarator, в котором частицы циркулируют по извилистой траектории для повышения стабильности. Способен использовать самые разнообразные топливные смеси.</entitydescription.ekdockyard_reactorfusion_medium>
+  <entityname.ekdockyard_rtg_small>Радиоизотопный термоэлектрический генератор (малый)</entityname.ekdockyard_rtg_small>
+  <entitydescription.ekdockyard_rtg_small>Генерирует небольшое количество энергии в результате радиоактивного распада. Иногда используется в качестве источника питания на беспилотных летательных аппаратах и аварийных шаттлах из-за своей высокой надежности.</entitydescription.ekdockyard_rtg_small>
+  <entityname.ekdockyard_dynamicfinvanilla1>Динамический плавник 1A</entityname.ekdockyard_dynamicfinvanilla1>
+  <entitydescription.ekdockyard_dynamicfinvanilla1 />
+  <entityname.ekdockyard_dynamicfinvanilla1mirror>Динамический плавник 1B</entityname.ekdockyard_dynamicfinvanilla1mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla1mirror />
+  <entityname.ekdockyard_dynamicfinvanilla2>Динамический плавник 2A</entityname.ekdockyard_dynamicfinvanilla2>
+  <entitydescription.ekdockyard_dynamicfinvanilla2 />
+  <entityname.ekdockyard_dynamicfinvanilla2mirror>Динамический плавник 2B</entityname.ekdockyard_dynamicfinvanilla2mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla2mirror />
+  <entityname.ekdockyard_dynamicfinvanilla3>Динамический плавник 3A</entityname.ekdockyard_dynamicfinvanilla3>
+  <entitydescription.ekdockyard_dynamicfinvanilla3 />
+  <entityname.ekdockyard_dynamicfinvanilla3mirror>Динамический плавник 3B</entityname.ekdockyard_dynamicfinvanilla3mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla3mirror />
+  <entityname.ekdockyard_dynamicfinvanilla4>Динамический плавник 4A</entityname.ekdockyard_dynamicfinvanilla4>
+  <entitydescription.ekdockyard_dynamicfinvanilla4 />
+  <entityname.ekdockyard_dynamicfinvanilla4mirror>Динамический плавник 4B</entityname.ekdockyard_dynamicfinvanilla4mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla4mirror />
+  <entityname.ekdockyard_dynamicfinvanilla5>Динамический плавник 5A</entityname.ekdockyard_dynamicfinvanilla5>
+  <entitydescription.ekdockyard_dynamicfinvanilla5 />
+  <entityname.ekdockyard_dynamicfinvanilla5mirror>Динамический плавник 5B</entityname.ekdockyard_dynamicfinvanilla5mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla5mirror />
+  <entityname.ekdockyard_dynamicfinvanilla6>Динамический плавник 6A</entityname.ekdockyard_dynamicfinvanilla6>
+  <entitydescription.ekdockyard_dynamicfinvanilla6 />
+  <entityname.ekdockyard_dynamicfinvanilla6mirror>Динамический плавник 6B</entityname.ekdockyard_dynamicfinvanilla6mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla6mirror />
+  <entityname.ekdockyard_dynamicfinvanilla7>Динамический плавник 7A</entityname.ekdockyard_dynamicfinvanilla7>
+  <entitydescription.ekdockyard_dynamicfinvanilla7 />
+  <entityname.ekdockyard_dynamicfinvanilla7mirror>Динамический плавник 7B</entityname.ekdockyard_dynamicfinvanilla7mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla7mirror />
+  <entityname.ekdockyard_dynamicfinvanilla8>Динамический плавник 8A</entityname.ekdockyard_dynamicfinvanilla8>
+  <entitydescription.ekdockyard_dynamicfinvanilla8 />
+  <entityname.ekdockyard_dynamicfinvanilla8mirror>Динамический плавник 8B</entityname.ekdockyard_dynamicfinvanilla8mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla8mirror />
+  <entityname.ekdockyard_dynamicfinvanilla9>Динамический плавник 9A</entityname.ekdockyard_dynamicfinvanilla9>
+  <entitydescription.ekdockyard_dynamicfinvanilla9 />
+  <entityname.ekdockyard_dynamicfinvanilla9mirror>Динамический плавник 9B</entityname.ekdockyard_dynamicfinvanilla9mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla9mirror />
+  <entityname.ekdockyard_dynamicfinvanilla10>Динамический плавник 10A</entityname.ekdockyard_dynamicfinvanilla10>
+  <entitydescription.ekdockyard_dynamicfinvanilla10 />
+  <entityname.ekdockyard_dynamicfinvanilla10mirror>Динамический плавник 10B</entityname.ekdockyard_dynamicfinvanilla10mirror>
+  <entitydescription.ekdockyard_dynamicfinvanilla10mirror />
+  <entityname.ekdockyard_pumpfloor1>Небольшой напольный насос</entityname.ekdockyard_pumpfloor1>
+  <entitydescription.ekdockyard_pumpfloor1>Небольшой насос, утопленный в пол для удобного слива воды.</entitydescription.ekdockyard_pumpfloor1>
+  <entityname.ekdockyard_searchlightwide>Поисковый прожектор (Широкий)</entityname.ekdockyard_searchlightwide>
+  <entitydescription.ekdockyard_searchlightwide />
+  <entityname.ekdockyard_searchlighthuge>Поисковый прожектор (Очень широкий)</entityname.ekdockyard_searchlighthuge>
+  <entitydescription.ekdockyard_searchlighthuge />
+  <entityname.ekdockyard_fixedsearchlight>Прожектор</entityname.ekdockyard_fixedsearchlight>
+  <entitydescription.ekdockyard_fixedsearchlight />
+  <entityname.ekdockyard_fixedsearchlightwide>Прожектор (Широкий)</entityname.ekdockyard_fixedsearchlightwide>
+  <entitydescription.ekdockyard_fixedsearchlightwide />
+  <entityname.ekdockyard_fixedsearchlighthuge>Прожектор (Очень широкий)</entityname.ekdockyard_fixedsearchlighthuge>
+  <entitydescription.ekdockyard_fixedsearchlighthuge />
+  <entityname.ekdockyard_biomeice_walledgechunks1>Ледяная скала</entityname.ekdockyard_biomeice_walledgechunks1>
+  <entitydescription.ekdockyard_biomeice_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeice_walledgechunks1>
+  <entityname.ekdockyard_biomeice_backgroundchunks1>Ледяная скала</entityname.ekdockyard_biomeice_backgroundchunks1>
+  <entitydescription.ekdockyard_biomeice_backgroundchunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeice_backgroundchunks1>
+  <entityname.ekdockyard_biomeice_levelobjects1>Ледяной кластер</entityname.ekdockyard_biomeice_levelobjects1>
+  <entitydescription.ekdockyard_biomeice_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeice_levelobjects1>
+  <entityname.ekdockyard_biomerock_walledgechunks1>Пещерная скала</entityname.ekdockyard_biomerock_walledgechunks1>
+  <entitydescription.ekdockyard_biomerock_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomerock_walledgechunks1>
+  <entityname.ekdockyard_biomerock_backgroundchunks1>Пещерная скала</entityname.ekdockyard_biomerock_backgroundchunks1>
+  <entitydescription.ekdockyard_biomerock_backgroundchunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomerock_backgroundchunks1>
+  <entityname.ekdockyard_biomerock_levelobjects1>Пещерный кластер</entityname.ekdockyard_biomerock_levelobjects1>
+  <entitydescription.ekdockyard_biomerock_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomerock_levelobjects1>
+  <entityname.ekdockyard_biomemushroom_walledgechunks1>Mushroom Rock</entityname.ekdockyard_biomemushroom_walledgechunks1>
+  <entitydescription.ekdockyard_biomemushroom_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomemushroom_walledgechunks1>
+  <entityname.ekdockyard_biomemushroom_levelobjects1>Грибной кластер</entityname.ekdockyard_biomemushroom_levelobjects1>
+  <entitydescription.ekdockyard_biomemushroom_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomemushroom_levelobjects1>
+  <entityname.ekdockyard_biomevolcanic_walledgechunks1>Вулканическая порода</entityname.ekdockyard_biomevolcanic_walledgechunks1>
+  <entitydescription.ekdockyard_biomevolcanic_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomevolcanic_walledgechunks1>
+  <entityname.ekdockyard_biomevolcanic_levelobjects1>Вулканический кластер</entityname.ekdockyard_biomevolcanic_levelobjects1>
+  <entitydescription.ekdockyard_biomevolcanic_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomevolcanic_levelobjects1>
+  <entityname.ekdockyard_biomeforest_walledgechunks1>Лесной пень</entityname.ekdockyard_biomeforest_walledgechunks1>
+  <entitydescription.ekdockyard_biomeforest_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeforest_walledgechunks1>
+  <entityname.ekdockyard_biomeforest_levelobjects1>Лесной кластер</entityname.ekdockyard_biomeforest_levelobjects1>
+  <entitydescription.ekdockyard_biomeforest_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeforest_levelobjects1>
+  <entityname.ekdockyard_biomeforest_cavehazards1>Лесные ветви</entityname.ekdockyard_biomeforest_cavehazards1>
+  <entitydescription.ekdockyard_biomeforest_cavehazards1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeforest_cavehazards1>
+  <entityname.ekdockyard_biomeforest_cavehazards2>Лесная вентиляция</entityname.ekdockyard_biomeforest_cavehazards2>
+  <entitydescription.ekdockyard_biomeforest_cavehazards2>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeforest_cavehazards2>
+  <entityname.ekdockyard_biomeforest_backgroundchunks1>Лесная скала</entityname.ekdockyard_biomeforest_backgroundchunks1>
+  <entitydescription.ekdockyard_biomeforest_backgroundchunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeforest_backgroundchunks1>
+  <entityname.ekdockyard_biomeaphotic_walledgechunks1>Афотическая скала</entityname.ekdockyard_biomeaphotic_walledgechunks1>
+  <entitydescription.ekdockyard_biomeaphotic_walledgechunks1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeaphotic_walledgechunks1>
+  <entityname.ekdockyard_biomeaphotic_levelobjects1>Афотический кластер</entityname.ekdockyard_biomeaphotic_levelobjects1>
+  <entitydescription.ekdockyard_biomeaphotic_levelobjects1>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeaphotic_levelobjects1>
+  <entityname.ekdockyard_biomeaphotic_levelobjects2>Афотический кластер 2</entityname.ekdockyard_biomeaphotic_levelobjects2>
+  <entitydescription.ekdockyard_biomeaphotic_levelobjects2>Используйте "condition" для переключения между спрайтами</entitydescription.ekdockyard_biomeaphotic_levelobjects2>
+  <entityname.ekdockyard_legacyglassshell_horiz>Стандартное Обшивочное Стекло Горизонтальное</entityname.ekdockyard_legacyglassshell_horiz>
+  <entitydescription.ekdockyard_legacyglassshell_horiz>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_horiz>
+  <entityname.ekdockyard_legacyglassshell_vert>Стандартное Обшивочное Стекло Вертикальное</entityname.ekdockyard_legacyglassshell_vert>
+  <entitydescription.ekdockyard_legacyglassshell_vert>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_vert>
+  <entityname.ekdockyard_legacyglassshell_quarterverysmall>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_legacyglassshell_quarterverysmall>
+  <entitydescription.ekdockyard_legacyglassshell_quarterverysmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_quarterverysmall>
+  <entityname.ekdockyard_legacyglassshell_quartersmall>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_legacyglassshell_quartersmall>
+  <entitydescription.ekdockyard_legacyglassshell_quartersmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_quartersmall>
+  <entityname.ekdockyard_legacyglassshell_quarter>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_legacyglassshell_quarter>
+  <entitydescription.ekdockyard_legacyglassshell_quarter>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_quarter>
+  <entityname.ekdockyard_legacyglassshell_eighthsmall1>Стандартное Обшивочное Стекло 30</entityname.ekdockyard_legacyglassshell_eighthsmall1>
+  <entitydescription.ekdockyard_legacyglassshell_eighthsmall1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_eighthsmall1>
+  <entityname.ekdockyard_legacyglassshell_eighthsmall2>Стандартное Обшивочное Стекло 60</entityname.ekdockyard_legacyglassshell_eighthsmall2>
+  <entitydescription.ekdockyard_legacyglassshell_eighthsmall2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_eighthsmall2>
+  <entityname.ekdockyard_legacyglassshell_curve20>Стандартное Обшивочное Стекло 20</entityname.ekdockyard_legacyglassshell_curve20>
+  <entitydescription.ekdockyard_legacyglassshell_curve20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_curve20>
+  <entityname.ekdockyard_legacyglassshell_curve70>Стандартное Обшивочное Стекло 70</entityname.ekdockyard_legacyglassshell_curve70>
+  <entitydescription.ekdockyard_legacyglassshell_curve70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_curve70>
+  <entityname.ekdockyard_legacyglassshell_diag1>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag1>
+  <entitydescription.ekdockyard_legacyglassshell_diag1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag1>
+  <entityname.ekdockyard_legacyglassshell_diag2>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag2>
+  <entitydescription.ekdockyard_legacyglassshell_diag2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag2>
+  <entityname.ekdockyard_legacyglassshell_diag3>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag3>
+  <entitydescription.ekdockyard_legacyglassshell_diag3>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag3>
+  <entityname.ekdockyard_legacyglassshell_diag1b>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag1b>
+  <entitydescription.ekdockyard_legacyglassshell_diag1b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag1b>
+  <entityname.ekdockyard_legacyglassshell_diag2b>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag2b>
+  <entitydescription.ekdockyard_legacyglassshell_diag2b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag2b>
+  <entityname.ekdockyard_legacyglassshell_diag3b>Стандартное Стекло 45</entityname.ekdockyard_legacyglassshell_diag3b>
+  <entitydescription.ekdockyard_legacyglassshell_diag3b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_diag3b>
+  <entityname.ekdockyard_legacyglassshell_straight20>Стандартное Стекло 20</entityname.ekdockyard_legacyglassshell_straight20>
+  <entitydescription.ekdockyard_legacyglassshell_straight20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_straight20>
+  <entityname.ekdockyard_legacyglassshell_straight20b>Стандартное Стекло 20</entityname.ekdockyard_legacyglassshell_straight20b>
+  <entitydescription.ekdockyard_legacyglassshell_straight20b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_straight20b>
+  <entityname.ekdockyard_legacyglassshell_straight70>Стандартное Стекло 70</entityname.ekdockyard_legacyglassshell_straight70>
+  <entitydescription.ekdockyard_legacyglassshell_straight70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_straight70>
+  <entityname.ekdockyard_legacyglassshell_straight70b>Стандартное Стекло 70</entityname.ekdockyard_legacyglassshell_straight70b>
+  <entitydescription.ekdockyard_legacyglassshell_straight70b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_legacyglassshell_straight70b>
+  <entityname.ekdockyard_vanillaglassshell_horiz>Стандартное Обшивочное Стекло Горизонтальное</entityname.ekdockyard_vanillaglassshell_horiz>
+  <entitydescription.ekdockyard_vanillaglassshell_horiz>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_horiz>
+  <entityname.ekdockyard_vanillaglassshell_vert>Стандартное Обшивочное Стекло Вертикальное</entityname.ekdockyard_vanillaglassshell_vert>
+  <entitydescription.ekdockyard_vanillaglassshell_vert>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_vert>
+  <entityname.ekdockyard_vanillaglassshell_quarterverysmall>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_vanillaglassshell_quarterverysmall>
+  <entitydescription.ekdockyard_vanillaglassshell_quarterverysmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_quarterverysmall>
+  <entityname.ekdockyard_vanillaglassshell_quartersmall>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_vanillaglassshell_quartersmall>
+  <entitydescription.ekdockyard_vanillaglassshell_quartersmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_quartersmall>
+  <entityname.ekdockyard_vanillaglassshell_quarter>Стандартное Обшивочное Стекло 45</entityname.ekdockyard_vanillaglassshell_quarter>
+  <entitydescription.ekdockyard_vanillaglassshell_quarter>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_quarter>
+  <entityname.ekdockyard_vanillaglassshell_eighthsmall1>Стандартное Обшивочное Стекло 30</entityname.ekdockyard_vanillaglassshell_eighthsmall1>
+  <entitydescription.ekdockyard_vanillaglassshell_eighthsmall1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_eighthsmall1>
+  <entityname.ekdockyard_vanillaglassshell_eighthsmall2>Стандартное Обшивочное Стекло 60</entityname.ekdockyard_vanillaglassshell_eighthsmall2>
+  <entitydescription.ekdockyard_vanillaglassshell_eighthsmall2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_eighthsmall2>
+  <entityname.ekdockyard_vanillaglassshell_curve20>Стандартное Обшивочное Стекло 20</entityname.ekdockyard_vanillaglassshell_curve20>
+  <entitydescription.ekdockyard_vanillaglassshell_curve20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_curve20>
+  <entityname.ekdockyard_vanillaglassshell_curve70>Стандартное Обшивочное Стекло 70</entityname.ekdockyard_vanillaglassshell_curve70>
+  <entitydescription.ekdockyard_vanillaglassshell_curve70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_curve70>
+  <entityname.ekdockyard_vanillaglassshell_diag1>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag1>
+  <entitydescription.ekdockyard_vanillaglassshell_diag1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag1>
+  <entityname.ekdockyard_vanillaglassshell_diag2>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag2>
+  <entitydescription.ekdockyard_vanillaglassshell_diag2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag2>
+  <entityname.ekdockyard_vanillaglassshell_diag3>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag3>
+  <entitydescription.ekdockyard_vanillaglassshell_diag3>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag3>
+  <entityname.ekdockyard_vanillaglassshell_diag1b>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag1b>
+  <entitydescription.ekdockyard_vanillaglassshell_diag1b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag1b>
+  <entityname.ekdockyard_vanillaglassshell_diag2b>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag2b>
+  <entitydescription.ekdockyard_vanillaglassshell_diag2b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag2b>
+  <entityname.ekdockyard_vanillaglassshell_diag3b>Стандартное Стекло 45</entityname.ekdockyard_vanillaglassshell_diag3b>
+  <entitydescription.ekdockyard_vanillaglassshell_diag3b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_diag3b>
+  <entityname.ekdockyard_vanillaglassshell_straight20>Стандартное Стекло 20</entityname.ekdockyard_vanillaglassshell_straight20>
+  <entitydescription.ekdockyard_vanillaglassshell_straight20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_straight20>
+  <entityname.ekdockyard_vanillaglassshell_straight20b>Стандартное Стекло 20</entityname.ekdockyard_vanillaglassshell_straight20b>
+  <entitydescription.ekdockyard_vanillaglassshell_straight20b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_straight20b>
+  <entityname.ekdockyard_vanillaglassshell_straight70>Стандартное Стекло 70</entityname.ekdockyard_vanillaglassshell_straight70>
+  <entitydescription.ekdockyard_vanillaglassshell_straight70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_straight70>
+  <entityname.ekdockyard_vanillaglassshell_straight70b>Стандартное Стекло 70</entityname.ekdockyard_vanillaglassshell_straight70b>
+  <entitydescription.ekdockyard_vanillaglassshell_straight70b>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_vanillaglassshell_straight70b>
+  <entityname.ekdockyard_reinforcedglassdeco1_horiz>Стеклянная обшивка декорация 1 Горизонтальная</entityname.ekdockyard_reinforcedglassdeco1_horiz>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_horiz>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_horiz>
+  <entityname.ekdockyard_reinforcedglassdeco2_horiz>Стеклянная обшивка декорация 2 Горизонтальная</entityname.ekdockyard_reinforcedglassdeco2_horiz>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_horiz>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_horiz>
+  <entityname.ekdockyard_reinforcedglassdeco1_vert>Стеклянная обшивка декорация 1 Вертикальная</entityname.ekdockyard_reinforcedglassdeco1_vert>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_vert>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_vert>
+  <entityname.ekdockyard_reinforcedglassdeco2_vert>Стеклянная обшивка декорация 2 Вертикальная</entityname.ekdockyard_reinforcedglassdeco2_vert>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_vert>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_vert>
+  <entityname.ekdockyard_reinforcedglassdeco1_quarter>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_quarter>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_quarter>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_quarter>
+  <entityname.ekdockyard_reinforcedglassdeco2_quarter>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_quarter>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_quarter>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_quarter>
+  <entityname.ekdockyard_reinforcedglassdeco1_quartersmall>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_quartersmall>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_quartersmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_quartersmall>
+  <entityname.ekdockyard_reinforcedglassdeco2_quartersmall>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_quartersmall>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_quartersmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_quartersmall>
+  <entityname.ekdockyard_reinforcedglassdeco1_quarterverysmall>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_quarterverysmall>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_quarterverysmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_quarterverysmall>
+  <entityname.ekdockyard_reinforcedglassdeco2_quarterverysmall>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_quarterverysmall>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_quarterverysmall>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_quarterverysmall>
+  <entityname.ekdockyard_reinforcedglassdeco1_eighthsmall1>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_eighthsmall1>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_eighthsmall1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_eighthsmall1>
+  <entityname.ekdockyard_reinforcedglassdeco1_eighthsmall2>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_eighthsmall2>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_eighthsmall2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_eighthsmall2>
+  <entityname.ekdockyard_reinforcedglassdeco2_eighthsmall1>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_eighthsmall1>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_eighthsmall1>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_eighthsmall1>
+  <entityname.ekdockyard_reinforcedglassdeco2_eighthsmall2>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_eighthsmall2>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_eighthsmall2>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_eighthsmall2>
+  <entityname.ekdockyard_reinforcedglassdeco1_curve20>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_curve20>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_curve20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_curve20>
+  <entityname.ekdockyard_reinforcedglassdeco2_curve20>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_curve20>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_curve20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_curve20>
+  <entityname.ekdockyard_reinforcedglassdeco1_curve70>Стеклянная обшивка декорация 1 Изгиб</entityname.ekdockyard_reinforcedglassdeco1_curve70>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_curve70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_curve70>
+  <entityname.ekdockyard_reinforcedglassdeco2_curve70>Стеклянная обшивка декорация 2 Изгиб</entityname.ekdockyard_reinforcedglassdeco2_curve70>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_curve70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_curve70>
+  <entityname.ekdockyard_reinforcedglassdeco1_straight20>Стеклянная обшивка декорация 1 Склон</entityname.ekdockyard_reinforcedglassdeco1_straight20>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_straight20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_straight20>
+  <entityname.ekdockyard_reinforcedglassdeco2_straight20>Стеклянная обшивка декорация 2 Склон</entityname.ekdockyard_reinforcedglassdeco2_straight20>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_straight20>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_straight20>
+  <entityname.ekdockyard_reinforcedglassdeco1_straight70>Стеклянная обшивка декорация 1 Склон</entityname.ekdockyard_reinforcedglassdeco1_straight70>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_straight70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_straight70>
+  <entityname.ekdockyard_reinforcedglassdeco2_straight70>Стеклянная обшивка декорация 2 Склон</entityname.ekdockyard_reinforcedglassdeco2_straight70>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_straight70>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_straight70>
+  <entityname.ekdockyard_reinforcedglassdeco1_straight45>Стеклянная обшивка декорация 1 Склон</entityname.ekdockyard_reinforcedglassdeco1_straight45>
+  <entitydescription.ekdockyard_reinforcedglassdeco1_straight45>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco1_straight45>
+  <entityname.ekdockyard_reinforcedglassdeco2_straight45>Стеклянная обшивка декорация 2 Склон</entityname.ekdockyard_reinforcedglassdeco2_straight45>
+  <entitydescription.ekdockyard_reinforcedglassdeco2_straight45>Стеклянная стенка с защитой от давления</entitydescription.ekdockyard_reinforcedglassdeco2_straight45>
+  <entityname.ekdockyard_largeinsidewall_horiz_style1>Большая горизонтальная внутренняя стена</entityname.ekdockyard_largeinsidewall_horiz_style1>
+  <entitydescription.ekdockyard_largeinsidewall_horiz_style1 />
+  <entityname.ekdockyard_largeinsidewall_horiz_style2>Большая горизонтальная внутренняя стена</entityname.ekdockyard_largeinsidewall_horiz_style2>
+  <entitydescription.ekdockyard_largeinsidewall_horiz_style2 />
+  <entityname.ekdockyard_largeinsidewall_horiz_style3>Большая горизонтальная внутренняя стена</entityname.ekdockyard_largeinsidewall_horiz_style3>
+  <entitydescription.ekdockyard_largeinsidewall_horiz_style3 />
+  <entityname.ekdockyard_largeinsidewall_horiz_style4>Большая горизонтальная внутренняя стена</entityname.ekdockyard_largeinsidewall_horiz_style4>
+  <entitydescription.ekdockyard_largeinsidewall_horiz_style4 />
+  <entityname.ekdockyard_largeinsidewall_horiz_style5>Большая горизонтальная внутренняя стена</entityname.ekdockyard_largeinsidewall_horiz_style5>
+  <entitydescription.ekdockyard_largeinsidewall_horiz_style5 />
+  <entityname.ekdockyard_largeinsidewall_vert_style1>Большая вертикальная внутренняя стена</entityname.ekdockyard_largeinsidewall_vert_style1>
+  <entitydescription.ekdockyard_largeinsidewall_vert_style1 />
+  <entityname.ekdockyard_largeinsidewall_vert_style2>Большая вертикальная внутренняя стена</entityname.ekdockyard_largeinsidewall_vert_style2>
+  <entitydescription.ekdockyard_largeinsidewall_vert_style2 />
+  <entityname.ekdockyard_largeinsidewall_vert_style3>Большая вертикальная внутренняя стена</entityname.ekdockyard_largeinsidewall_vert_style3>
+  <entitydescription.ekdockyard_largeinsidewall_vert_style3 />
+  <entityname.ekdockyard_legacyheavywall_horiz_style1>Тяжелая горизонтальная стена</entityname.ekdockyard_legacyheavywall_horiz_style1>
+  <entitydescription.ekdockyard_legacyheavywall_horiz_style1 />
+  <entityname.ekdockyard_legacyheavywall_horiz_style2>Тяжелая горизонтальная стена</entityname.ekdockyard_legacyheavywall_horiz_style2>
+  <entitydescription.ekdockyard_legacyheavywall_horiz_style2 />
+  <entityname.ekdockyard_legacyheavywall_horiz_style3>Тяжелая горизонтальная стена</entityname.ekdockyard_legacyheavywall_horiz_style3>
+  <entitydescription.ekdockyard_legacyheavywall_horiz_style3 />
+  <entityname.ekdockyard_legacyheavywall_horiz_style4>Тяжелая горизонтальная стена</entityname.ekdockyard_legacyheavywall_horiz_style4>
+  <entitydescription.ekdockyard_legacyheavywall_horiz_style4 />
+  <entityname.ekdockyard_legacyheavywall_vert_style1>Тяжелая вертикальная стена</entityname.ekdockyard_legacyheavywall_vert_style1>
+  <entitydescription.ekdockyard_legacyheavywall_vert_style1 />
+  <entityname.ekdockyard_legacyheavywall_vert_style2>Тяжелая вертикальная стена</entityname.ekdockyard_legacyheavywall_vert_style2>
+  <entitydescription.ekdockyard_legacyheavywall_vert_style2 />
+  <entityname.ekdockyard_legacyheavywall_vert_style3>Тяжелая вертикальная стена</entityname.ekdockyard_legacyheavywall_vert_style3>
+  <entitydescription.ekdockyard_legacyheavywall_vert_style3 />
+  <entityname.ekdockyard_legacyheavywall_vert_style4>Тяжелая вертикальная стена</entityname.ekdockyard_legacyheavywall_vert_style4>
+  <entitydescription.ekdockyard_legacyheavywall_vert_style4 />
+  <entityname.ekdockyard_largeinsidewall_caph1>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_caph1>
+  <entitydescription.ekdockyard_largeinsidewall_caph1 />
+  <entityname.ekdockyard_largeinsidewall_caph2>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_caph2>
+  <entitydescription.ekdockyard_largeinsidewall_caph2 />
+  <entityname.ekdockyard_largeinsidewall_caph3>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_caph3>
+  <entitydescription.ekdockyard_largeinsidewall_caph3 />
+  <entityname.ekdockyard_largeinsidewall_capy1>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_capy1>
+  <entitydescription.ekdockyard_largeinsidewall_capy1 />
+  <entityname.ekdockyard_largeinsidewall_capy2>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_capy2>
+  <entitydescription.ekdockyard_largeinsidewall_capy2 />
+  <entityname.ekdockyard_largeinsidewall_capy3>Большая крышка внутренней стенки</entityname.ekdockyard_largeinsidewall_capy3>
+  <entitydescription.ekdockyard_largeinsidewall_capy3 />
+  <entityname.ekdockyard_labelsshapecircle>Значок метки круга</entityname.ekdockyard_labelsshapecircle>
+  <entitydescription.ekdockyard_labelsshapecircle />
+  <entityname.ekdockyard_labelssmallshapecircle>Значок метки круга</entityname.ekdockyard_labelssmallshapecircle>
+  <entitydescription.ekdockyard_labelssmallshapecircle />
+  <entityname.ekdockyard_labelsshapehex>Значок метки шестиугольник</entityname.ekdockyard_labelsshapehex>
+  <entitydescription.ekdockyard_labelsshapehex />
+  <entityname.ekdockyard_labelssmallshapehex>Значок метки шестиугольника</entityname.ekdockyard_labelssmallshapehex>
+  <entitydescription.ekdockyard_labelssmallshapehex />
+  <entityname.ekdockyard_labelsshapetri1>Значок метки треугольника</entityname.ekdockyard_labelsshapetri1>
+  <entitydescription.ekdockyard_labelsshapetri1 />
+  <entityname.ekdockyard_labelssmallshapetri1>Значок метки треугольника</entityname.ekdockyard_labelssmallshapetri1>
+  <entitydescription.ekdockyard_labelssmallshapetri1 />
+  <entityname.ekdockyard_labelsshapetri2>Значок метки треугольника</entityname.ekdockyard_labelsshapetri2>
+  <entitydescription.ekdockyard_labelsshapetri2 />
+  <entityname.ekdockyard_labelssmallshapetri2>Значок метки треугольника</entityname.ekdockyard_labelssmallshapetri2>
+  <entitydescription.ekdockyard_labelssmallshapetri2 />
+  <entityname.ekdockyard_labelsshapetri3>Значок метки треугольника</entityname.ekdockyard_labelsshapetri3>
+  <entitydescription.ekdockyard_labelsshapetri3 />
+  <entityname.ekdockyard_labelssmallshapetri3>Значок метки треугольника</entityname.ekdockyard_labelssmallshapetri3>
+  <entitydescription.ekdockyard_labelssmallshapetri3 />
+  <entityname.ekdockyard_labelsshapediamond>Значок метки алмаза</entityname.ekdockyard_labelsshapediamond>
+  <entitydescription.ekdockyard_labelsshapediamond />
+  <entityname.ekdockyard_labelssmallshapediamond>Значок метки алмаза</entityname.ekdockyard_labelssmallshapediamond>
+  <entitydescription.ekdockyard_labelssmallshapediamond />
+  <entityname.ekdockyard_labelspatternhazard>Значок метки полосы опастности</entityname.ekdockyard_labelspatternhazard>
+  <entitydescription.ekdockyard_labelspatternhazard />
+  <entityname.ekdockyard_labelssmallpatternhazard>Значок метки полосы опастности</entityname.ekdockyard_labelssmallpatternhazard>
+  <entitydescription.ekdockyard_labelssmallpatternhazard />
+  <entityname.ekdockyard_labelspatterncheck>Значок метки шахматной доски</entityname.ekdockyard_labelspatterncheck>
+  <entitydescription.ekdockyard_labelspatterncheck />
+  <entityname.ekdockyard_labelssmallpatterncheck>Значок метки шахматной доски</entityname.ekdockyard_labelssmallpatterncheck>
+  <entitydescription.ekdockyard_labelssmallpatterncheck />
+  <entityname.ekdockyard_labelsiconexclamation>Значок метки предупреждения</entityname.ekdockyard_labelsiconexclamation>
+  <entitydescription.ekdockyard_labelsiconexclamation />
+  <entityname.ekdockyard_labelssmalliconexclamation>Значок метки предупреждения</entityname.ekdockyard_labelssmalliconexclamation>
+  <entitydescription.ekdockyard_labelssmalliconexclamation />
+  <entityname.ekdockyard_labelsiconbiohazard>Значок метки биологической опастности</entityname.ekdockyard_labelsiconbiohazard>
+  <entitydescription.ekdockyard_labelsiconbiohazard />
+  <entityname.ekdockyard_labelssmalliconbiohazard>Значок метки биологической опастности</entityname.ekdockyard_labelssmalliconbiohazard>
+  <entitydescription.ekdockyard_labelssmalliconbiohazard />
+  <entityname.ekdockyard_labelsiconfire>Значок метки огня</entityname.ekdockyard_labelsiconfire>
+  <entitydescription.ekdockyard_labelsiconfire />
+  <entityname.ekdockyard_labelssmalliconfire>Значок метки огня</entityname.ekdockyard_labelssmalliconfire>
+  <entitydescription.ekdockyard_labelssmalliconfire />
+  <entityname.ekdockyard_labelsiconradioactive>Значок метки радиоактивности</entityname.ekdockyard_labelsiconradioactive>
+  <entitydescription.ekdockyard_labelsiconradioactive />
+  <entityname.ekdockyard_labelssmalliconradioactive>Значок метки радиоактивности</entityname.ekdockyard_labelssmalliconradioactive>
+  <entitydescription.ekdockyard_labelssmalliconradioactive />
+  <entityname.ekdockyard_labelsiconequipment>Значок метки снаряжения</entityname.ekdockyard_labelsiconequipment>
+  <entitydescription.ekdockyard_labelsiconequipment />
+  <entityname.ekdockyard_labelssmalliconequipment>Значок метки снаряжения</entityname.ekdockyard_labelssmalliconequipment>
+  <entitydescription.ekdockyard_labelssmalliconequipment />
+  <entityname.ekdockyard_labelsicontools>Значок метки инструментов</entityname.ekdockyard_labelsicontools>
+  <entitydescription.ekdockyard_labelsicontools />
+  <entityname.ekdockyard_labelssmallicontools>Значок метки инструментов</entityname.ekdockyard_labelssmallicontools>
+  <entitydescription.ekdockyard_labelssmallicontools />
+  <entityname.ekdockyard_labelsicontank>Значок метки танка</entityname.ekdockyard_labelsicontank>
+  <entitydescription.ekdockyard_labelsicontank />
+  <entityname.ekdockyard_labelssmallicontank>Значок метки танка</entityname.ekdockyard_labelssmallicontank>
+  <entitydescription.ekdockyard_labelssmallicontank />
+  <entityname.ekdockyard_labelsiconshell>Значок метки оболочки</entityname.ekdockyard_labelsiconshell>
+  <entitydescription.ekdockyard_labelsiconshell />
+  <entityname.ekdockyard_labelssmalliconshell>Значок метки оболочки</entityname.ekdockyard_labelssmalliconshell>
+  <entitydescription.ekdockyard_labelssmalliconshell />
+  <entityname.ekdockyard_labelsiconmagazine>Значок метки журнала</entityname.ekdockyard_labelsiconmagazine>
+  <entitydescription.ekdockyard_labelsiconmagazine />
+  <entityname.ekdockyard_labelssmalliconmagazine>Значок метки журнала</entityname.ekdockyard_labelssmalliconmagazine>
+  <entitydescription.ekdockyard_labelssmalliconmagazine />
+  <entityname.ekdockyard_labelsiconsubmarine>Значок метки подводной лодки</entityname.ekdockyard_labelsiconsubmarine>
+  <entitydescription.ekdockyard_labelsiconsubmarine />
+  <entityname.ekdockyard_labelssmalliconsubmarine>Значок ярлыка Челнока</entityname.ekdockyard_labelssmalliconsubmarine>
+  <entitydescription.ekdockyard_labelssmalliconsubmarine />
+  <entityname.ekdockyard_labelsiconshuttle>Значок ярлыка Челнока</entityname.ekdockyard_labelsiconshuttle>
+  <entitydescription.ekdockyard_labelsiconshuttle />
+  <entityname.ekdockyard_labelssmalliconshuttle>Значок ярлыка Челнока</entityname.ekdockyard_labelssmalliconshuttle>
+  <entitydescription.ekdockyard_labelssmalliconshuttle />
+  <entityname.ekdockyard_biomeice_wall>Ледяная стена</entityname.ekdockyard_biomeice_wall>
+  <entitydescription.ekdockyard_biomeice_wall />
+  <entityname.ekdockyard_biomeice_wall90>Ледяная стена 90 градусов</entityname.ekdockyard_biomeice_wall90>
+  <entitydescription.ekdockyard_biomeice_wall90 />
+  <entityname.ekdockyard_biomerock_wall>Пещерная стена</entityname.ekdockyard_biomerock_wall>
+  <entitydescription.ekdockyard_biomerock_wall />
+  <entityname.ekdockyard_biomerock_wall90>Пещерная стена 90 градусов</entityname.ekdockyard_biomerock_wall90>
+  <entitydescription.ekdockyard_biomerock_wall90 />
+  <entityname.ekdockyard_biomemushroom_wall>Грибная стена</entityname.ekdockyard_biomemushroom_wall>
+  <entitydescription.ekdockyard_biomemushroom_wall />
+  <entityname.ekdockyard_biomemushroom_wall90>Грибная стена 90 градусов</entityname.ekdockyard_biomemushroom_wall90>
+  <entitydescription.ekdockyard_biomemushroom_wall90 />
+  <entityname.ekdockyard_biomevolcanic_wall>Вулканическая стена</entityname.ekdockyard_biomevolcanic_wall>
+  <entitydescription.ekdockyard_biomevolcanic_wall />
+  <entityname.ekdockyard_biomevolcanic_wall90>Вулканическая стена 90 градусов</entityname.ekdockyard_biomevolcanic_wall90>
+  <entitydescription.ekdockyard_biomevolcanic_wall90 />
+  <entityname.ekdockyard_biomeforest_wall>Лесная стена</entityname.ekdockyard_biomeforest_wall>
+  <entitydescription.ekdockyard_biomeforest_wall />
+  <entityname.ekdockyard_biomeforest_wall90>Лесная стена 90 градусов</entityname.ekdockyard_biomeforest_wall90>
+  <entitydescription.ekdockyard_biomeforest_wall90 />
+  <entityname.ekdockyard_biomeaphotic_wall>Афотическая стена</entityname.ekdockyard_biomeaphotic_wall>
+  <entitydescription.ekdockyard_biomeaphotic_wall />
+  <entityname.ekdockyard_biomeaphotic_wall90>Афотическая стена 90 градусов</entityname.ekdockyard_biomeaphotic_wall90>
+  <entitydescription.ekdockyard_biomeaphotic_wall90 />
+  <entityname.ekdockyard_shelldeco1a>Оболочка "Deco" 1A</entityname.ekdockyard_shelldeco1a>
+  <entitydescription.ekdockyard_shelldeco1a />
+  <entityname.ekdockyard_shelldeco1a_solid>Оболочка "Deco" 1A (твердая)</entityname.ekdockyard_shelldeco1a_solid>
+  <entitydescription.ekdockyard_shelldeco1a_solid />
+  <entityname.ekdockyard_shelldeco1b>Оболочка "Deco" 1B</entityname.ekdockyard_shelldeco1b>
+  <entitydescription.ekdockyard_shelldeco1b />
+  <entityname.ekdockyard_shelldeco1b_solid>Оболочка "Deco" 1B (твердая)</entityname.ekdockyard_shelldeco1b_solid>
+  <entitydescription.ekdockyard_shelldeco1b_solid />
+  <entityname.ekdockyard_shelldeco1c>Оболочка "Deco" 1C</entityname.ekdockyard_shelldeco1c>
+  <entitydescription.ekdockyard_shelldeco1c />
+  <entityname.ekdockyard_shelldeco1c_solid>Оболочка "Deco" 1C (твердая)</entityname.ekdockyard_shelldeco1c_solid>
+  <entitydescription.ekdockyard_shelldeco1c_solid />
+  <entityname.ekdockyard_generatorfuel_incendium>Дизельное топливо Инцендиум</entityname.ekdockyard_generatorfuel_incendium>
+  <entitydescription.ekdockyard_generatorfuel_incendium>Топливо Инцендиум, используемое дизельными генераторами, может гореть дольше и обеспечивать большую мощность.</entitydescription.ekdockyard_generatorfuel_incendium>
+</infotexts>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Грамота" identifier="gramota" description="Грамота. Смело применяйте в начале сессионных матчей (не кампании). Даёт 100 000 опыта для разблокировки талантов вашего персонажа." category="Misc" subcategory="ZHFU Лорные безделушки" Tags="smallitem" cargocontaineridentifier="metalcrate" allowasextracargo="true" maxstacksize="32" maxstacksizecharacterinventory="8" isshootable="True" requireaimtouse="True" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="crewcab" />
+    <Fabricate suitablefabricators="vendingmachinefood,vendingmachinedrinks,piratestore,vendfabr" requiredtime="0" requiredmoney="0" fabricationlimitmin="16" fabricationlimitmax="16" />
+    <InventoryIcon texture="Content/Items/JobGear/TalentGear.png" sourcerect="265,365,36,65" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/JobGear/TalentGear.png" sourcerect="3,4,24,43" depth="0.6" origin="0.5,0.5" />
+    <Body width="19" height="40" density="25" />
+    <Holdable slots="Any,RightHand,LeftHand" characterusable="true" aimpos="40,5" handle1="0,5" holdangle="90" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <Attack targetimpulse="5">
+      </Attack>
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-100.0" disabledeltatime="true" />
+      <StatusEffect type="OnSecondaryUse" target="Character" disabledeltatime="true">
+        <Sound file="Content/Items/Button/button.ogg" type="OnUse" range="500" />
+        <GiveExperience amount="100000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+</Items>

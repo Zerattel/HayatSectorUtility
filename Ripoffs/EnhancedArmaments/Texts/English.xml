@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.scp_ammofabricator>Ammunition Fabricator</entityname.scp_ammofabricator>
+  <entitydescription.scp_ammofabricator>A fabricator specifically designed for creating ammunition for firearms. Its specific calibration allows for faster creation of ammunition.</entitydescription.scp_ammofabricator>
+  <entityname.scp_weaponfabricator>Weapon Fabricator</entityname.scp_weaponfabricator>
+  <entitydescription.scp_weaponfabricator>A fabricator specifically designed for creating most firearms that exist on Europa. Its specific calibration makes it faster at creating firearms.</entitydescription.scp_weaponfabricator>
+</infotexts>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="OL-AMR-666 «Катаклизм»" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" identifier="Gauss rifle" aliases="anti materiel rifle" description="Высокомощная бронебойная винтовка разработанная Opressing Labs для ДРГ Noble Coalition. Стреляет за счёт принципов Дисторции. Конкретно этот экземпляр принадлежит капитану Зенитару Роберту." cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,mountableweapon" Scale="0.35" impactsoundtag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="98,131,453,113" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="98,131,453,113" depth="0.55" />
+    <Body width="330" height="64" density="50" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="45,-10" aimpos="75,0" handle1="-109,-35" handle2="-28,0" holdangle="40" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="0.0">
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnImpact" target="Character" duration="0.1" targetlimbs="RightHand">
+        <Affliction identifier="blunttrauma" amount="10" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="GaussW" texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="98,131,453,113" limb="Torso" ignorelimbscale="true" scale="0.35" origin="0.5,0.9" />
+    </Wearable>
+    <RangedWeapon barrelpos="180,11" spread="1" unskilledspread="5" reload="4.5" combatPriority="85" drawhudwhenequipped="true" crosshairscale="0.2">
+      <sound file="%ModDir%/Assets/Items/Weapons/Shared/zenith_rifle.ogg" range="1000" volume="7.0" type="OnUse" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="pulselasermist" particleamount="30" anglemin="-10" anglemax="10" scalemin="1" scalemax="1" distancemin="0" distancemax="250" velocitymin="0" velocitymax="100" />
+      <ParticleEmitter particle="muzzleflashguardianlaser" AngleMax="360" ScaleMultiplier="1,1" ParticlesPerSecond="1" ColorMultiplier="255,255,255,255" />
+      <ParticleEmitter particle="GlowDot" scalemin="4.0" scalemax="4.0" particleamount="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" colormultiplier="255,0,0,255" />
+      <Crosshair texture="%ModDir%/Assets/Items/Weapons/Equipment/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="%ModDir%/Assets/Items/Weapons/Equipment/Crosshairs.png" sourcerect="256,256,256,256" />
+      <StatusEffect type="OnUse" target="Contained">
+        <RequiredItem identifier="50MGR" type="Contained" />
+        <Use />
+      </StatusEffect>
+      <RequiredItems identifier="50MGR" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="70" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="140.0" force="15.0" shockwave="true" smoke="true" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="4.0" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
+      <Containable items="50MGR" />
+    </ItemContainer>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="titaniumaluminiumalloy" amount="3" />
+      <Item identifier="carbon" />
+      <Item identifier="thorium" />
+    </Fabricate>
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+  </Item>
+  <Item name="Батарея для Катаклизма" identifier="50MG" scale="0.5" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,50MGR" impactsoundtag="impact_metal_light">
+    <Price baseprice="150" soldeverywhere="false">
+      <Price locationtype="outpost" multiplier="1.5" sold="false" />
+      <Price locationtype="city" multiplier="1.25" minavailable="2" />
+      <Price locationtype="research" multiplier="1.25" sold="false" />
+      <Price locationtype="military" multiplier="0.9" minavailable="4" />
+      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="plastic" copycondition="false" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="titaniumaluminiumalloy" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="50MG" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="0,208,75,55" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" depth="0.54" sourcerect="0,206,75,65" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="50mground" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="50mground" />
+      <!--Spawn an SMG round on use. Condition -5.0 -> 20 shots per magazine.-->
+      <StatusEffect type="OnUse" target="This" condition="-20.0" disabledeltatime="true">
+        <SpawnItem identifiers="50mground" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <!--Magazines can be combined to raise condition.-->
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="Высокочастотная Батарея Катаклизма" identifier="50MGAP" scale="0.5" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,50MGR" impactsoundtag="impact_metal_light">
+    <Price baseprice="150" soldeverywhere="false">
+      <Price locationtype="outpost" multiplier="1.5" sold="false" />
+      <Price locationtype="city" multiplier="1.25" minavailable="2" />
+      <Price locationtype="research" multiplier="1.25" sold="false" />
+      <Price locationtype="military" multiplier="0.9" minavailable="4" />
+      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="plastic" copycondition="false" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="titaniumaluminiumalloy" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="50MGAP" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="0,266,75,55" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" depth="0.54" sourcerect="0,266,75,55" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="50mgAPround" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="50mgAPround" />
+      <!--Spawn an SMG round on use. Condition -5.0 -> 20 shots per magazine.-->
+      <StatusEffect type="OnUse" target="This" condition="-20.0" disabledeltatime="true">
+        <SpawnItem identifiers="50mgAPround" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <!--Magazines can be combined to raise condition.-->
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="Нестабильная Батарея Катаклизма" identifier="50MGEX" scale="0.5" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,50MGR" impactsoundtag="impact_metal_light">
+    <Price baseprice="150" soldeverywhere="false">
+      <Price locationtype="outpost" multiplier="1.5" sold="false" />
+      <Price locationtype="city" multiplier="1.25" minavailable="2" />
+      <Price locationtype="research" multiplier="1.25" sold="false" />
+      <Price locationtype="military" multiplier="0.9" minavailable="4" />
+      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="plastic" copycondition="false" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="titaniumaluminiumalloy" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="120">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="50MGEX" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="0,141,75,65" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" depth="0.54" sourcerect="0,141,75,65" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="50mgEXround" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="50mgEXround" />
+      <!--Spawn an SMG round on use. Condition -5.0 -> 20 shots per magazine.-->
+      <StatusEffect type="OnUse" target="This" condition="-20.0" disabledeltatime="true">
+        <SpawnItem identifiers="50mgEXround" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <!--Magazines can be combined to raise condition.-->
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="50mground" identifier="50mground" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="896,960,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="195,282,17,6" depth="0.55" origin="0.5,0.5" />
+    <Body width="40" height="14" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <Attack structuredamage="80" targetforce="80" itemdamage="80" severlimbsprobability="0.8">
+        <Affliction identifier="bleeding" strength="30" />
+        <Affliction identifier="gunshotwound" strength="80" />
+        <Affliction identifier="stun" strength="3" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+    </Projectile>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="50mgAPround" identifier="50mgAPround" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,50mgAPround" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="896,960,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="195,282,17,6" depth="0.55" origin="0.5,0.5" />
+    <Body width="40" height="14" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <Attack structuredamage="100" targetforce="70" itemdamage="100" severlimbsprobability="0.8" penetration="1">
+        <Affliction identifier="bleeding" strength="20" />
+        <Affliction identifier="gunshotwound" strength="80" />
+        <Affliction identifier="stun" strength="3" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+    </Projectile>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="50mgEXround" identifier="50mgEXround" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,50mgEXround" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="896,960,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/Gauss.png" sourcerect="195,282,17,6" depth="0.55" origin="0.5,0.5" />
+    <Body width="40" height="14" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <Attack structuredamage="80" targetforce="80" itemdamage="80" severlimbsprobability="0.8">
+        <Affliction identifier="bleeding" strength="30" />
+        <Affliction identifier="gunshotwound" strength="80" />
+        <Affliction identifier="stun" strength="3" />
+        <Affliction identifier="burn" strength="150" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This">
+        <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" selectionmode="Random" range="50000" />
+        <Explosion range="14" structuredamage="80" itemdamage="80" force="20.0" severlimbsprobability="1.5">
+          <Affliction identifier="explosiondamage" strength="25" />
+          <Affliction identifier="stun" strength="1" />
+        </Explosion>
+      </StatusEffect>
+    </Projectile>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+</Items>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Медная проволока" identifier="CopperWire" category="Material" Tags="smallitem" description="" maxstacksize="32" cargocontaineridentifier="metalcrate" canbepicked="true" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <Price baseprice="15" soldeverywhere="false">
+      <Price locationtype="outpost" multiplier="0" sold="false" />
+      <Price locationtype="city" multiplier="0" sold="false" />
+      <Price locationtype="research" multiplier="1.5" sold="false" />
+      <Price locationtype="military" multiplier="1.5" sold="false" />
+      <Price locationtype="mine" multiplier="0" sold="false" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15" amount="8">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="copper" />
+      <RequiredItem identifier="copper" />
+    </Fabricate>
+    <Fabricate suitablefabricators="storycraft" requiredtime="5" amount="4">
+      <RequiredItem identifier="copper" />
+      <RequiredItem identifier="copper" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Materials/Copperwire.png" sourcerect="0,0,64,52" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Materials/Copperwire.png" sourcerect="0,0,64,52" origin="0.5,0.5" depth="0.55" scale="0.5" />
+    <Body width="40" height="22" density="40" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+</Items>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Баллон концентрированного сварочного топлива" identifier="concentratedweldingfueltank" category="Equipment,Fuel" health="200" maxstacksize="8" maxstacksizecharacterinventory="1" MaxStackSizeHoldableOrWearableInventory="1" Tags="smallitem,concentratedweldingfuel,weldingtoolfuel,weldingfuel,incendiumfueltank" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" description="Многоразовый баллон для сварочного инструмента. Заправляется на заправочной станции." subcategory="ZHFU Топливо и заправка">
+    <PreferredContainer primary="weldingtool,engcab" />
+    <PreferredContainer primary="wreckengcab,abandonedengcab,outpostengcab,beaconengcab" minamount="1" maxamount="3" spawnprobability="0.05" />
+    <PreferredContainer primary="wreckstoragecab,abandonedstoragecab" amount="1" spawnprobability="0.02" />
+    <PreferredContainer secondary="supplycab" />
+    <Price baseprice="240" sold="false" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" minavailable="6" />
+      <Price storeidentifier="merchantcity" minavailable="7" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" minavailable="3" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" minavailable="15" />
+      <Price storeidentifier="merchantengineering" minavailable="10" multiplier="0.9" />
+      <Price storeidentifier="merchanttutorial" multiplier="0.5" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10" outcondition="0.0">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="aluminium" amount="2" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="1" outcondition="0.0">
+      <RequiredSkill identifier="mechanical" level="15" />
+      <RequiredItem identifier="weldingfueltank" mincondition="0.0" maxcondition="0.1" usecondition="false" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Ship/Refueling/FuelToolsAtlas.png" sourcerect="454,259,58,63" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Ship/Refueling/FuelToolsAtlas.png" sourcerect="488,108,24,63" depth="0.55" />
+    <Body width="20" height="65" density="9.7" />
+    <Holdable canbecombined="true" slots="Any,RightHand,LeftHand" holdpos="30,-15" handle1="0,5" handle2="0,-5" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnFire" target="This" Condition="-10.0" tags="onfire" duration="1" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" delay="1" stackable="false">
+        <Conditional HasStatusTag="onfire" />
+        <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="2000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" range="2000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="2000" />
+        <Explosion range="300.0" force="5" structuredamage="15" itemdamage="50">
+          <Affliction identifier="burn" strength="50" />
+          <Affliction identifier="stun" strength="5" />
+        </Explosion>
+      </StatusEffect>
+    </Holdable>
+    <Quality>
+      <QualityStat stattype="Condition" value="0.1" />
+    </Quality>
+  </Item>
+  <Item name="Канистра сварочного топлива" identifier="concentratedweldingfuelcanister" category="Equipment,Fuel" health="200" maxstacksize="8" maxstacksizecharacterinventory="1" MaxStackSizeHoldableOrWearableInventory="1" Tags="largeconcentratedweldingfueltank" description="Запас концентрированного сварочного топлива для заправки до десяти стандартных сварочных баллонов." scale="0.5" impacttolerance="0.2" impactsoundtag="hsu_impact_fueltank" subcategory="ZHFU Топливо и заправка">
+    <Price baseprice="2250" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="1.1" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" minavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" minavailable="4" />
+      <Price storeidentifier="merchantengineering" multiplier="1.0" minavailable="2" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium" amount="3" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="564,161,90,90" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="392,161,56,284" depth="0.55" />
+    <DecorativeSprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="450,161,56,284" depth="0.549" comparison="And">
+      <IsActiveConditional HasTag="exploded" />
+      <IsActiveConditional condition="0.0" />
+    </DecorativeSprite>
+    <Body width="54" height="282" density="11.7" />
+    <Holdable canbecombined="false" slots="LeftHand+RightHand" holdpos="30,15" handle1="17,-70" handle2="60,80" holdangle="285" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.4" />
+      <StatusEffect type="OnFire" target="This" Condition="-10.0" tags="onfire" duration="1" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" tags="exploded" setvalue="true" stackable="false" forceplaysounds="true" disabledeltatime="true">
+        <Conditional HasStatusTag="onfire" />
+        <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="5000" selectionmode="random" />
+        <sound file="Content/Items/Weapons/ExplosionMedium2.ogg" range="5000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium3.ogg" range="5000" />
+        <Explosion range="500.0" ballastfloradamage="100" structuredamage="150" itemdamage="500" force="15" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5" penetration="0.5">
+          <Affliction identifier="explosiondamage" strength="125" dividebylimbcount="true" />
+          <Affliction identifier="burn" strength="15" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="bleeding" strength="40" probability="0.05" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="7" />
+        </Explosion>
+        <!--Remove /-->
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  <Item name="Канистра огнетушащего состава" identifier="extinguisherfuelcanister" category="Equipment,Fuel" health="200" maxstacksize="8" maxstacksizecharacterinventory="1" MaxStackSizeHoldableOrWearableInventory="1" Tags="extinguisherfuelcanister" description="Запас огнетушащего состава для заправки до десяти стандартных огнетушителей." scale="0.5" impacttolerance="0.2" impactsoundtag="hsu_impact_fueltank" subcategory="ZHFU Топливо и заправка">
+    <Price baseprice="750" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" minavailable="3" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="4" />
+      <Price storeidentifier="merchantresearch" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="2" />
+      <Price storeidentifier="merchantengineering" minavailable="2" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium" amount="3" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="40">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="aluminium" amount="4" />
+      <RequiredItem identifier="sodium" amount="10" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="564,252,90,90" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Ship/Refueling/StationAtlas.png" sourcerect="507,161,56,284" depth="0.55" />
+    <Body width="54" height="282" density="11.7" />
+    <Holdable canbecombined="false" slots="LeftHand+RightHand" holdpos="30,15" handle1="17,-70" handle2="60,80" holdangle="285" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.4" />
+    </Holdable>
+  </Item>
+</Items>

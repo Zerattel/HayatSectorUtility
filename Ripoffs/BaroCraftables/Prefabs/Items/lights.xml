@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="emergencylightb" nameidentifier="emergencylight" variantof="emergencylight">
+    <Fabricate suitablefabricators="fabricatorm" requiredtime="10">
+      <RequiredSkill identifier="electrical" level="35" />
+      <RequiredItem identifier="tin" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="lightcomponent" amount="2" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="tin" />
+      <Item identifier="aluminium" />
+      <Item identifier="fpgacircuit" />
+    </Deconstruct>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" hudpriority="20" depth="9">
+      <GuiFrame relativesize="0.15,0.15" anchor="BottomCenter" absoluteoffset="20,20" style="ItemUI" />
+      <Button text="Rotation 0">
+        <StatusEffect type="OnUse" targettype="This" rotation="0" setvalue="true" />
+      </Button>
+      <Button text="Rotation 90">
+        <StatusEffect type="OnUse" targettype="This" rotation="90" setvalue="true" />
+      </Button>
+      <Button text="Rotation 180">
+        <StatusEffect type="OnUse" targettype="This" rotation="180" setvalue="true" />
+      </Button>
+      <Button text="Rotation 270">
+        <StatusEffect type="OnUse" targettype="This" rotation="270" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <Body width="96" height="16" density="40" />
+    <Holdable selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="itemmsgdetachcrowbar" PickingTime="10.0" aimpos="65,-10" handle1="0,0" attachable="true" attachedbydefault="true" aimable="true">
+      <RequiredItem identifier="crowbar" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" setvalue="true" />
+    </Holdable>
+  </Item>
+  <Item name="" nameidentifier="lamp" identifier="lightfluorescentl02b" variantof="lightfluorescentl02">
+    <Fabricate suitablefabricators="fabricatorm" requiredtime="10">
+      <RequiredSkill identifier="electrical" level="35" />
+      <RequiredItem identifier="tin" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="lightcomponent" amount="2" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="tin" />
+      <Item identifier="aluminium" />
+      <Item identifier="fpgacircuit" />
+    </Deconstruct>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" hudpriority="20" depth="9">
+      <GuiFrame relativesize="0.15,0.15" anchor="BottomCenter" absoluteoffset="20,20" style="ItemUI" />
+      <Button text="Rotation 0">
+        <StatusEffect type="OnUse" targettype="This" rotation="0" setvalue="true" />
+      </Button>
+      <Button text="Rotation 90">
+        <StatusEffect type="OnUse" targettype="This" rotation="90" setvalue="true" />
+      </Button>
+      <Button text="Rotation 180">
+        <StatusEffect type="OnUse" targettype="This" rotation="180" setvalue="true" />
+      </Button>
+      <Button text="Rotation 270">
+        <StatusEffect type="OnUse" targettype="This" rotation="270" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <Body width="288" height="48" density="40" />
+    <Holdable selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="itemmsgdetachcrowbar" PickingTime="10.0" aimpos="65,-10" handle1="0,0" attachable="true" attachedbydefault="true" aimable="true">
+      <RequiredItem identifier="crowbar" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" setvalue="true" />
+    </Holdable>
+  </Item>
+</Items>

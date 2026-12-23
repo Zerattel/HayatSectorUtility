@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="ekgunnery_modularmissile_pump1" Tags="engine" subcategory="Ek_Definitive_Edition" category="Legacy" interactthroughwalls="true" Scale="0.5" interactdistance="10" spritecolor="1.0,1.0,1.0,1.0" focusonselected="false" linkable="false" invulnerabletodamage="true" hiddeningame="true">
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_rotationhelper.png" depth="0.8" sourcerect="64,288,64,32" />
+    <Pump canbeselected="true" maxflow="50" PowerConsumption="0.0" MinVoltage="0.0" IsOn="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.25,0.2" minsize="420,220" anchor="Center" style="ItemUI" />
+    </Pump>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="toggle" displayname="connection.togglestate" />
+      <input name="set_active" displayname="connection.setstate" />
+      <input name="set_speed" displayname="connection.setpumpingspeed" />
+      <input name="set_targetlevel" displayname="connection.settargetwaterlevel" />
+    </ConnectionPanel>
+  </Item>
+  <Item name="" identifier="ekgunnery_modularmissile_transducer1" Tags="command,camera,sonartransducer" subcategory="Ek_Definitive_Edition" category="Legacy" interactthroughwalls="true" Scale="0.5" interactdistance="10" spritecolor="1.0,1.0,1.0,1.0" focusonselected="true" offsetonselected="1100" linkable="false" invulnerabletodamage="true" hiddeningame="true">
+    <Sprite texture="%ModDir%/Ripoffs/EK-Dockyard/Assets/Items/Weapons/Images/ekgunnery_rotationhelper.png" depth="0.8" sourcerect="256,192,64,64" />
+    <SonarTransducer MinVoltage="0.5" PowerConsumption="100" canbeselected="true" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="control_in" displayname="connection.controlin" />
+      <output name="data_out" displayname="connection.sonardataout" fallbackdisplayname="connection.signalout" />
+    </ConnectionPanel>
+  </Item>
+</Items>

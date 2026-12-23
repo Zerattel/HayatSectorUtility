@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.industrialflashlight>Industrial Flashlight</entityname.industrialflashlight>
+  <entitydescription.industrialflashlight>The better option when it comes to lighting up your surroundings. Features 3 different light modes: Directional, Radial and Multi-Light.</entitydescription.industrialflashlight>
+  <entityname.engineoil>Engine Oil</entityname.engineoil>
+  <entitydescription.engineoil>Keeps your engine running smooth.</entitydescription.engineoil>
+  <entityname.fireaxe>Fire Axe</entityname.fireaxe>
+  <entitydescription.fireaxe>A perfect tool to quickly break down doors in case of ermegency.</entitydescription.fireaxe>
+  <entityname.co2grenade>CO2 Grenade</entityname.co2grenade>
+  <entitydescription.co2grenade>An efficient tool to quickly put out small fires and drastically reduce big fires by depleting all the oxygen from the room.</entitydescription.co2grenade>
+  <entityname.firefightersuit>Firefighter Suit</entityname.firefightersuit>
+  <entitydescription.firefightersuit>A must-wear for all firefighters. It fully protects your body from fires, but it requires regular repairs to do so.</entitydescription.firefightersuit>
+  <entityname.firefighterhelmet>Firefighter Helmet</entityname.firefighterhelmet>
+  <entitydescription.firefighterhelmet>A must-wear for all firefighters. It fully protects your head from fires, but it requires regular repairs to do so.</entitydescription.firefighterhelmet>
+  <entityname.firefightercabinet>Firefighter Cabinet</entityname.firefightercabinet>
+  <entitydescription.firefightercabinet>A cabinet built exclusively for firefighter equipment to keep things organized.</entitydescription.firefightercabinet>
+</infotexts>

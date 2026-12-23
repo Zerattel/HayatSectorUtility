@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <CigEaz name="Сигарета Эйзер" identifier="cigeaz" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" cargocontaineridentifier="loas_cigpack" Tags="smallitem,chem,medical,loas_ritem" description="Эйзер - дешёвые и самые распространённые сигареты. Их сильно облюбовали механики, помощники, и различные нелегалы" scale="0.25" impactsoundtag="impact_soft" isshootable="true" requireaimtouse="true">
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1" displayname="cheapcigar_text">
+      <RequiredItem identifier="20mark" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="1,3,104,14" origin="0.5,0.5" />
+    <Sprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="1,3,104,14" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="2,26,96,12" depth="0.6" maxcondition="99" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="2,49,79,12" depth="0.6" maxcondition="40" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="1,73,63,12" depth="0.6" maxcondition="10" />
+    <Body width="3" height="5" density="20" />
+    <Holdable slots="Any,RightHand" aimable="false" aimpos="30,14" handle1="0,-10" swingamount="0,0" swingspeed="0.5" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="-2.0">
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnUse" target="Character">
+        <Affliction identifier="psychosisresistance" amount="2" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="0.8" requiredmoney="25" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigEaz>
+  <Item name="Сигарета ''Good Fellow''" identifier="good_fellow_cig" description="Сигареты ''Good Fellow'' славятся своей крепкостью, в связи с тем что создаются они с применением так называемой ''глубинной травы'' - наркотического вещества, при вдыхании паров которого, вдыхающий может ощутить эффекты схожие с опъянением. Вопрос с легальностью этих сигарет в разных государствах может быть очень шатким." category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" cargocontaineridentifier="loas_cigpack" Tags="smallitem,chem,medical,loas_ritem" scale="0.25" impactsoundtag="impact_soft" isshootable="true" requireaimtouse="true">
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1">
+      <RequiredItem identifier="20mark" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%moddir%/Assets/Items/Misc/Good_Fellow.png" sourcerect="1,3,104,14" origin="0.5,0.5" />
+    <Sprite texture="%moddir%/Assets/Items/Misc/Good_Fellow.png" sourcerect="1,3,104,14" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Good_Fellow.png" sourcerect="2,26,96,12" depth="0.6" maxcondition="99" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Good_Fellow.png" sourcerect="2,49,79,12" depth="0.6" maxcondition="40" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Good_Fellow.png" sourcerect="1,73,63,12" depth="0.6" maxcondition="10" />
+    <Body width="3" height="5" density="20" />
+    <Holdable slots="Any,RightHand" aimable="false" aimpos="30,14" handle1="0,-10" swingamount="0,0" swingspeed="0.5" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="-2.0">
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnUse" target="Character">
+        <Affliction identifier="psychosisresistance" amount="6" />
+        <Affliction identifier="drunk" amount="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="0.8" requiredmoney="40" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </Item>
+  <CigEP name="Сигарета Пентагон Премиум" identifier="cigep" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" cargocontaineridentifier="loas_cigpack" Tags="smallitem,chem,medical,loas_ritem" description="Пентагон Премиум славятся своим приятным послевкусием и качеством. Очень популярны у инженеров и медиков." scale="0.25" impactsoundtag="impact_soft" isshootable="true" requireaimtouse="true">
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1" displayname="epcigar_text">
+      <RequiredItem identifier="20mark" amount="1" />
+      <RequiredItem identifier="5mark" amount="3" />
+    </Fabricate>
+    <InventoryIcon texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="128,2,102,12" origin="0.5,0.5" />
+    <Sprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="128,2,102,12" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="128,24,96,13" depth="0.6" maxcondition="99" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="128,47,79,13" depth="0.6" maxcondition="40" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="127,71,63,13" depth="0.6" maxcondition="10" />
+    <Body width="3" height="5" density="20" />
+    <Holdable slots="Any,RightHand" aimable="false" aimpos="30,14" handle1="0,-10" swingamount="0,0" swingspeed="0.5" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="-2.0">
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnUse" target="Character">
+        <Affliction identifier="psychosisresistance" amount="4" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="1" requiredmoney="45" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigEP>
+  <CigPC name="Премиум-Сигара" identifier="cigpc" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" cargocontaineridentifier="loas_cigcase" Tags="smallitem,chem,medical" description="Элитная Сигара, распространённая среди капитанов, богачей и прочих высших чинов" scale="0.25" impactsoundtag="impact_soft" isshootable="true" requireaimtouse="true">
+    <InventoryIcon texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="123,98,95,13" origin="0.5,0.5" />
+    <Sprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="123,98,95,13" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="122,120,95,14" depth="0.6" maxcondition="99" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="123,144,78,13" depth="0.6" maxcondition="40" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Recreationaldrugs.png" sourcerect="123,169,65,13" depth="0.6" maxcondition="10" />
+    <Body width="3" height="5" density="20" />
+    <Holdable slots="Any,RightHand" aimable="false" aimpos="30,14" handle1="0,-10" swingamount="0,0" swingspeed="0.5" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="-2.0">
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnUse" target="Character">
+        <Affliction identifier="psychosisresistance" amount="6" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Fabricate suitablefabricators="cafeteria" requiredtime="0.8" requiredmoney="220" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigPC>
+  <CigPack name="Пачка Сигарет" identifier="cigpack" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" Tags="smallitem,container" description="Говорят, если она есть в кармане - значит всё не так уж плохо" scale="0.155" impactsoundtag="impact_soft">
+    <Sprite texture="%moddir%/Assets/Items/Misc/Cigstorage.png" sourcerect="280,29,76,122" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Cigstorage.png" sourcerect="371,31,76,121" depth="0.6" maxcondition="0" />
+    <Body width="20" height="80" density="20" />
+    <Holdable slots="RightHand,LeftHand,Any" holdpos="0,0" handle1="0,0" aimpos="35,-10" />
+    <ItemContainer capacity="6" canbeselected="true" hideitems="true">
+      <Containable identifier="cigeaz" />
+      <Containable identifier="cigep" />
+      <Containable identifier="cigmar" />
+      <Containable identifier="cigeth" />
+      <Containable identifier="good_fellow_cig" />
+    </ItemContainer>
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1">
+      <RequiredItem identifier="5mark" />
+    </Fabricate>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="0.8" requiredmoney="12" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigPack>
+  <CigCase name="Пачка для сигар" identifier="cigcase" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" Tags="smallitem,container" description="Удобная пачка для сигар." scale="0.145" impactsoundtag="impact_soft">
+    <Sprite texture="%moddir%/Assets/Items/Misc/Cigstorage.png" sourcerect="25,21,122,136" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Cigstorage.png" sourcerect="152,28,105,130" depth="0.6" maxcondition="0" />
+    <Body width="20" height="80" density="20" />
+    <Holdable slots="RightHand,LeftHand,Any" holdpos="0,0" handle1="0,0" aimpos="35,-10" />
+    <ItemContainer capacity="6" canbeselected="true" hideitems="true">
+      <Containable identifier="cigpc,cigar,cigelec" />
+    </ItemContainer>
+    <Fabricate suitablefabricators="cafeteria" requiredtime="0.8" requiredmoney="120" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigCase>
+  <Item name="Пачка Премиум-Сигарет" identifier="cigpack_premium" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" Tags="smallitem,container" description="Говорят, если она есть в кармане - значит всё не так уж плохо. С этой то уж точно, эта ещё и качественно сделана, как и сигареты в ней" scale="0.155" impactsoundtag="impact_soft">
+    <Sprite texture="%moddir%/Assets/Items/Misc/Cigstorage2.png" sourcerect="280,29,76,122" depth="0.6" />
+    <BrokenSprite texture="%moddir%/Assets/Items/Misc/Cigstorage2.png" sourcerect="371,31,76,121" depth="0.6" maxcondition="0" />
+    <Body width="20" height="80" density="20" />
+    <Holdable slots="RightHand,LeftHand,Any" holdpos="0,0" handle1="0,0" aimpos="35,-10" />
+    <ItemContainer capacity="6" canbeselected="true" hideitems="true">
+      <Containable identifier="cigeaz" />
+      <Containable identifier="cigep" />
+      <Containable identifier="cigmar" />
+      <Containable identifier="cigeth" />
+      <Containable identifier="good_fellow_cig" />
+    </ItemContainer>
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1">
+      <RequiredItem identifier="10mark" />
+    </Fabricate>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="0.8" requiredmoney="25" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </Item>
+  <CigPack name="Пачка Сигарет ''Good Fellow''" identifier="good_fellow_pack" category="Medical,Material" subcategory="ZHFU Хрючево и выпивка" Tags="smallitem,container" description="Говорят, если она есть в кармане - значит всё не так уж плохо" scale="0.155" impactsoundtag="impact_soft">
+    <Sprite texture="%moddir%/Assets/Items/Misc/Good_fellow_pack.png" sourcerect="0,0,84,129" depth="0.6" />
+    <Body width="20" height="80" density="20" />
+    <Holdable slots="RightHand,LeftHand,Any" holdpos="0,0" handle1="0,0" aimpos="35,-10" />
+    <ItemContainer capacity="6" canbeselected="true" hideitems="true">
+      <Containable identifier="cigeaz" />
+      <Containable identifier="cigep" />
+      <Containable identifier="cigmar" />
+      <Containable identifier="cigeth" />
+      <Containable identifier="good_fellow_cig" />
+    </ItemContainer>
+    <Fabricate suitablefabricators="vendfabr" requiredtime="1" requiresrecipe="false" amount="1">
+      <RequiredItem identifier="20mark" />
+    </Fabricate>
+    <Fabricate suitablefabricators="vendingmachinedrinks,vendingmachinefood" requiredtime="0.8" requiredmoney="20" fabricationlimitmin="1" fabricationlimitmax="12" />
+  </CigPack>
+</Items>

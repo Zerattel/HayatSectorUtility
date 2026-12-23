@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="HMP-MPA-«Сатори»" identifier="satoryhealthscanner" scale="0.5" category="Misc" subcategory="ZHFU Лорные безделушки" tags="smallitem" cargocontaineridentifier="metalcrate" description="Медицинский Аугментор Восприятия (Medical Perception Augmentor) «Сатори». Компактные, но довольно увесистые очки оборудованы целым рядом разнообразных средств медицинской диагностики. Спектр разнообразных сенсоров и датчиков настолько широк, что позволяет узнать практически всё о организме стоящем перед вами в пределах пяти метров." impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="medcab" amount="1" spawnprobability="0.5" notcampaign="true" />
+    <Deconstruct time="20">
+      <Item identifier="copper" />
+      <Item identifier="plastic" amount="2" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredSkill identifier="medical" level="50" />
+      <RequiredItem identifier="fpgacircuit" />
+      <RequiredItem identifier="plastic" />
+    </Fabricate>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="704,256,64,64" origin="0.5,0.5" />
+    <Sprite name="Health Scanner" texture="Content/Items/Jobgear/headgears.png" sourcerect="115,349,75,26" depth="0.6" origin="0.5,0.5" />
+    <Body width="70" height="24" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect">
+      <sprite name="Health Scanner Wearable" texture="Content/Items/Jobgear/headgears.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" sourcerect="115,349,75,26" origin="0.55,0.85" />
+    </Wearable>
+    <StatusHUD drawhudwhenequipped="true" />
+  </Item>
+</Items>

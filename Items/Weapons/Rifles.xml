@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="OASAR-16 «Стрекоза»" identifier="HFSAR" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="metalcrate" tags="mediumitem,OAR,weapon,gun,gunsmith,mountableweapon" Scale="0.25" impactsoundtag="impact_metal_light" description="Полуавтоматическая штурмовая винтовка Ippressing Armaments «Стрекоза» это первый прототип массового гибридного оружия использующего как энергию порохового газа так и энергию разгонных рельс придающих дополнительной скорости снаряду. Довольно удачная попытка Noble Fleet воссоздать легендарную штурмовую винтовку Коалиции.">
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" sourcerect="539,5,103,103" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" sourcerect="17,53,394,152" depth="0.55" origin="0.5,0.5" />
+    <Body width="220" height="50" density="70" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="45,-20" aimpos="57,-5" handle1="-20,-15" handle2="26,10" holdangle="-30">
+    </Holdable>
+    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="HFSAR" texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="17,53,394,152" limb="Torso" scale="0.25" origin="0.5,0.8" />
+    </Wearable>
+    <RangedWeapon holdtrigger="false" reload="0.25" barrelpos="140,31" spread="0" unskilledspread="10" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.12">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflashguardianlaser" AngleMax="360" ScaleMultiplier="1,1" ParticlesPerSecond="1" ColorMultiplier="255,255,255,255" />
+      <ParticleEmitter particle="GlowDot" scalemin="0.5" scalemax="0.5" particleamount="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" colormultiplier="255,0,0,255" />
+      <Sound file="%ModDir%/Assets/Items/Weapons/Shared/HFAR.ogg" type="OnUse" range="3000" volume="2.0" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained">
+        <Use />
+      </StatusEffect>
+      <RequiredItems items="O-ARM-6" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredItem items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      <RequiredItem items="noblegastank" type="Contained" msg="Требуется бак с благородным газом" />
+      <RequiredSkill identifier="weapons" level="20" />
+      <StatusEffect type="OnUse" target="Contained" targetslot="2" Condition="-1" disabledeltatime="true">
+        <RequiredItem items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained" targetslot="3" Condition="-1" disabledeltatime="true">
+        <RequiredItem items="noblegastank" type="Contained" msg="Нужен баллон с благородным газом" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" itempos="-60,-12" containedspritedepth="0.56" containedstateindicatorslot="0" containedstateindicatorstyle="bullet">
+      <Containable items="O-ARM-6" />
+      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="flashlight" hide="false" itempos="30,0" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+        <Containable items="mobilebattery" hide="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="3" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+        <Containable items="noblegastank" hide="true" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="titaniumaluminiumalloy" amount="2" />
+      <Item identifier="carbon" />
+      <Item identifier="thorium" />
+    </Fabricate>
+  </Item>
+  <Item name="OLAR-L-72 «Алларэль»" identifier="HFAR-L" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" cargocontaineridentifier="metalcrate" tags="mediumitem,OAR,weapon,mountableweapon,gun,gunsmith" Scale="0.25" impactsoundtag="impact_metal_light" description="Автоматическая облегченная штурмовая винтовка Ippressing Armaments «Алларэль». Отличается от пехотной версии только автоматическим режимом огня, большей скорострельностью, меньшей точностью, но самое главное это лёгкость и компактность облегчённой версии.">
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <InventoryIcon texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" sourcerect="426,9,99,99" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" sourcerect="10,235,358,144" depth="0.55" origin="0.5,0.5" />
+    <Body width="180" height="50" density="60" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="45,-20" aimpos="57,-5" handle1="-30,-19" handle2="26,5" holdangle="-30" />
+    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="HFAR-L" texture="%ModDir%/Assets/Items/Weapons/Shared/HFGuns.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="10,235,358,144" limb="Torso" scale="0.25" origin="0.5,0.8" />
+    </Wearable>
+    <RangedWeapon reload="0.15" weapondamagemodifier="0.8" holdtrigger="true" barrelpos="140,33" spread="7" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflashguardianlaser" AngleMax="360" ScaleMultiplier="1,1" ParticlesPerSecond="1" ColorMultiplier="255,255,255,255" />
+      <ParticleEmitter particle="GlowDot" scalemin="0.5" scalemax="0.5" particleamount="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" colormultiplier="255,0,0,255" />
+      <Sound file="%ModDir%/Assets/Items/Weapons/Shared/HFAR.ogg" type="OnUse" range="3000" volume="2.0" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained">
+        <Use />
+      </StatusEffect>
+      <RequiredItems items="O-ARM-6" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredItem items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      <RequiredItem items="noblegastank" type="Contained" msg="Требуется бак с благородным газом" />
+      <RequiredSkill identifier="weapons" level="20" />
+      <StatusEffect type="OnUse" target="Contained" targetslot="2" Condition="-1" disabledeltatime="true">
+        <RequiredItem items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained" targetslot="3" Condition="-1" disabledeltatime="true">
+        <RequiredItem items="noblegastank" type="Contained" msg="Нужен баллон с благородным газом" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" itempos="-60,-12" containedspritedepth="0.56" containedstateindicatorslot="0" containedstateindicatorstyle="bullet">
+      <Containable items="O-ARM-6" />
+      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="flashlight" hide="false" itempos="30,0" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+        <Containable items="mobilebattery" hide="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="3" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+        <Containable items="noblegastank" hide="true" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget slotindex="3" sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <Item identifier="titaniumaluminiumalloy" amount="3" />
+      <Item identifier="rubber" />
+      <Item identifier="carbon" />
+      <Item identifier="thorium" />
+    </Fabricate>
+  </Item>
+  <Item name="Магазин тип O-ARM-6 Гибридный" description="Это наверное самый замороченный патрон, который вы встретите. Для его производства нужна высочайшая точность, а потому фабрикатору нужно много времени для изготовления. Используется в винтовках OAR и OLAR под магазин O-ARM-6" identifier="OARMag" maxstacksize="8" maxstacksizecharacterinventory="2" scale="0.5" category="Weapon" subcategory="ZHFU Пушки и другие школьные принадлежности" allowasextracargo="true" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,O-ARM-6" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="OAR" minamount="1" maxamount="1" spawnprobability="1" />
+    <PreferredContainer primary="armcab" secondary="secarmcab" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="40">
+      <RequiredSkill identifier="weapons" level="40" />
+      <RequiredItem identifier="magnesium" />
+      <RequiredItem tag="advmunition_tip" description="fabricationdescription.advmunition_tip" />
+      <RequiredItem tag="advmunition_core" description="fabricationdescription.advmunition_core" />
+      <RequiredItem tag="advmunition_jacket" description="fabricationdescription.advmunition_jacket" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="30" displayname="recycleitem">
+      <RequiredSkill identifier="weapons" level="40" />
+      <RequiredItem identifier="magnesium" />
+      <RequiredItem tag="advmunition_tip" description="fabricationdescription.advmunition_tip" />
+      <RequiredItem tag="advmunition_core" description="fabricationdescription.advmunition_core" />
+      <RequiredItem tag="advmunition_jacket" description="fabricationdescription.advmunition_jacket" />
+      <RequiredItem identifier="OARMag" mincondition="0.0" maxcondition="0.1" usecondition="false" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Items/Shared/EKInventoryIcons.png" sourcerect="520,255,46,63" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Items/Shared/EKInventoryIcons.png" sourcerect="520,255,46,63" depth="0.55" origin="0.5,0.5" />
+    <Body width="28" height="40" density="25" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="OARRound" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="OARRound" />
+      <StatusEffect type="OnUse" target="This" condition="-5.0" disabledeltatime="true">
+        <SpawnItem identifiers="OARRound" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+  </Item>
+  <Item name="OARRound" identifier="OARROund" category="Weapon" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,riflemanbonus,OARRound" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="896,960,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="195,282,17,6" depth="0.55" origin="0.5,0.5" />
+    <Body width="40" height="14" density="30" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <Attack structuredamage="6" targetforce="7.5" itemdamage="6" severlimbsprobability="0.2" penetration="0.2">
+        <Affliction identifier="gunshotwound" strength="20" />
+        <Affliction identifier="bleeding" strength="8" />
+        <Affliction identifier="stun" strength="0.25" />
+        <Affliction identifier="stun" strength="0.5" probability="0.2" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This">
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" selectionmode="Random" range="50000" />
+        <Explosion range="15" structuredamage="5" itemdamage="5" force="20.0" severlimbsprobability="0.1">
+          <Affliction identifier="explosiondamage" strength="5" />
+          <Affliction identifier="stun" strength="0.15" />
+          <Affliction identifier="burn" strength="10" />
+        </Explosion>
+      </StatusEffect>
+    </Projectile>
+  </Item>
+</Items>

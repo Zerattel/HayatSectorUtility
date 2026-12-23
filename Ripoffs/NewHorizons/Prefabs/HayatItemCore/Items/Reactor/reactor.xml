@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Дизельный генератор (Малый)" identifier="generatordiesel_small" tags="generator,dieselgenerator" type="Reactor" scale="0.5" linkable="true" category="Machine" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+    <trigger x="48" y="-32" width="256" height="224" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/generator_diesel_medium.png" sourcerect="0,704,352,288" origin="0.5,0.45" depth="0.8" />
+    <UpgradePreviewSprite scale="3.0" texture="Content/UI/WeaponUI.png" sourcerect="0,960,64,64" origin="0.5,0.45" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/generator_diesel_medium.png" sourcerect="352,704,352,288" depth="0.8" origin="0.5,0.45" maxcondition="90" mincondition="60" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/generator_diesel_medium.png" sourcerect="352,704,352,288" depth="0.8" origin="0.5,0.45" maxcondition="60" />
+    <BrokenSprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/generator_diesel_medium.png" sourcerect="704,704,352,288" depth="0.8" origin="0.5,0.45" maxcondition="1" />
+    <aitarget sightrange="500" soundrange="5000" />
+    <Reactor canbeselected="true" firedelay="20" meltdowndelay="60" maxpoweroutput="3000" fuelconsumptionrate="0.2" vulnerabletoemp="false" msg="ItemMsgInteractSelect">
+      <StatusEffect type="InWater" target="This" condition="-2">
+        <Conditional temperature="gt 2" />
+      </StatusEffect>
+      <GuiFrame relativesize="0.5,0.45" minsize="700,350" maxsize="2688,1166" anchor="Center" relativeoffset="0.1,0" style="ItemUI" />
+      <GraphLine texture="Content/Items/Reactor/graphLine.png">
+        <Sprite name="ReactorGraphLine" texture="Content/Items/Reactor/graphLine.png" sourcerect="0,0,32,32" />
+      </GraphLine>
+      <FissionRateMeter>
+        <Sprite name="FissionRateMeter" texture="Content/Items/Reactor/reactor.png" sourcerect="544,770,441,240" origin="0.5,1" />
+      </FissionRateMeter>
+      <TurbineOutputMeter>
+        <Sprite name="TurbineOutputMeter" texture="Content/Items/Reactor/reactor.png" sourcerect="544,770,441,240" origin="0.5,1" />
+      </TurbineOutputMeter>
+      <MeterPointer>
+        <Sprite name="MeterPointer" texture="Content/UI/UIAtlasDevices.png" sourcerect="938,846,31,167 " origin="0.5,0.9" />
+      </MeterPointer>
+      <SectorSprite>
+        <Sprite name="SectorSprite" texture="Content/UI/UIAtlasDevices.png" sourcerect="769,326,238,455" origin="0.95,0.5" />
+      </SectorSprite>
+      <TempMeterFrame>
+        <Sprite name="TempMeterFrame" texture="Content/UI/UIAtlasDevices.png" sourcerect="92,517,59,265" origin="0,0" size="0.5,1" />
+      </TempMeterFrame>
+      <TempMeterBar>
+        <Sprite name="TempMeterBar" texture="Content/UI/UIAtlasDevices.png" sourcerect="270,414,106,47" origin="0.5,0" />
+      </TempMeterBar>
+      <TempRangeIndicator>
+        <Sprite name="TempRangeIndicator" texture="Content/UI/UIAtlasDevices.png" sourcerect="31,614,52,25" origin="0.5,0.5" size="0.6,0.6" />
+      </TempRangeIndicator>
+      <RequiredSkill identifier="mechanical" level="50" />
+      <sound file="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/generator_diesel_small_mono.ogg" type="OnActive" range="750.0" volumeproperty="FissionRate" volume="0.02" loop="true" />
+      <StatusEffect type="OnBroken" target="This" FissionRate="0.0" disabledeltatime="true">
+        <sound file="Content/Items/Weapons/ExplosionLarge2.ogg" range="8000" selectionmode="All" />
+        <sound file="Content/Items/Weapons/ExplosionDebris5.ogg" range="8000" />
+        <Explosion range="300.0" ballastfloradamage="110" structuredamage="5" itemdamage="140" stun="2" force="15.0" severlimbsprobability="0.6">
+          <Affliction identifier="burn" strength="75" />
+          <Affliction identifier="explosiondamage" strength="20" />
+          <Affliction identifier="lacerations" strength="8" />
+        </Explosion>
+        <Fire size="150" />
+      </StatusEffect>
+    </Reactor>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.3,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" stun="0" force="5.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="5" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <output name="power_out" displayname="connection.powerout" />
+      <output name="temperature_out" displayname="connection.temperatureout" />
+      <input name="shutdown" displayname="connection.shutdown" />
+      <output name="meltdown_warning" displayname="connection.meltdownwarning">
+        <StatusEffect type="OnUse" target="This">
+          <ParticleEmitter particle="smoke" particleburstamount="3" particleburstinterval="0.5" particlespersecond="2" scalemin="1" scalemax="2.5" anglemin="0" anglemax="359" velocitymin="-50" velocitymax="50" mincondition="15.0" maxcondition="50.0" />
+          <ParticleEmitter particle="swirlysmoke" particlespersecond="3" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+          <sound file="Content/Items/Engine/EngineBroken.ogg" type="OnUse" range="2250.0" loop="true" volume="1.0" />
+        </StatusEffect>
+      </output>
+      <input name="set_fissionrate" displayname="connection.setfissionrate" />
+      <input name="set_turbineoutput" displayname="connection.setturbineoutput" />
+      <output name="power_value_out" displayname="connection.powervalueout" />
+      <output name="load_value_out" displayname="connection.loadvalueout" />
+      <output name="fuel_out" displayname="connection.availablefuelout" />
+      <output name="condition_out" displayname="connection.conditionout" />
+      <output name="fuel_percentage_left" displayname="connection.fuelpercentageout" />
+    </ConnectionPanel>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hudpos="0.5,0.15" slotsperrow="1" uilabel="FuelRods">
+      <Containable items="generatorfuel">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="100.0" disabledeltatime="true" />
+      </Containable>
+    </ItemContainer>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="0.125" mindeteriorationdelay="120" maxdeteriorationdelay="720" MinDeteriorationCondition="10" minsabotagecondition="10" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="15" msg="ItemMsgRepairWrench" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,216" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="mechanical" level="55" />
+      <RequiredItem items="wrench" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particleburstamount="2" particleburstinterval="2.0" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemin="0" anglemax="359" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="smoke" particleburstamount="3" particleburstinterval="0.5" particlespersecond="2" scalemin="1" scalemax="2.5" anglemin="0" anglemax="359" velocitymin="-50" velocitymax="50" mincondition="15.0" maxcondition="50.0" />
+      <ParticleEmitter particle="heavysmoke" particleburstinterval="0.25" particlespersecond="2" scalemin="2.5" scalemax="5.0" mincondition="0.0" maxcondition="15.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand">
+        <Sound file="Content/Items/MechanicalRepairFail.ogg" range="1000" />
+        <Affliction identifier="lacerations" strength="5" />
+        <Affliction identifier="stun" strength="5" />
+      </StatusEffect>
+    </Repairable>
+  </Item>
+  <Item name="Дизельное биотопливо" identifier="generatorfuel" Tags="mediumitem,generatorfuel,reactorfuel" cargocontaineridentifier="metalcrate" scale="0.5" description="Hydrocarbon-based fuel used by diesel generators." maxstacksize="4">
+    <PreferredContainer primary="ek_dieselgenerator" minamount="1" maxamount="1" spawnprobability="1" />
+    <Price baseprice="120">
+      <Price storeidentifier="merchantmine" multiplier="1.1" minavailable="2" />
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="3" />
+      <Price storeidentifier="merchantcity" multiplier="1" minavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="0.9" minavailable="8" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.1" sold="false" />
+      <Price storeidentifier="merchantengineering" multiplier="1.25" minavailable="4" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15">
+      <RequiredSkill identifier="mechanical" level="50" />
+      <RequiredItem identifier="aluminium" />
+      <RequiredItem identifier="organicfiber" />
+      <RequiredItem identifier="ethanol" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="10">
+      <RequiredSkill identifier="medical" level="15" />
+      <RequiredItem identifier="organicfiber" />
+      <RequiredItem identifier="ethanol" />
+      <RequiredItem identifier="ekdockyard_generatorfuel" mincondition="0.0" maxcondition="0.1" usecondition="false" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/fuel_items.png" sourcerect="96,0,64,64" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ripoffs/NewHorizons/Assets/HayatItemCore/Items/Reactor/fuel_items.png" depth="0.55" sourcerect="0,0,88,128" />
+    <Body width="72" height="116" density="9" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="10,-75" handle1="-3,47" aimable="false" msg="ItemMsgPickUpSelect" canBeCombined="true" removeOnCombined="true">
+      <StatusEffect type="OnFire" target="This" Condition="-100.0" disabledeltatime="true" delay="3" stackable="false" checkconditionalalways="true">
+        <Conditional HasStatusTag="onfire" />
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="5000" selectionmode="All" />
+        <sound file="Content/Items/Weapons/ExplosionDebris3.ogg" range="5000" />
+        <Fire size="200" />
+        <Explosion range="250.0" structuredamage="15" force="3.0">
+          <Affliction identifier="burn" strength="15" />
+          <Affliction identifier="stun" strength="5" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true" delay="0.5" stackable="false">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <Quality>
+      <QualityStat stattype="Condition" value="0.2" />
+    </Quality>
+  </Item>
+</Items>

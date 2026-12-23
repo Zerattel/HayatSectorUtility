@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Override>
+    <Item name="ZHFU Искусство 1" identifier="op_painting1" width="150" height="117" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+      <sprite texture="%ModDir%/Assets/Map/Outposts/HolyAssets.png" sourcerect="749,510,150,117" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+    </Item>
+    <Item name="ZHFU Искусство 1" identifier="op_painting2" nameidentifier="op_painting1" width="137" height="176" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+      <sprite texture="%ModDir%/Assets/Map/Outposts/HolyAssets.png" sourcerect="612,519,137,176" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+    </Item>
+  </Override>
+  <Item name="Чертёж Дреккавака" identifier="Blueprint_Drekavac" nameidentifier="Blueprint_Drekavac" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/Blueprints.png" sourcerect="379,154,376,151" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="Страринная фреска времён Фафнира" identifier="op_cuteraptor.png" nameidentifier="Raptor_orgy_reference" width="326" height="165" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/HolySigns.png" sourcerect="2,2,326,165" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+    <LightComponent range="70" lightcolor="213,213,185,120" flicker="0.3" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" />
+  </Item>
+  <Item name="ZHFU Декаль 1 «Формулы»" identifier="hfg1" nameidentifier="hggrafiti1" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="0,0,242,179" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 2 «Формулы»" identifier="hfg2" nameidentifier="hggrafiti2" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="0,179,242,103" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 3 «Формулы»" identifier="hfg3" nameidentifier="hggrafiti3" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="0,282,253,195" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 4 «Формулы»" identifier="hfg4" nameidentifier="hggrafiti4" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="250,54,182,71" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 5 «Весёлый роджер»" identifier="hfg5" nameidentifier="hggrafiti5" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="251,361,155,140" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 6 «Весёлый роджер»" identifier="hfg6" nameidentifier="hggrafiti6" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="408,361,185,139" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 7 «Зубки»" identifier="hfg7" nameidentifier="hggrafiti7" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="596,383,196,106" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 8 «Глазки»" identifier="hfg8" nameidentifier="hggrafiti8" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="795,383,182,106" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+  <Item name="ZHFU Декаль 9 «Оккультная фреска Флота»" identifier="hfg9" nameidentifier="hggrafiti9" width="376" height="151" scale="0.5" noninteractable="true" category="Decorative" subcategory="ZHFU Декор и Декали">
+    <sprite texture="%ModDir%/Assets/Map/Outposts/hfg.png" sourcerect="571,28,350,191" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+  </Item>
+</Items>

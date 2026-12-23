@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Randomevents>
+	<EventPrefabs> 
+		<ScriptedEvent identifier="Zirnitraspawn">
+		<TagAction criteria="player" tag="player" _npos="-210.8241,-82.49637" />
+		<SpawnAction npcsetidentifier="drekavac" npcidentifier="Zirnitra" targettag="CuteDrone" spawnlocation="MainSub" spawnpointtag="Zirnitraspawn" team="1" offset="0" _npos="600,0" lootingisstealing="false" />
+		</ScriptedEvent>
+	</EventPrefabs>
+	
+  <EventPrefabs>
+    <ScriptedEvent identifier="spawnhamd">
+      <SpawnAction TargetTag="CuteDrone" npcsetidentifier="drekavac" npcidentifier="HAMD32_Placeholder" spawnpointtag="spawnhamd" team="Team1" LootingIsStealing="false" />
+      <NPCChangeTeamAction npctag="CuteDrone" teamid="Team1" addtocrew="true" />
+    </ScriptedEvent>
+  </EventPrefabs>
+</Randomevents>
