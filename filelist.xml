@@ -33,9 +33,6 @@
   <Character file="%ModDir%/Characters/Zirnitra_creature/Zirnitra_creature.xml" />
   <Particles file="%ModDir%/Effects/ParticlePrefabs.xml" />
   <Character file="%ModDir%/Characters/Clemantissoldier01/Clemantissoldier01.xml" />
-  <Factions file="%ModDir%/Map/Factions.xml" />
-  <OutpostConfig file="%ModDir%/Map/Outposts/GenerationParameters.xml" />
-  <OutpostModule file="%ModDir%/Map/Outposts/Modules/HFModule.sub" />
   <Talents file="%ModDir%/Characters/Talents/Talents.xml" />
   <Sounds file="%ModDir%/Effects/Audio/FuelRefillSounds.xml" />
   <Text file="%ModDir%/Localization/RefuelingEnglish.xml" />

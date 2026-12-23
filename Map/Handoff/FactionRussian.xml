@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Russian">
+  <faction.noblefleet>Noble Fleet</faction.noblefleet>
+  <faction.noblefleet.description>ЧВК Noble Fleet, Нобелевской Коалиции хоть и напрямую не воюют с Клемантийскими силами на этой луне, однако регулярно проводит диверсии и оснащает высокотехнологичными кораблями капперов для противодействия коммунистическому режиму Клемантиса и освобождения его коллоний в Дун-аре</faction.noblefleet.description>
+  <faction.noblefleet.shortdescription>ЧВК Noble Fleet, Нобелевской Коалиции. Проводит диверсии и вооружает капперов для противостояния Клемантийскому коммунистическому режиму.</faction.noblefleet.shortdescription>
+  <faction.dunar>Дун-ар</faction.dunar>
+  <faction.dunar.description>Дун-ар, коллония коммунистической сверхдержавы Клемантис. Вместе строят путь к светлому коммунистическому будущему трупами погибших в психоцитовых шахтах.</faction.dunar.description>
+  <faction.dunar.shortdescription>Дун-ар, коллония коммунистической сверхдержавы Клемантис. Вместе строят путь к светлому коммунистическому будущему трупами погибших в психоцитовых шахтах.</faction.dunar.shortdescription>
+  <npctitle.hireableadmiral>Адмирал флота NF</npctitle.hireableadmiral>
+  <npctitle.hireablehfengineer>Верховный инженер NF</npctitle.hireablehfengineer>
+  <npctitle.hireablexenogenetic>Ксеногенетик NF</npctitle.hireablexenogenetic>
+  <npctitle.hireabledunarminer>Дун-арский чернорабочий</npctitle.hireabledunarminer>
+  <npctitle.hireablesupplychief>Дун-арский начальник</npctitle.hireablesupplychief>
+  <npctitle.outpostmanagernoblefleet>Управляющий аванпоста</npctitle.outpostmanagernoblefleet>
+  <npctitle.outpostmanagerdunar>Управляющий аванпоста</npctitle.outpostmanagerdunar>
+  <override>
+    <faction.coalition>Хельская Коалиция</faction.coalition>
+    <faction.coalition.description>Хельская Коалиция является оккупационной администрацией, борящейся за идею независимого Хеля. Рождение Хельской Коалиции стало возможным из-за вклада Нобелевских ЧВК в снижение влияния Клемантиса на Дун-Ар </faction.coalition.description>
+    <faction.coalition.shortdescription>Хельская Коалиция является оккупационной администрацией, борящейся за идею независимого Хеля.</faction.coalition.shortdescription>
+    <faction.separatists>Клан Кирма</faction.separatists>
+    <faction.separatists.description>Целью пиратов из Клана не выступают религиозные или политические интересы. Каждым движет лишь романтика жизни настоящего пирата и жажда наживы. Единственным неоспоримым законом их общества является культ силы. </faction.separatists.description>
+    <faction.separatists.shortdescription>Целью пиратов из Клана не выступают религиозные или политические интересы. Каждым движет лишь романтика жизни настоящего пирата и жажда наживы.</faction.separatists.shortdescription>
+  </override>
+</infotexts>

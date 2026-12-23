@@ -1,135 +1,62 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- 
-speakertags="" fearful professional tough rude fearful joker brokenenglish professional laid-back crazy
-
-flags="" DrunkMedium DrunkHigh Psychosis GunshotWound BiteWound Casual InRadiation PsychosisSelf SubmarineDeep Bloodloss
-OpiateWithdrawalLow OpiateWithdrawalMedium OpiateWithdrawalHigh Initial EnterOutpost EndLevel Underwater Outside / Inside
-OutpostNPC OutpostNPC{Faction} Bandit Hostage escort 
-
-allowedjobs="" HFAdmiral Drone xenogenetic engineer mechanic captain securityofficer medicaldoctor assistant
- -->
+<?xml version='1.0' encoding='utf-8'?>
 <Conversations identifier="droneconversations" nowhitespace="False" Language="Russian">
-
-	<Conversation line="Ты слышал, что эта шайка Камала снова пришвартовалась?" speaker="0" flags="OutpostNPCdunar" >
-        <Conversation line="Ох, не просто слышал. Они уже успели обчистить половину склада, и, клянусь, один из них спер у меня сигарету прямо со рта!!!" speaker="1" >
-        	<Conversation line="Ты, наверное, про того механика... Как его там? Сальвати?" speaker="0" >
-        		<Conversation line="Точно! Этот мастер-ворюга! Говорят, в прошлый раз он умудрился открутить дверь с направляющих и продать её как запчасти. Даже не спрашивай как." speaker="1" >
-    				<Conversation line="А этот их врач, Азазель... Слышал, что он делает?" speaker="0" >
-        				<Conversation line="Говорят, что он ворует органы у пациентов прямо во время рукопожатия! Представь: пришёл, пожал руку вроде как милому мужчине, а уходишь без почки. И всё это дело прикрывают, конечно." speaker="1" >
-        					<Conversation line="Они просто капиталисты. Для них это нормально — украсть у кого-то последний шанс на жизнь и потом продать его на чёрном рынке." speaker="0" >
-    							<Conversation line="Знаешь, для них это вроде как обычное дело." speaker="0" >
-        							<Conversation line="Ну конечно! Они так привыкли красть всё, что не прибито к полу, что для них это просто бизнес." speaker="1" >
-        								<Conversation line="Не скажи. Если это будет прибито к полу, то они это сопрут вместе с полом. Проклятые капиталисты! Они же в это искренне верят — что мир принадлежит тому, кто достаточно нагл, чтобы его украсть." speaker="0" >
-        									<Conversation line="Их это не удивляет. Я вот слышал, что в их кодексе чести есть правило: если не смог украсть что-то за время стоянки на нащих Дун-Арских станциях, ты вообще не стоил этой миссии." speaker="1" >
-        										<Conversation line="Кванта с его командой вообще на станциях прозвали 'летучими крысами'. Прилетели, всё обглодали и исчезли, пока ты глаза протираешь." speaker="0" >
-    												<Conversation line="А помнишь, как они стащили целый модуль со станции, и никто даже не заметил?" speaker="1" >
-        												<Conversation line="Говорят, они умудрились вывести его под прикрытием проверки безопасности. Капитан Камал, естественно, всё спланировал, как в фильмах про великих мошенников." speaker="0" >
-        													<Conversation line="О да, Камал — уёбок возомнивший себя Оушеном. Только вот вместо казино он обчищает наши станции." speaker="1" >
-        														<Conversation line="Знаешь, если они так будут продолжать, то придётся запретить этим 'летучим пидорам' вообще заходить к нам. Пускай крутятся где-то у капиталистов, там им и место. Стоп, а где мои штаны?" speaker="0" />
-															</Conversation>
-														</Conversation>
-													</Conversation>
-												</Conversation>
-											</Conversation>
-										</Conversation>
-									</Conversation>
-								</Conversation>
-							</Conversation>
-						</Conversation>
-					</Conversation>
-				</Conversation>
-			</Conversation>
-		</Conversation>
+  <Conversation line="Провожу диагностику..." speaker="0" allowedjobs="drone" flags="BiteWound">
+    <Conversation line="На корпусе замечены множественные повреждения, полученные в следствии укусов. Нужен ремонт." speaker="0" allowedjobs="drone" flags="BiteWound" />
+  </Conversation>
+  <Conversation line="Провожу диагностику..." speaker="0" allowedjobs="drone" flags="GunshotWound">
+    <Conversation line="На корпусе замечены множественные повреждения, полученные в следствии выстрелов. Нужен ремонт." speaker="0" allowedjobs="drone" flags="BiteWound" />
+  </Conversation>
+  <Conversation line="Мы весьма глубоко" speaker="0" allowedjobs="drone" flags="SubmarineDeep">
+    <Conversation line="Органическим формам жизни рекомендуется избегать прогулок наружу без глубоководного скафандра." speaker="0" allowedjobs="drone" />
+  </Conversation>
+  <Conversation line="Чёрт, эта тварь меня покусала!" speaker="0" allowedjobs="HFAdmiral, Captain" flags="BiteWound">
+    <Conversation line="Ты же не обо мне?" speaker="1" allowedjobs="drone">
+      <Conversation line="Что?" speaker="2" />
     </Conversation>
-
-	<Conversation line="Чёрт, что это за вафельница-переросток на станции? Как это сюда пропустили!?" flags="OutpostNPC" speaker="0" >
-		<Conversation line="Можно я утоплю его в гальюне?" speaker="1" allowedjobs="drone" />
-	</Conversation>
-
-	<Conversation line="Снова эти приплыли... Почему мы вообще этих поборников капитализма принимаем?" flags="OutpostNPCdunar" speaker="0" />
-
-	<Conversation line="Добро пожаловать на територию Дун-Ара. Да благословит вас священный Эвир!" flags="OutpostNPCdunar" speaker="0" />
-
-	<Conversation line="Ничего. Ещё шесть трудочасов и мне дадут паёк... Ради высшего блага." flags="OutpostNPCdunar" speaker="0" />
-
-	<Conversation line="Чертовы психоцитовые шахты. То, что иногда там происходит с рудокопами — хуже смерти." flags="OutpostNPCdunar" speaker="0" />
-
-	<Conversation line="Дрбро пожаловать на станцию Noble Fleet! Надеюсь вы что-нибудь купите или продадите." flags="OutpostNPCnoblefleet" speaker="0" />
-
-	<Conversation line="Покупайте медовуху «Святой Мёд» — священный нектар прямиком с созвездия Тессеракта!" flags="OutpostNPCnoblefleet" speaker="0" />
-
-	<Conversation line="Ооо, заплыли новенькие. Сколько зверян утопили, моряки?" flags="OutpostNPCnoblefleet" speaker="0" />
-
-	<Conversation line="Добро пожаловать на територию Дун-Ара. Да благословит вас священный Эвир!" flags="OutpostNPCdunar" speaker="0" />
-	
-	<Conversation line="Провожу диагностику..." speaker="0" allowedjobs="drone" flags="BiteWound" >
-		<Conversation line="На корпусе замечены множественные повреждения, полученные в следствии укусов. Нужен ремонт." speaker="0" allowedjobs="drone" flags="BiteWound" />
-	</Conversation>
-
-	<Conversation line="Провожу диагностику..." speaker="0" allowedjobs="drone" flags="GunshotWound" >
-		<Conversation line="На корпусе замечены множественные повреждения, полученные в следствии выстрелов. Нужен ремонт." speaker="0" allowedjobs="drone" flags="BiteWound" />
-	</Conversation>
-
-	<Conversation line="Мы весьма глубоко" speaker="0" allowedjobs="drone" flags="SubmarineDeep" >
-		<Conversation line="Органическим формам жизни рекомендуется избегать прогулок наружу без глубоководного скафандра." speaker="0" allowedjobs="drone" />
-	</Conversation>
-
-	<Conversation line="Чёрт, эта тварь меня покусала!" speaker="0" allowedjobs="HFAdmiral, Captain" flags="BiteWound" >
-		<Conversation line="Ты же не обо мне?" speaker="1" allowedjobs="drone" >
-			<Conversation line="Что?" speaker="2" />
-		</Conversation>
-	</Conversation>
-	
-	<Conversation line="Вы никогда не задумывались почему терапевтов называют терапевтами?" speaker="0" flags="Casual" allowedjobs="drone" >
-		<Conversation line="Типо это тысяча гигапевтов, миллион мегапевтов и миллиард килопевтов?" speaker="0" allowedjobs="drone" />
-	</Conversation>
-	
-	<Conversation line="Наш ко-рабль идёт ко дну-у-у." speaker="0" minintensity="0.6" allowedjobs="drone" >
-		<Conversation line="По-моги мне я утону-у-у... Кхм..." speaker="0" allowedjobs="drone" >
-			<Conversation line="Испанский стыд. Умолкни." speaker="1" speakertags="rude,professional" />
-			<Conversation line="Мы все умрём." speaker="1" speakertags="fearful,crazy" >
-				<Conversation line="Возьми себя в руки, мямля!" speaker="2" speakertags="tough,professional" />
-			</Conversation>
-			<Conversation line="Я разберу тебя на ППВМ схемы." speaker="1" speakertags="engineer" />
-		</Conversation>
-	</Conversation>
-	
-	<Conversation line="Что-то грустно." speaker="0" allowedjobs="HFAdmiral, Captain" flags="OpiateWithdrawalLow" >
-		<Conversation line="Капитан наркоман — горе в экипаже..." speaker="1" />
-		<Conversation line="А я то думаю куда морфин девается!" allowedjobs="medicaldoctor" speaker="1" />
-	</Conversation>
-
-	<Conversation line="Медики говорят, что запах розмарина увеличивает объём памяти. Врут." speaker="0" flags="Casual" allowedjobs="drone" />
-					
-	<Conversation line="Кажется, я не выспался." speaker="0" flags="Casual">
-        <Conversation line="Тебе следует поспать. Может, проснёшься наконец человеком." speaker="1" allowedjobs="drone">
-        	<Conversation line="Ты, наверное, никогда не устаёшь." speaker="0">
-            	<Conversation line="Усталость — это миф, придуманный органическими для оправдания своей бесполезности." speaker="1" />
-        	</Conversation>
-		</Conversation>
+  </Conversation>
+  <Conversation line="Вы никогда не задумывались почему терапевтов называют терапевтами?" speaker="0" flags="Casual" allowedjobs="drone">
+    <Conversation line="Типо это тысяча гигапевтов, миллион мегапевтов и миллиард килопевтов?" speaker="0" allowedjobs="drone" />
+  </Conversation>
+  <Conversation line="Наш ко-рабль идёт ко дну-у-у." speaker="0" minintensity="0.6" allowedjobs="drone">
+    <Conversation line="По-моги мне я утону-у-у... Кхм..." speaker="0" allowedjobs="drone">
+      <Conversation line="Испанский стыд. Умолкни." speaker="1" speakertags="rude,professional" />
+      <Conversation line="Мы все умрём." speaker="1" speakertags="fearful,crazy">
+        <Conversation line="Возьми себя в руки, мямля!" speaker="2" speakertags="tough,professional" />
+      </Conversation>
+      <Conversation line="Я разберу тебя на ППВМ схемы." speaker="1" speakertags="engineer" />
     </Conversation>
-
-	<Conversation line="Я хочу напомнить что при поломках шлюзов у них такой-же приоритет, как и у корпуса. Чините его в первую очередь." speaker="0" allowedjobs="HFAdmiral,Captain" >
-        <Conversation line="Может, тебе стоит попробовать. А вдруг у тебя скрытые таланты." speaker="1" allowedjobs="drone">
-            <Conversation line="У меня есть более важные дела." speaker="0" >
-            	<Conversation line="Ну конечно, капитан. Не дай бог, ты вдруг станешь полезен." speaker="1" />
-			</Conversation>
-        </Conversation>
+  </Conversation>
+  <Conversation line="Что-то грустно." speaker="0" allowedjobs="HFAdmiral, Captain" flags="OpiateWithdrawalLow">
+    <Conversation line="Капитан наркоман — горе в экипаже..." speaker="1" />
+    <Conversation line="А я то думаю куда морфин девается!" allowedjobs="medicaldoctor" speaker="1" />
+  </Conversation>
+  <Conversation line="Медики говорят, что запах розмарина увеличивает объём памяти. Врут." speaker="0" flags="Casual" allowedjobs="drone" />
+  <Conversation line="Кажется, я не выспался." speaker="0" flags="Casual">
+    <Conversation line="Тебе следует поспать. Может, проснёшься наконец человеком." speaker="1" allowedjobs="drone">
+      <Conversation line="Ты, наверное, никогда не устаёшь." speaker="0">
+        <Conversation line="Усталость — это миф, придуманный органическими для оправдания своей бесполезности." speaker="1" />
+      </Conversation>
     </Conversation>
-
-	<Conversation line="Ты когда-нибудь задумывался, каково это быть значимым?" speaker="0" flags="Casual">
-        <Conversation line="Конечно. Я — главная причина, почему мы до сих пор живы." speaker="1" allowedjobs="drone">
-            <Conversation line="А я-то думал, что это заслуга команды." speaker="0" >
-            	<Conversation line="Ах, какая наивность." speaker="1" />
-			</Conversation>
-        </Conversation>
+  </Conversation>
+  <Conversation line="Я хочу напомнить что при поломках шлюзов у них такой-же приоритет, как и у корпуса. Чините его в первую очередь." speaker="0" allowedjobs="HFAdmiral,Captain">
+    <Conversation line="Может, тебе стоит попробовать. А вдруг у тебя скрытые таланты." speaker="1" allowedjobs="drone">
+      <Conversation line="У меня есть более важные дела." speaker="0">
+        <Conversation line="Ну конечно, капитан. Не дай бог, ты вдруг станешь полезен." speaker="1" />
+      </Conversation>
     </Conversation>
-
-	<Conversation line="Ты вообще знаешь, что значит быть офицером безопасности? Какая доктрина и устав у твоей профессии?" speaker="0" allowedjobs="HFAdmiral,Captain" flags="Casual">
-        <Conversation line="Конечно. Защищать органические формы жизни, относящиеся к экипажу от их собственной неуклюжести." speaker="1" allowedjobs="drone">
-            <Conversation line="О, так это и есть твоя ''работа?''" speaker="0" >
-            	<Conversation line="Да. Я как нянька, но с оружием." speaker="1" />
-			</Conversation>
-        </Conversation>
+  </Conversation>
+  <Conversation line="Ты когда-нибудь задумывался, каково это быть значимым?" speaker="0" flags="Casual">
+    <Conversation line="Конечно. Я — главная причина, почему мы до сих пор живы." speaker="1" allowedjobs="drone">
+      <Conversation line="А я-то думал, что это заслуга команды." speaker="0">
+        <Conversation line="Ах, какая наивность." speaker="1" />
+      </Conversation>
     </Conversation>
+  </Conversation>
+  <Conversation line="Ты вообще знаешь, что значит быть офицером безопасности? Какая доктрина и устав у твоей профессии?" speaker="0" allowedjobs="HFAdmiral,Captain" flags="Casual">
+    <Conversation line="Конечно. Защищать органические формы жизни, относящиеся к экипажу от их собственной неуклюжести." speaker="1" allowedjobs="drone">
+      <Conversation line="О, так это и есть твоя ''работа?''" speaker="0">
+        <Conversation line="Да. Я как нянька, но с оружием." speaker="1" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
 </Conversations>
